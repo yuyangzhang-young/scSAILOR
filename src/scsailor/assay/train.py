@@ -101,7 +101,7 @@ def train(model, stream, fit, instance, output, device, workers=4):
             if step in fit.save_at:
                 save_checkpoint(output / f"step{step}.pt", model, fit, step, instance)
             if step % 100 == 0:
-                row = {"step": step, "loss": float(loss), "gradient_norm": float(norm), "learning_rate": lr,
+                row = {"step": step, "loss": float(loss.detach()), "gradient_norm": float(norm), "learning_rate": lr,
                        "elapsed_s": time.monotonic() - started, "input_wait_s": waited}
                 curve.append(row)
                 log.write(json.dumps(row) + "\n")

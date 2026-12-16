@@ -1,5 +1,7 @@
 # Information localization: the paper's runs on Tahoe-100M
 
+> **November archive.** Results and figure numbers on this page follow the archived analysis. See the [December figure checks](../README.md#december-figure-checks) for the current manuscript.
+
 The settings, parents and run entries of the paper's information-localization runs of the three built models on Tahoe-100M, and the command that rebuilds, from the saved run records, the map tables of all six models, the training-longer table and the cue-profile tables. The method is `scsailor.localization`; these modules give it the study's settings and files.
 
 | Module | What it does |

@@ -49,7 +49,9 @@ Read by `scsailor.assay.Instance`.
 
 **Context keys.** The first `|`-separated field is the held-out unit of the fold (cell line, donor or cell identity).
 
-## Datasets of the paper
+## Example assay configurations
+
+The rows below describe individual file layouts, including the K562 example for Replogle–Nadig. See the [figure guide](../reproduce/README.md) for the folds used in the processed comparisons and [data sources](data_sources.md) for the full screen list.
 
 | Dataset | Context key | Held out by | Perturbations | Contexts, training / held-out (assay) |
 |---|---|---|---|---|

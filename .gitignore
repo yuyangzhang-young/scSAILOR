@@ -218,3 +218,9 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Local outputs from the example and archive commands
+/quickstart-run/
+/DATA/
+/OUT/
+.DS_Store

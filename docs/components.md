@@ -6,7 +6,7 @@ This page describes the information ladder, the three built models and the three
 
 ![The information ladder](images/ladder.png)
 
-From the control cells of one context (log-normalized expression and sequencing depth), `scsailor.carrier.make` builds the 512 rows a model receives. Each level keeps exactly the statistics named below and nothing more:
+From the control cells of one context (log-normalized expression and sequencing depth), `scsailor.carrier.make` builds the 512 rows a model receives. The five study inputs differ in which expression statistics they preserve.
 
 | Level (code key) | The rows keep |
 |---|---|
@@ -27,6 +27,8 @@ depth = np.sort(rng.integers(1_000, 20_000, size=256))     # sequencing depth of
 rows, row_depth = make(cells, depth, "L2", rng)            # 512 x 2,000 rows at +Var
 check_carriers(cells, depth)                               # verifies the moments and multisets
 ```
+
+The built models also receive the sequencing depths. State, CPA and PrePR-CT receive no depth labels, so they cannot directly identify the strata at +DepCp.
 
 ## Built models
 
@@ -71,6 +73,8 @@ When a trained model misses a planted state, information localization asks where
 `scsailor.localization` holds one module per step: `starts` (one starting point at one cut, with exact resume), `readings` (the reading rules over finished runs), `presence` (how strongly a planted state still moves each cut, without training), `training_time` (recovery along the model's own saved checkpoints) and `real_task` (the restoring change on measured responses). `task.Task` reads an assay instance as these steps draw from it, and `contract` gives the cuts of the three built models. The study's settings, such as seeds, panels and planted faults, are passed in as arguments. `scsailor.localization.light` is the light version: fixed menus of cuts, starting points and learning rates for each model and fixed seeds, one for the parts and a second for the best candidates, with the recovery level, margins and choice of `readings` read on the validation panel; it writes the run lists and reads the finished runs. The paper's terms are listed in [`src/scsailor/localization/__init__.py`](../src/scsailor/localization/__init__.py).
 
 ## Origin resolution
+
+The following diagram describes the package workflow. The [figure guide](../reproduce/README.md) distinguishes the archived analyses from the current comparisons of errors and cell-line rankings.
 
 ![Origin resolution](images/resolution.png)
 

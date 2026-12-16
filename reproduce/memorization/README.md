@@ -1,5 +1,7 @@
 # Memorization: Results 7
 
+> **November archive.** Results and figure numbers on this page follow the archived analysis. See the [December figure checks](../README.md#december-figure-checks) for the current manuscript.
+
 The tables of the paper's Results 7, computed on a CPU from the models' saved predictions: on Tahoe-100M folds 1-3 (Fig. 6d–f), how far the models store the training lines' responses and control levels, how this pulls their predictions for held-out lines toward the training lines' control-pool growth level, and what readers of a held-out context's own control cells give in place of a model's context-level correction; on Parse PBMC (Fig. 6g), the same readers adapted to donors and the interferon programs' dependence on the training donors; on the genetic screens, storage, the growth-program pull, Tahoe-100M's gene-wise readers applied unchanged and the gene-wise shrink. The method parts these tables read are `scsailor.resolution` (calibration, metrics, line bootstrap, prediction grids) and origin resolution's deposited cases and bindings (`reproduce.origin_resolution`). The code names and the paper's terms are listed in [`__init__.py`](__init__.py).
 
 | Module | What it does |

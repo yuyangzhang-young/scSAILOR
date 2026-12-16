@@ -1,5 +1,7 @@
 # The information ladder: Results 1 and 2
 
+> **November archive.** Results and figure numbers on this page follow the archived analysis. See the [December figure checks](../README.md#december-figure-checks) for the current manuscript.
+
 The tables of the paper's Results 1 and 2 (Figs. 1e-f and 2b-d, Supplementary Notes S3 and S5, Supplementary Tables 2, 6 and 7, Supplementary Fig. 1 and the ladder sheets of Supplementary Data 1 and 2): every natural-task fit on the five screens with its held-out scores, the information ladder's values, the model-free references, the intervals, the plate-aware baseline and the adapted weighted R². The code names and the paper's terms are listed in [`__init__.py`](__init__.py).
 
 The fits' held-out predictions are not deposited. The per-fit table is read from the score files written when they were scored, which are deposited (`natural-scores/`, below): the scores of `scsailor.natural.score.risk` (total, common and contrast MSE) and of Supplementary Note S3's adapted weighted R². The model-free references, the plate-aware baseline and Parse PBMC's no-change weighted R² need no model and are computed here from the deposited fold data.

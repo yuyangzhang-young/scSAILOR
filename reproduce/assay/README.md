@@ -1,5 +1,7 @@
 # Synthetic-answer assay: the paper's settings and tables
 
+> **November archive.** Results and figure numbers on this page follow the archived analysis. See the [December figure checks](../README.md#december-figure-checks) for the current manuscript. The primary December estimates retain all original seeds. The archived tables below apply the exclusions and retries described here.
+
 `study.py` holds the settings with which the paper trained, replayed and scored the three built models in the synthetic-answer assay on Tahoe-100M (folds F1 to F3) and Parse PBMC (groups G1 to G3), and builds the models from `scsailor.models`. The method is `scsailor.assay`, whose modules take these settings as arguments. `references.py` computes the paper's attainable reference, the decoded-cue reference (Supplementary Table 9); `scsailor.assay.capability.judge` takes a reference as an argument.
 
 | Name | Setting |

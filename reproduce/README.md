@@ -25,6 +25,10 @@ Use the **processed supporting data** directory containing `Source_Data/`, `Supp
 
 **Assay conventions.** The primary comparison retains all three original seeds (31002, 31003, 31004), including low-amplitude fits. Retries belong to the sensitivity analysis. Parse PBMC includes G1–G3 for Summary and DeepSets and G1 alone for Attention, State and CPA. The two genetic screens each contribute two selected folds. An unavailable combination has no score.
 
+## Post-hoc upgrade diagnostics
+
+[`posthoc_upgrade/README.md`](posthoc_upgrade/README.md) documents `python -m reproduce.posthoc_upgrade.positive_pull` (the positive-only pull-subtraction diagnostic on the 21 dual-criterion Hallmark programs) and points to the unified five-scalar offset suite in `scsailor.resolution.unified_offset`. Full multi-screen post-hoc driver scripts will be wired into the manifest once the control-size sweep and corresponding Zenodo archives are finalised.
+
 ## November archive
 
 The archived workflows below preserve the [November analysis snapshot](https://github.com/yuyangzhang-young/scSAILOR/tree/d14739051e5d42fb3d4c6b8180a3211246eab593). Results, panel and supplementary table numbers inside those workflows refer to that snapshot. In particular, the archived assay excludes some low-amplitude fits and uses lower-rate retries where available.

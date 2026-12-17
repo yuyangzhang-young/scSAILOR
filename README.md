@@ -22,6 +22,7 @@ A model can add the same erroneous correction to every drug response in a cell l
 | Can the model learn a specified response to a feature? | In the [synthetic-answer assay](docs/components.md#the-synthetic-answer-assay), change one feature in paired inputs. Compare the predicted change with the prescribed change, separately for effects shared across perturbations and effects specific to individual perturbations. |
 | Where does learning fail? | Use [information localization](docs/components.md#information-localization) to retrain selected parts of the model from different starting points and measure recovery. |
 | Does better recovery help on measured data? | Test the same training change in separate fits to measured responses. Compare [common and contrast errors](src/scsailor/natural/score.py), calibration and rankings on held-out populations. |
+| Can a model's shared offset be replaced post hoc? | Use the [unified five-scalar offset estimator](docs/unified_offset.md) (`scsailor.resolution.unified_offset`) to swap perturbation-shared corrections using only untreated profiles and training offsets, with no lineage labels or PyTorch. |
 
 The assay reports recovery **Q = 1 − squared error / target energy** for the paired half-differences. Exact recovery gives 1, predicting no change gives 0, and reversing a change at its original magnitude gives −3.
 
@@ -40,7 +41,7 @@ python examples/quickstart.py --out quickstart-run
 
 Use a fresh output directory for each run. The example writes recovery scores to `quickstart-run/assay/scores/SCORES.json`, records two training curves under `quickstart-run/localization/`, and prints which changes pass a calibration rule. The short training budget and simulated data illustrate the workflow. Recovery can stay close to zero.
 
-For a faster installation check, run `python -m pytest -q tests/test_quickstart.py`. Run the full test suite with `python -m pytest -q`. For analysis alone, `python -m pip install -e .` installs NumPy, SciPy, pandas and h5py without PyTorch.
+For a faster installation check, run `python -m pytest -q tests/test_quickstart.py`. Run the full test suite with `python -m pytest -q`. For analysis alone, `python -m pip install -e .` installs NumPy, SciPy, pandas and h5py without PyTorch, and `python examples/unified_offset_example.py` runs the PyTorch-free shared-offset example in under a second.
 
 ## Use your own data
 
@@ -50,11 +51,12 @@ The package includes [Summary, DeepSets and Attention](src/scsailor/models/). Th
 
 ## Reproduce the analyses
 
-The December 2026 manuscript *Tracing how single-cell perturbation models use and misuse baseline gene expression with scSAILOR* uses six main figures. The [reproduction guide](reproduce/README.md) maps them to inputs, commands and checks.
+The December 2026 manuscript *Tracing how single-cell perturbation models use and misuse untreated gene expression with scSAILOR* uses six main figures. The [reproduction guide](reproduce/README.md) maps them to inputs, commands and checks.
 
 | Goal | Start here |
 |---|---|
 | Recalculate selected panel summaries from processed data | [December figure checks](reproduce/README.md#december-figure-checks) for Figs. 1–6 and Supplementary Fig. 3b |
+| Run the post-hoc upgrade diagnostics | [Post-hoc upgrade guide](reproduce/posthoc_upgrade/README.md) for positive-only pull gating and the unified offset estimator |
 | Rebuild the earlier analysis tables from saved scores and predictions | [November archive](reproduce/README.md#november-archive) with the original commands, record identifiers and checksums |
 | Find source datasets and attribution | [Data sources and licences](docs/data_sources.md) |
 

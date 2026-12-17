@@ -8,6 +8,8 @@ python examples/quickstart.py --out quickstart-run
 
 It needs the package with PyTorch (`pip install -e ".[torch]"`). Random arrays stand in for the data and the predictions, so the script runs as it is. To use your own, replace the three stand-ins below. The budgets are a few hundred updates, so the network learns little and its recoveries stay near zero. The run shows what each step takes and returns, not what a trained model reads.
 
+For a faster, PyTorch-free example of post-hoc shared-offset replacement across large, small-noisy and guarded three-group synthetic screens (using only the base NumPy/SciPy install, `< 1 s` on CPU), run [`unified_offset_example.py`](unified_offset_example.py) (see [`docs/unified_offset.md`](../docs/unified_offset.md)).
+
 ## What you provide
 
 | Replace | With | Used by |

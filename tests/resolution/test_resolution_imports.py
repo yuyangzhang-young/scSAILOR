@@ -12,7 +12,7 @@ CHECK = """
 import json, sys
 before = list(sys.path)
 from scsailor.resolution import (attribution, card, comparison, grids, il_cells, menu, metrics, net_cost, origins, planted,
-                                 policies, probes, references, scoring, slopes, stages)
+                                 policies, probes, references, scoring, slopes, stages, unified_offset)
 print(json.dumps({"torch": "torch" in sys.modules, "path_unchanged": sys.path == before}))
 """
 

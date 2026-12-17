@@ -18,8 +18,9 @@ change through four steps, one group of modules each:
                                       bootstrap beside it. Held-out lines take no part in a choice and report differences.
 
 ``stages`` holds the stages over one dataset's case, ``scoring`` the natural task's risk on the clipped scale and its
-additive parts, ``grids`` reads prediction grids, and ``metrics`` holds the metrics other than squared error that the
-matched comparisons are also read on. A dataset enters through its *case* (``stages``) and the *sides* of
+additive parts, ``grids`` reads prediction grids, ``metrics`` holds the metrics other than squared error that the
+matched comparisons are also read on, and ``unified_offset`` provides the unified five-scalar, lineage-free post-hoc
+shared-offset estimator (plus stratum inference and input-relative target-shift helpers). A dataset enters through its *case* (``stages``) and the *sides* of
 ``slopes``, ``net_cost`` and ``probes``: its units, its models' prediction grids, its input sets and its documented origin
 rows. The modules take loaded objects and the dataset's facts (for example the names of its replicate plates) as
 arguments; importing them has no side effects and loads no torch.
@@ -101,4 +102,4 @@ Q1-Q4 in the columns of ``CARDS_<fold>.csv``                     recovery and co
 ==============================================================  ==================================================
 """
 __all__ = ["attribution", "card", "comparison", "grids", "il_cells", "menu", "metrics", "net_cost", "origins",
-           "planted", "policies", "probes", "references", "scoring", "slopes", "stages"]
+           "planted", "policies", "probes", "references", "scoring", "slopes", "stages", "unified_offset"]

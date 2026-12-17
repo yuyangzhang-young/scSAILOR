@@ -22,7 +22,7 @@ $$
 
 - $\hat{O}_{\text{const}, q}$: training-context mean offset in stratum $s_q$ (falling back to the global training mean for an unseen stratum).
 - $\hat{O}_{\text{gene}, q}$: per-gene standardised 1D ridge regression on stratum-centred untreated expression with **one shared scalar penalty** $\lambda_1$.
-- $\hat{O}_{\text{global}, q}$: unstandardised whole-transcriptome dual kernel ridge regression on stratum-centred untreated expression with **one shared scalar penalty** $\lambda_2$, using the trace-normalised linear kernel $K = Z Z^\top / s$ where $s = n_{\text{ctx}}^{-1}\sum_{i=1}^{n_{\text{ctx}}} \|z_i\|_2^2$ so $\operatorname{tr}(K) = n_{\text{ctx}}$.
+- $`\hat{O}_{\text{global}, q}`$: unstandardised whole-transcriptome dual kernel ridge regression on stratum-centred untreated expression with **one shared scalar penalty** $`\lambda_2`$, using the trace-normalised linear kernel $`K = Z Z^\top / s`$ where $`s = n_{\text{ctx}}^{-1}\sum_{i=1}^{n_{\text{ctx}}} \|z_i\|_2^2`$ so $`\operatorname{tr}(K) = n_{\text{ctx}}`$.
 - **Five scalars total** ($\lambda_1, \lambda_2, w_0, w_1, w_2$): both penalties are chosen by leave-one-group-out cross-validation (LOGO CV) on training contexts, and $(w_0, w_1, w_2)$ are fit by box-constrained non-negative least squares (NNLS) on out-of-fold predictions formed via **single-level LOGO selection coupling** (for each held-out group $g$, $\lambda^{(-g)}$ minimises the cumulative LOGO squared error minus group $g$'s contribution, rather than running a full two-level nested loop).
 
 ### Preventing inner-fold perturbation-mean leakage (`B-strict`)

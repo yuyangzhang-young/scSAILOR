@@ -1,0 +1,9 @@
+Parse PBMC Derivative Tables — CC BY-NC 4.0 Licence Notice
+
+All CSV, JSON, and summary files in this directory derive from (or embed summary metrics
+derived from) the Parse Biosciences "10 million human PBMCs in a single experiment" dataset
+(Oesinghaus et al., bioRxiv 2025, doi:10.64898/2025.12.12.693897), which is distributed under
+the Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NC 4.0) licence.
+
+Accordingly, these derivative files are strictly isolated from the Apache 2.0 codebase
+and CC BY 4.0 analysis tables, and remain governed by CC BY-NC 4.0 non-commercial terms.

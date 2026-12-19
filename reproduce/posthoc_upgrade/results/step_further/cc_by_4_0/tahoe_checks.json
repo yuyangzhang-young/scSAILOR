@@ -1,0 +1,19 @@
+{
+  "unified_offset_sha256": "48ccfb8c76a0229171cbf17ec5e66ee9239e68070f4130a19a2e8547fe5f28b1",
+  "zero_cml_lines_in_tahoe_42": true,
+  "expA_offset_align_max_resid": 9.298117831235686e-16,
+  "expB_offset_align_max_resid": 1.0651202142497596e-15,
+  "max_4part_sum_err": 2.0599841277224584e-18,
+  "expB_single_context_invariance_max_diff": 1.7763568394002505e-15,
+  "expB_max_memorized_noise_trace": 2.6986085137538697e-15,
+  "expB_max_B_train_panel_mean": 0.005685036945431696,
+  "parity_r02_9metric_levels_max_diff": 0.0,
+  "parity_r02_9metric_levels_n_cells": 988,
+  "parity_r02_r1_levels_max_diff": 0.0,
+  "parity_r02_r1_levels_n_cells": 8800,
+  "parity_r02_magnitude_levels_max_diff": 0.0,
+  "parity_r02_magnitude_levels_n_cells": 23100,
+  "parity_r02_overall_max_diff": 0.0,
+  "tahoe_wall_sec": 1856.0173740650062,
+  "tahoe_peak_rss_mb": 46079.2421875
+}

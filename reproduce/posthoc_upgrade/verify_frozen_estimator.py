@@ -35,7 +35,7 @@ PRE_RELEASE_TRACED_SNAPSHOT_SHA256 = (
     "48ccfb8c76a0229171cbf17ec5e66ee9239e68070f4130a19a2e8547fe5f28b1"
 )
 EXPECTED_INTRO_COMMIT = "b4962ef36efd9b995311eac4a19083f9ecc7c6d2"
-EXPECTED_RELEASE_TAG = "v0.2.1"
+EXPECTED_RELEASE_TAG = "v0.2.2"
 
 FORBIDDEN_RE = re.compile(
     r"(/(?:home|Users)/|/mnt/[a-z]/|/g/data/|C:\\Users|DESKTOP-[A-Za-z0-9_-]+|Authorization:|zenodo_token)",
@@ -112,7 +112,7 @@ def verify_bundled_results(posthoc_dir: Path) -> dict:
     """Verify SHA-256 manifests, CHECKS.json invariants, and zero private-path leaks."""
     res_dir = posthoc_dir / "results"
     checked_manifests = {}
-    for sub in ("followup_tasks12", "jean_three_analyses", "ctrl_size_long", "plot_source_data"):
+    for sub in ("followup_tasks12", "step_further", "jean_three_analyses", "ctrl_size_long", "plot_source_data"):
         sub_dir = res_dir / sub
         mpath = sub_dir / "SHA256_MANIFEST.csv"
         if not mpath.is_file():
@@ -134,8 +134,8 @@ def verify_bundled_results(posthoc_dir: Path) -> dict:
                 raise AssertionError(f"Licence mismatch for CC-BY file: {fpath}")
         checked_manifests[sub] = len(rows)
 
-    # Check key assertions inside both CHECKS.json files
-    t12_chk = json.loads((res_dir / "followup_tasks12/cc_by_4_0/CHECKS.json").read_text(encoding="utf-8"))
+    # Check key assertions inside CHECKS.json files (tasks12 & step_further live under cc_by_nc_4_0)
+    t12_chk = json.loads((res_dir / "followup_tasks12/cc_by_nc_4_0/CHECKS.json").read_text(encoding="utf-8"))
     assert t12_chk["audit"]["unified_offset_py_sha256_verified"] is True
     assert t12_chk["audit"]["zero_unexpected_inf_across_all_csvs"] is True
     assert float(t12_chk["audit"]["task1_r03_overall_max_diff"]) <= 1e-12
@@ -143,6 +143,14 @@ def verify_bundled_results(posthoc_dir: Path) -> dict:
     assert int(t12_chk["task1_checks"]["plate_ridge_acc_84"]) == 84
     assert int(t12_chk["task2_checks"]["parse_ct_ridge_acc_36"]) == 36
     assert int(t12_chk["task2_checks"]["parse_ct_loo_acc_72"]) == 72
+
+    sf_chk = json.loads((res_dir / "step_further/cc_by_nc_4_0/CHECKS.json").read_text(encoding="utf-8"))
+    assert sf_chk["audit"]["frozen_inputs_verified"] is True
+    assert sf_chk["audit"]["zero_unexpected_inf_across_all_csvs"] is True
+    assert int(sf_chk["audit"]["n_result_csvs_checked"]) == 39
+    assert float(sf_chk["audit"]["tahoe_r02_overall_max_diff"]) <= 1e-12
+    assert float(sf_chk["audit"]["parse_r02_overall_max_diff"]) <= 1e-12
+    assert float(sf_chk["audit"]["mixseq_r03_overall_max_diff"]) <= 1e-12
 
     j3_chk = json.loads((res_dir / "jean_three_analyses/cc_by_4_0/CHECKS.json").read_text(encoding="utf-8"))
     assert j3_chk["audit"]["unified_offset_py_sha256_verified"] is True

@@ -29,7 +29,7 @@ Use the **processed supporting data** directory containing `Source_Data/`, `Supp
 
 [`posthoc_upgrade/README.md`](posthoc_upgrade/README.md) documents:
 
-- `python -m reproduce.posthoc_upgrade.verify_frozen_estimator` — automated verification of the frozen five-scalar estimator (`scsailor.resolution.unified_offset`, release `v0.2.1`), bundled SHA-256 manifests, `CHECKS.json` invariants, and optional live re-execution against Zenodo Record 2 (`GSE306429` and `MIX-seq` 24h);
+- `python -m reproduce.posthoc_upgrade.verify_frozen_estimator` — automated verification of the frozen five-scalar estimator (`scsailor.resolution.unified_offset`, release `v0.2.2`), bundled SHA-256 manifests, `CHECKS.json` invariants, and optional live re-execution against Zenodo Record 2 (`GSE306429` and `MIX-seq` 24h);
 - `python -m reproduce.posthoc_upgrade.positive_pull` — the positive-only pull-subtraction diagnostic on the 21 dual-criterion Hallmark programs;
 - licence-partitioned result tables, point-level plotting source CSVs, and path-scrubbed public analysis scripts in `reproduce/posthoc_upgrade/results/` and `reproduce/posthoc_upgrade/scripts/`.
 

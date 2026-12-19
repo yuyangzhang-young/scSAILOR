@@ -1,0 +1,5 @@
+fold,n_train_lines,n_heldout_lines,kappa_fold,n_train_organs,lolo_organ_acc_num,lolo_organ_acc_den,lolo_organ_acc,heldout_organ_acc_num,heldout_organ_acc_den,heldout_organ_acc,n_unseen_organ_heldout_units,tau_organ_known,tau_organ_inferred,pen_organ_soft,tau_organ_soft,alpha_ridge_dc,lolo_r2_ridge_dc,n_finite_perdrug,alpha_ridge_dc_perdrug_median,a2_reader_alpha_Mean,a2_reader_alpha_Var,a2_reader_alpha_Cells,offset_align_max_resid
+F1,28,14,1.0,11,26,56,0.4642857142857143,14,28,0.5,178,10.0,10.0,100.0,0.5,1.0,0.06753902213020668,93,3.1622776601683795,,,,9.298117831235686e-16
+F2,28,14,0.8995517280121814,10,21,56,0.375,15,28,0.5357142857142857,428,10.0,10.0,100.0,0.0,1.0,0.0836402633826393,93,3.1622776601683795,,,,8.560860353945543e-16
+F3,28,14,0.923435496510332,9,28,56,0.5,16,28,0.5714285714285714,632,10.0,10.0,100.0,0.0,1.0,0.0855719991168522,93,3.1622776601683795,,,,8.326672684688674e-16
+3fold_summary,28,42,0.9409957415075044,11,75,168,0.44642857142857145,45,84,0.5357142857142857,1238,,,,,,0.07891709487656606,93,,,,,9.298117831235686e-16

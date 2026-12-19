@@ -1,0 +1,18 @@
+{
+  "unified_offset_sha256": "48ccfb8c76a0229171cbf17ec5e66ee9239e68070f4130a19a2e8547fe5f28b1",
+  "expA_offset_align_max_resid": 7.771561172376096e-16,
+  "expB_offset_align_max_resid": 1.8596235662471372e-15,
+  "expB_single_context_invariance_max_diff": 2.220446049250313e-15,
+  "expB_max_memorized_noise_trace": 3.697797176790713e-15,
+  "expB_max_B_train_panel_mean": 0.017811885639376104,
+  "expB_h7_h9_invariance_max_diff": 0.0,
+  "parity_r02_9metric_levels_max_diff": 0.0,
+  "parity_r02_9metric_levels_n_cells": 1116,
+  "parity_r02_hallmark_rankings_max_diff": 0.0,
+  "parity_r02_hallmark_rankings_n_cells": 5220,
+  "parity_r02_magnitude_max_diff": 0.0,
+  "parity_r02_magnitude_n_cells": 1596,
+  "parity_r02_overall_max_diff": 0.0,
+  "parse_wall_sec": 337.51321818097495,
+  "parse_peak_rss_mb": 46079.2421875
+}

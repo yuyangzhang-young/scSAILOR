@@ -1,0 +1,1189 @@
+scope,filter,bin,n_entries,arm,n_finite,rho,ci95_lo,ci95_hi
+pooled_across_celltypes,all_evaluable,all,10701,Pooled_baseline,10552,-0.023268414308272044,-0.06489102638449532,0.007552556165593705
+pooled_across_celltypes,all_evaluable,all,10701,Pooled+const,10701,-0.10396774937279513,-0.19174738355723242,-0.04370534280371555
+pooled_across_celltypes,all_evaluable,all,10701,Pooled+unified,10701,-0.06183341002516776,-0.17498724473079613,0.012690895395608054
+pooled_across_celltypes,all_evaluable,all,10701,CellType_baseline,10701,0.12030997166280845,0.09029077642796562,0.16270353593363068
+pooled_across_celltypes,all_evaluable,all,10701,CellType+unified,10701,0.16058081873893504,0.11639584217657996,0.20495423629862244
+pooled_across_celltypes,all_evaluable,all,10701,CellType_eq_baseline,10701,0.12340779433273939,0.09472001126733867,0.1660123981391401
+pooled_across_celltypes,all_evaluable,all,10701,CellType_eq+unified,10701,0.14676914369933744,0.09419300367726256,0.1951154947611925
+pooled_across_celltypes,all_evaluable,all,10701,CellType+unified_ct_refit,10701,0.14872101856963088,0.10167223828101613,0.19160081274212784
+pooled_across_celltypes,all_evaluable,all,10701,CellType_eq+unified_ct_refit,10701,0.14412885964610103,0.09191754842996278,0.1908416132868963
+pooled_across_celltypes,all_evaluable,all,10701,LinearRidge_Mean+CellType+unified,10701,0.16831289135746688,0.1273427298399686,0.21916478085009622
+pooled_across_celltypes,all_evaluable,all,10701,LinearRidge_Mean+CellType_eq+unified,10701,0.15378918032408373,0.10453466144540502,0.20785256648262432
+pooled_across_celltypes,all_evaluable,all,10701,LinearRidge_MT_Mean+CellType+unified,10701,0.165635039352449,0.12337820093341832,0.21569655217744527
+pooled_across_celltypes,all_evaluable,all,10701,LinearRidge_MT_Mean+CellType_eq+unified,10701,0.15140182528744334,0.10182931865771706,0.20527143722012764
+pooled_across_celltypes,all_evaluable,all,10701,replay:raw,10701,0.1583752049900075,0.11680384224263066,0.19548129245138388
+pooled_across_celltypes,all_evaluable,all,10701,replay:zero,10701,0.19413294396473552,0.16312874711781641,0.24455402894432327
+pooled_across_celltypes,all_evaluable,all,10701,replay:const,10701,0.09853843293007863,0.029457833850492346,0.15583569193868727
+pooled_across_celltypes,all_evaluable,all,10701,replay:unified,10701,0.12219770360364676,0.06240081293568572,0.1783985014173862
+pooled_across_celltypes,all_evaluable,all,10701,replay:old_genewise,10701,0.11041143880364504,0.04274756106984583,0.1666955147910951
+pooled_across_celltypes,all_evaluable,all,10701,ir:raw,10701,0.15723449965810476,0.12118279003006435,0.19939342525669318
+pooled_across_celltypes,all_evaluable,all,10701,ir:zero,10701,0.1952062269205531,0.16396017587993617,0.24866986285943116
+pooled_across_celltypes,all_evaluable,all,10701,ir:const,10701,0.10295911089294875,0.03705818720212168,0.16048263265704477
+pooled_across_celltypes,all_evaluable,all,10701,ir:unified,10701,0.12686729835594446,0.06994982606578852,0.183806008502833
+pooled_across_celltypes,all_evaluable,all,10701,ir:old_genewise,10701,0.11440468543075762,0.049172613989365385,0.17187275846238195
+pooled_across_celltypes,all_evaluable,all,10701,replay:raw:Summary-statistics,10701,0.1700131981320654,0.1255008322200065,0.20863614568179104
+pooled_across_celltypes,all_evaluable,all,10701,replay:raw:DeepSets,10701,0.14673721184794908,0.10079289456939028,0.18411363869982175
+pooled_across_celltypes,all_evaluable,all,10701,replay:unified:Summary-statistics,10701,0.11937410988434272,0.05348485160230698,0.17721843371300627
+pooled_across_celltypes,all_evaluable,all,10701,replay:unified:DeepSets,10701,0.12502129732295156,0.07053928490176732,0.180652531466434
+pooled_across_celltypes,all_evaluable,all,10701,ir:raw:Summary-statistics,10701,0.15815181039459153,0.11577055575288968,0.20368304105906204
+pooled_across_celltypes,all_evaluable,all,10701,ir:raw:DeepSets,10701,0.15631718892161842,0.11931944476214278,0.19725245826237964
+pooled_across_celltypes,all_evaluable,all,10701,ir:unified:Summary-statistics,10701,0.12203500224245954,0.05777177619363713,0.1826026503585845
+pooled_across_celltypes,all_evaluable,all,10701,ir:unified:DeepSets,10701,0.13169959446942914,0.0816273429797894,0.1887528604743585
+pooled_across_celltypes,all_evaluable,all,10701,Input_bag,10701,-0.026400408612351482,-0.08302561896142731,0.06092401389067041
+pooled_across_celltypes,all_evaluable,all,10701,sIB,10701,0.15074016878053847,0.127271817104918,0.16760175308316344
+pooled_across_celltypes,all_evaluable,"mod_neg (-0.4, -0.2]",1859,Pooled_baseline,1845,0.038224528848533515,-0.008461355880960855,0.07130533986079252
+pooled_across_celltypes,all_evaluable,"mod_neg (-0.4, -0.2]",1859,Pooled+const,1859,-0.07737171129240457,-0.1627922565800757,-0.01961166861113794
+pooled_across_celltypes,all_evaluable,"mod_neg (-0.4, -0.2]",1859,Pooled+unified,1859,-0.03859273235281844,-0.14865583690427914,0.04017193471873017
+pooled_across_celltypes,all_evaluable,"mod_neg (-0.4, -0.2]",1859,CellType_baseline,1859,0.06761494065159238,0.03502116575220405,0.11296448157293754
+pooled_across_celltypes,all_evaluable,"mod_neg (-0.4, -0.2]",1859,CellType+unified,1859,0.10127792236452807,0.04866701761345766,0.1529865040236209
+pooled_across_celltypes,all_evaluable,"mod_neg (-0.4, -0.2]",1859,CellType_eq_baseline,1859,0.07336069304254561,0.03605078580613871,0.12333428358552961
+pooled_across_celltypes,all_evaluable,"mod_neg (-0.4, -0.2]",1859,CellType_eq+unified,1859,0.08737489872508697,0.03088774767831862,0.1444314347430374
+pooled_across_celltypes,all_evaluable,"mod_neg (-0.4, -0.2]",1859,CellType+unified_ct_refit,1859,0.09531231723270456,0.04304857630199797,0.14165217402952485
+pooled_across_celltypes,all_evaluable,"mod_neg (-0.4, -0.2]",1859,CellType_eq+unified_ct_refit,1859,0.0874244009531799,0.031650115694580684,0.13873665187795112
+pooled_across_celltypes,all_evaluable,"mod_neg (-0.4, -0.2]",1859,LinearRidge_Mean+CellType+unified,1859,0.12214210390649337,0.07303647114014115,0.17696642313748162
+pooled_across_celltypes,all_evaluable,"mod_neg (-0.4, -0.2]",1859,LinearRidge_Mean+CellType_eq+unified,1859,0.10526491618476559,0.052315628598979425,0.1635616067099084
+pooled_across_celltypes,all_evaluable,"mod_neg (-0.4, -0.2]",1859,LinearRidge_MT_Mean+CellType+unified,1859,0.11684073502255324,0.06446140075187805,0.1729793715598285
+pooled_across_celltypes,all_evaluable,"mod_neg (-0.4, -0.2]",1859,LinearRidge_MT_Mean+CellType_eq+unified,1859,0.1011664684607127,0.04690347087094336,0.16115465034438195
+pooled_across_celltypes,all_evaluable,"mod_neg (-0.4, -0.2]",1859,replay:raw,1859,0.12946979504268372,0.07287555537055401,0.1736685664532718
+pooled_across_celltypes,all_evaluable,"mod_neg (-0.4, -0.2]",1859,replay:zero,1859,0.1390087066122568,0.10508978338795237,0.18173728715712772
+pooled_across_celltypes,all_evaluable,"mod_neg (-0.4, -0.2]",1859,replay:const,1859,0.06581456019325835,0.0035464251261240224,0.11001240824257319
+pooled_across_celltypes,all_evaluable,"mod_neg (-0.4, -0.2]",1859,replay:unified,1859,0.08491556109899305,0.025658513743685763,0.13227744047471426
+pooled_across_celltypes,all_evaluable,"mod_neg (-0.4, -0.2]",1859,replay:old_genewise,1859,0.07648647151067811,0.010975561809844187,0.12569849994282759
+pooled_across_celltypes,all_evaluable,"mod_neg (-0.4, -0.2]",1859,ir:raw,1859,0.12770411406775045,0.08440151083647321,0.16567892878457385
+pooled_across_celltypes,all_evaluable,"mod_neg (-0.4, -0.2]",1859,ir:zero,1859,0.14291079937933077,0.10899314391709071,0.18598211059742623
+pooled_across_celltypes,all_evaluable,"mod_neg (-0.4, -0.2]",1859,ir:const,1859,0.07198197176680228,0.008528973214949232,0.11565560805098873
+pooled_across_celltypes,all_evaluable,"mod_neg (-0.4, -0.2]",1859,ir:unified,1859,0.08966194734080696,0.03155084931133537,0.13758792200357636
+pooled_across_celltypes,all_evaluable,"mod_neg (-0.4, -0.2]",1859,ir:old_genewise,1859,0.07960719574490417,0.015281612924114393,0.1286756676821889
+pooled_across_celltypes,all_evaluable,"mod_neg (-0.4, -0.2]",1859,replay:raw:Summary-statistics,1859,0.13876702163415444,0.08769286401666675,0.1832324663074603
+pooled_across_celltypes,all_evaluable,"mod_neg (-0.4, -0.2]",1859,replay:raw:DeepSets,1859,0.12017256845121288,0.05651183161910811,0.16658434312716217
+pooled_across_celltypes,all_evaluable,"mod_neg (-0.4, -0.2]",1859,replay:unified:Summary-statistics,1859,0.07724219477850464,0.013770675419848513,0.12925695298235731
+pooled_across_celltypes,all_evaluable,"mod_neg (-0.4, -0.2]",1859,replay:unified:DeepSets,1859,0.09258892741948146,0.03711450235705023,0.13662786481775058
+pooled_across_celltypes,all_evaluable,"mod_neg (-0.4, -0.2]",1859,ir:raw:Summary-statistics,1859,0.126070615177662,0.0814415556999841,0.1687538773009049
+pooled_across_celltypes,all_evaluable,"mod_neg (-0.4, -0.2]",1859,ir:raw:DeepSets,1859,0.1293376129578389,0.0830085625556559,0.16392912598716672
+pooled_across_celltypes,all_evaluable,"mod_neg (-0.4, -0.2]",1859,ir:unified:Summary-statistics,1859,0.07881036243058828,0.015490953878100481,0.133471264400694
+pooled_across_celltypes,all_evaluable,"mod_neg (-0.4, -0.2]",1859,ir:unified:DeepSets,1859,0.10051353225102552,0.04731001361420238,0.14389170639855156
+pooled_across_celltypes,all_evaluable,"mod_neg (-0.4, -0.2]",1859,Input_bag,1859,-0.14265899064177726,-0.1977089713188837,-0.0574992442998771
+pooled_across_celltypes,all_evaluable,"mod_neg (-0.4, -0.2]",1859,sIB,1859,0.14265899064177726,0.05749924429987709,0.1977089713188837
+pooled_across_celltypes,all_evaluable,"near_zero (-0.2, +0.2)",4896,Pooled_baseline,4827,-0.0339213912737436,-0.07789709103311188,-0.006427872984266376
+pooled_across_celltypes,all_evaluable,"near_zero (-0.2, +0.2)",4896,Pooled+const,4896,-0.1309172481743371,-0.23577150467272498,-0.0583459589291014
+pooled_across_celltypes,all_evaluable,"near_zero (-0.2, +0.2)",4896,Pooled+unified,4896,-0.08612292527733696,-0.21729814115310397,0.0007548863128657011
+pooled_across_celltypes,all_evaluable,"near_zero (-0.2, +0.2)",4896,CellType_baseline,4896,0.04054974288437121,0.0016129792823102271,0.08598464063616554
+pooled_across_celltypes,all_evaluable,"near_zero (-0.2, +0.2)",4896,CellType+unified,4896,0.08205003398018097,0.024373910374955166,0.13580580360731426
+pooled_across_celltypes,all_evaluable,"near_zero (-0.2, +0.2)",4896,CellType_eq_baseline,4896,0.04155650682284642,0.003792297655712219,0.08583614685491459
+pooled_across_celltypes,all_evaluable,"near_zero (-0.2, +0.2)",4896,CellType_eq+unified,4896,0.06909863012804195,0.0009591596601363813,0.12837367333452296
+pooled_across_celltypes,all_evaluable,"near_zero (-0.2, +0.2)",4896,CellType+unified_ct_refit,4896,0.07006944580473985,0.013187483649088705,0.11858871773842238
+pooled_across_celltypes,all_evaluable,"near_zero (-0.2, +0.2)",4896,CellType_eq+unified_ct_refit,4896,0.06463466748393215,-0.0007221652908848691,0.11788008405691737
+pooled_across_celltypes,all_evaluable,"near_zero (-0.2, +0.2)",4896,LinearRidge_Mean+CellType+unified,4896,0.08841634944576139,0.037652945257784884,0.15024638662880876
+pooled_across_celltypes,all_evaluable,"near_zero (-0.2, +0.2)",4896,LinearRidge_Mean+CellType_eq+unified,4896,0.07451069831584547,0.011849888190829438,0.14025277911864742
+pooled_across_celltypes,all_evaluable,"near_zero (-0.2, +0.2)",4896,LinearRidge_MT_Mean+CellType+unified,4896,0.08481768095738686,0.03457353273165641,0.14347660535805684
+pooled_across_celltypes,all_evaluable,"near_zero (-0.2, +0.2)",4896,LinearRidge_MT_Mean+CellType_eq+unified,4896,0.07130261146805261,0.008891462260167982,0.1353975646830445
+pooled_across_celltypes,all_evaluable,"near_zero (-0.2, +0.2)",4896,replay:raw,4896,0.09962637274218164,0.05357608228558278,0.14067223712015578
+pooled_across_celltypes,all_evaluable,"near_zero (-0.2, +0.2)",4896,replay:zero,4896,0.12907709234302384,0.09198004848428958,0.18983091784099806
+pooled_across_celltypes,all_evaluable,"near_zero (-0.2, +0.2)",4896,replay:const,4896,0.0258288495727221,-0.055169622660822974,0.09267743554490802
+pooled_across_celltypes,all_evaluable,"near_zero (-0.2, +0.2)",4896,replay:unified,4896,0.05086121270251179,-0.019033309076383176,0.1180855464289838
+pooled_across_celltypes,all_evaluable,"near_zero (-0.2, +0.2)",4896,replay:old_genewise,4896,0.04142029165007104,-0.03762142031175824,0.1077538588101612
+pooled_across_celltypes,all_evaluable,"near_zero (-0.2, +0.2)",4896,ir:raw,4896,0.09092151947544101,0.05058308963672299,0.1421234747013076
+pooled_across_celltypes,all_evaluable,"near_zero (-0.2, +0.2)",4896,ir:zero,4896,0.12843198524877442,0.09177065809157657,0.19385621552857776
+pooled_across_celltypes,all_evaluable,"near_zero (-0.2, +0.2)",4896,ir:const,4896,0.02952388252633346,-0.04743797379358698,0.0970332661135624
+pooled_across_celltypes,all_evaluable,"near_zero (-0.2, +0.2)",4896,ir:unified,4896,0.05499232634649292,-0.012684661819979832,0.12273602362306915
+pooled_across_celltypes,all_evaluable,"near_zero (-0.2, +0.2)",4896,ir:old_genewise,4896,0.0451882489106754,-0.032042611524734844,0.1128158842133214
+pooled_across_celltypes,all_evaluable,"near_zero (-0.2, +0.2)",4896,replay:raw:Summary-statistics,4896,0.11314738842312377,0.06300272331845566,0.15564963535629514
+pooled_across_celltypes,all_evaluable,"near_zero (-0.2, +0.2)",4896,replay:raw:DeepSets,4896,0.0861053570612394,0.033606709025892974,0.12909073776718583
+pooled_across_celltypes,all_evaluable,"near_zero (-0.2, +0.2)",4896,replay:unified:Summary-statistics,4896,0.04530170152106428,-0.03130258923868373,0.11315537308828331
+pooled_across_celltypes,all_evaluable,"near_zero (-0.2, +0.2)",4896,replay:unified:DeepSets,4896,0.056420723883959197,-0.0075259014067753215,0.12478337486702286
+pooled_across_celltypes,all_evaluable,"near_zero (-0.2, +0.2)",4896,ir:raw:Summary-statistics,4896,0.09310531062982032,0.047912723329615964,0.14829963294868542
+pooled_across_celltypes,all_evaluable,"near_zero (-0.2, +0.2)",4896,ir:raw:DeepSets,4896,0.08873772832106161,0.04593578911297466,0.13722811010163324
+pooled_across_celltypes,all_evaluable,"near_zero (-0.2, +0.2)",4896,ir:unified:Summary-statistics,4896,0.04734103383000442,-0.027710908614307028,0.11862220021364482
+pooled_across_celltypes,all_evaluable,"near_zero (-0.2, +0.2)",4896,ir:unified:DeepSets,4896,0.06264361886298157,0.0022530921493787667,0.12888661598618448
+pooled_across_celltypes,all_evaluable,"near_zero (-0.2, +0.2)",4896,Input_bag,4896,-0.017331660714013673,-0.08236442229101107,0.07151166121190455
+pooled_across_celltypes,all_evaluable,"near_zero (-0.2, +0.2)",4896,sIB,4896,0.04877296586855411,0.03588072937776906,0.061812104236626544
+pooled_across_celltypes,all_evaluable,strong_neg (<= -0.4),1408,Pooled_baseline,1386,0.22354943457353738,0.1666146076032937,0.2794098466401696
+pooled_across_celltypes,all_evaluable,strong_neg (<= -0.4),1408,Pooled+const,1408,0.13258905607706292,0.06798821201208825,0.18154168107709384
+pooled_across_celltypes,all_evaluable,strong_neg (<= -0.4),1408,Pooled+unified,1408,0.1864198065192384,0.09758542236554581,0.245413565020709
+pooled_across_celltypes,all_evaluable,strong_neg (<= -0.4),1408,CellType_baseline,1408,0.29172694046347114,0.25108795057961353,0.3587444242272043
+pooled_across_celltypes,all_evaluable,strong_neg (<= -0.4),1408,CellType+unified,1408,0.3273101306837102,0.27028565317131026,0.38614297639261363
+pooled_across_celltypes,all_evaluable,strong_neg (<= -0.4),1408,CellType_eq_baseline,1408,0.2953739576695003,0.2556354229754004,0.36591952058119903
+pooled_across_celltypes,all_evaluable,strong_neg (<= -0.4),1408,CellType_eq+unified,1408,0.31528554305542944,0.26071306473915273,0.37533141470615883
+pooled_across_celltypes,all_evaluable,strong_neg (<= -0.4),1408,CellType+unified_ct_refit,1408,0.3276348178336815,0.27010199807084456,0.3881456989752727
+pooled_across_celltypes,all_evaluable,strong_neg (<= -0.4),1408,CellType_eq+unified_ct_refit,1408,0.3215756189832896,0.2680618636403812,0.38208243025813127
+pooled_across_celltypes,all_evaluable,strong_neg (<= -0.4),1408,LinearRidge_Mean+CellType+unified,1408,0.34654441202736663,0.28953635205667994,0.4072153526718415
+pooled_across_celltypes,all_evaluable,strong_neg (<= -0.4),1408,LinearRidge_Mean+CellType_eq+unified,1408,0.33200133200133203,0.27626740941537276,0.390851434865828
+pooled_across_celltypes,all_evaluable,strong_neg (<= -0.4),1408,LinearRidge_MT_Mean+CellType+unified,1408,0.3431098612561681,0.28590903477824375,0.4027369973959059
+pooled_across_celltypes,all_evaluable,strong_neg (<= -0.4),1408,LinearRidge_MT_Mean+CellType_eq+unified,1408,0.33058684923031534,0.27570179895525887,0.38951888624791886
+pooled_across_celltypes,all_evaluable,strong_neg (<= -0.4),1408,replay:raw,1408,0.33915374398328935,0.281075480657071,0.3841924936592064
+pooled_across_celltypes,all_evaluable,strong_neg (<= -0.4),1408,replay:zero,1408,0.3391589234629008,0.2983536975600621,0.3823128283180796
+pooled_across_celltypes,all_evaluable,strong_neg (<= -0.4),1408,replay:const,1408,0.2956679821914198,0.24298658521523345,0.33756654929469526
+pooled_across_celltypes,all_evaluable,strong_neg (<= -0.4),1408,replay:unified,1408,0.3070290564076075,0.2545674899418265,0.34962380486348205
+pooled_across_celltypes,all_evaluable,strong_neg (<= -0.4),1408,replay:old_genewise,1408,0.29820980983978135,0.24375062649951798,0.34291444345633865
+pooled_across_celltypes,all_evaluable,strong_neg (<= -0.4),1408,ir:raw,1408,0.34175040355793185,0.291910197980018,0.38292454983898266
+pooled_across_celltypes,all_evaluable,strong_neg (<= -0.4),1408,ir:zero,1408,0.3411075745592789,0.30022562684314164,0.38257753891845037
+pooled_across_celltypes,all_evaluable,strong_neg (<= -0.4),1408,ir:const,1408,0.2974435897908909,0.2440651681128643,0.33940914621587376
+pooled_across_celltypes,all_evaluable,strong_neg (<= -0.4),1408,ir:unified,1408,0.3105373004520734,0.2576928292785643,0.35193919208849456
+pooled_across_celltypes,all_evaluable,strong_neg (<= -0.4),1408,ir:old_genewise,1408,0.3002927549092322,0.24555734089107636,0.34441549476414424
+pooled_across_celltypes,all_evaluable,strong_neg (<= -0.4),1408,replay:raw:Summary-statistics,1408,0.3433545778716233,0.2855033194500693,0.3885654178198993
+pooled_across_celltypes,all_evaluable,strong_neg (<= -0.4),1408,replay:raw:DeepSets,1408,0.3349529100949558,0.2749406202525771,0.3807941901494098
+pooled_across_celltypes,all_evaluable,strong_neg (<= -0.4),1408,replay:unified:Summary-statistics,1408,0.3018624210385576,0.2465232484621693,0.34695063959033545
+pooled_across_celltypes,all_evaluable,strong_neg (<= -0.4),1408,replay:unified:DeepSets,1408,0.31219569177665785,0.2609650818880375,0.3556331840810425
+pooled_across_celltypes,all_evaluable,strong_neg (<= -0.4),1408,ir:raw:Summary-statistics,1408,0.34102810068719164,0.2896113559269642,0.38631070286623265
+pooled_across_celltypes,all_evaluable,strong_neg (<= -0.4),1408,ir:raw:DeepSets,1408,0.3424727064286724,0.2915924323437933,0.38108069466190897
+pooled_across_celltypes,all_evaluable,strong_neg (<= -0.4),1408,ir:unified:Summary-statistics,1408,0.3054048421591036,0.25108026208982315,0.350874159156076
+pooled_across_celltypes,all_evaluable,strong_neg (<= -0.4),1408,ir:unified:DeepSets,1408,0.31566975874504277,0.2639092352109693,0.3553847911175323
+pooled_across_celltypes,all_evaluable,strong_neg (<= -0.4),1408,Input_bag,1408,-0.36986041893712346,-0.428025472152908,-0.2736198348630261
+pooled_across_celltypes,all_evaluable,strong_neg (<= -0.4),1408,sIB,1408,0.36986041893712346,0.2736198348630261,0.428025472152908
+pooled_across_celltypes,all_evaluable,strong_pos (>= +0.4),976,Pooled_baseline,962,-0.2499662108593479,-0.31270233606353814,-0.20771082530550558
+pooled_across_celltypes,all_evaluable,strong_pos (>= +0.4),976,Pooled+const,976,-0.22885475820563028,-0.3008957706721889,-0.17608354187803965
+pooled_across_celltypes,all_evaluable,strong_pos (>= +0.4),976,Pooled+unified,976,-0.195934035227068,-0.2873361193295674,-0.1341948606934486
+pooled_across_celltypes,all_evaluable,strong_pos (>= +0.4),976,CellType_baseline,976,0.3324224745859161,0.28341082290222364,0.4068211551699039
+pooled_across_celltypes,all_evaluable,strong_pos (>= +0.4),976,CellType+unified,976,0.36770115130770853,0.31510462254516913,0.434989743749823
+pooled_across_celltypes,all_evaluable,strong_pos (>= +0.4),976,CellType_eq_baseline,976,0.3362067976548494,0.2885016995055543,0.41101296144559124
+pooled_across_celltypes,all_evaluable,strong_pos (>= +0.4),976,CellType_eq+unified,976,0.34770982091678804,0.28449731357940977,0.42153399430948574
+pooled_across_celltypes,all_evaluable,strong_pos (>= +0.4),976,CellType+unified_ct_refit,976,0.3433679367081006,0.28661695375900276,0.4086764890712948
+pooled_across_celltypes,all_evaluable,strong_pos (>= +0.4),976,CellType_eq+unified_ct_refit,976,0.3422062056795662,0.2842041664895776,0.4096737082379903
+pooled_across_celltypes,all_evaluable,strong_pos (>= +0.4),976,LinearRidge_Mean+CellType+unified,976,0.373468710251497,0.3185773859164431,0.45004638476648223
+pooled_across_celltypes,all_evaluable,strong_pos (>= +0.4),976,LinearRidge_Mean+CellType_eq+unified,976,0.35593953519158444,0.28905282127812,0.43409505376680424
+pooled_across_celltypes,all_evaluable,strong_pos (>= +0.4),976,LinearRidge_MT_Mean+CellType+unified,976,0.37698812458033754,0.3211980267362874,0.4530831015241013
+pooled_across_celltypes,all_evaluable,strong_pos (>= +0.4),976,LinearRidge_MT_Mean+CellType_eq+unified,976,0.358308511843348,0.2901599345379196,0.43748309418673936
+pooled_across_celltypes,all_evaluable,strong_pos (>= +0.4),976,replay:raw,976,0.27446083345161204,0.20562446781604307,0.32725762007175935
+pooled_across_celltypes,all_evaluable,strong_pos (>= +0.4),976,replay:zero,976,0.3787097152619694,0.3229489262710851,0.44891989330175436
+pooled_across_celltypes,all_evaluable,strong_pos (>= +0.4),976,replay:const,976,0.2605067803326001,0.18221773515938555,0.33674138185987235
+pooled_across_celltypes,all_evaluable,strong_pos (>= +0.4),976,replay:unified,976,0.29144095885899163,0.2197728671701485,0.3682312215928416
+pooled_across_celltypes,all_evaluable,strong_pos (>= +0.4),976,replay:old_genewise,976,0.26734816868013594,0.19441847776465246,0.34405145262914333
+pooled_across_celltypes,all_evaluable,strong_pos (>= +0.4),976,ir:raw,976,0.29643328267815977,0.22314874802193127,0.35142265679692225
+pooled_across_celltypes,all_evaluable,strong_pos (>= +0.4),976,ir:zero,976,0.38302021009500503,0.32927329551323653,0.45349273303351256
+pooled_across_celltypes,all_evaluable,strong_pos (>= +0.4),976,ir:const,976,0.2656345163261149,0.1897444219889759,0.3440348669366092
+pooled_across_celltypes,all_evaluable,strong_pos (>= +0.4),976,ir:unified,976,0.298296458209368,0.22809807069218596,0.3757890389696061
+pooled_across_celltypes,all_evaluable,strong_pos (>= +0.4),976,ir:old_genewise,976,0.2750332744441352,0.20214716583733924,0.351176585764793
+pooled_across_celltypes,all_evaluable,strong_pos (>= +0.4),976,replay:raw:Summary-statistics,976,0.28722864680856475,0.19609368396954666,0.3468700340204984
+pooled_across_celltypes,all_evaluable,strong_pos (>= +0.4),976,replay:raw:DeepSets,976,0.2616930200946595,0.20815611728536096,0.3104227190662516
+pooled_across_celltypes,all_evaluable,strong_pos (>= +0.4),976,replay:unified:Summary-statistics,976,0.3002662012395618,0.22184936339535163,0.37930633387988905
+pooled_across_celltypes,all_evaluable,strong_pos (>= +0.4),976,replay:unified:DeepSets,976,0.2826157164784214,0.2157513923375541,0.3578783133883454
+pooled_across_celltypes,all_evaluable,strong_pos (>= +0.4),976,ir:raw:Summary-statistics,976,0.2936918216119036,0.20059948316380466,0.35031705756616827
+pooled_across_celltypes,all_evaluable,strong_pos (>= +0.4),976,ir:raw:DeepSets,976,0.2991747437444158,0.2397046921580766,0.3544719872829314
+pooled_across_celltypes,all_evaluable,strong_pos (>= +0.4),976,ir:unified:Summary-statistics,976,0.3051927466886483,0.22773459169172314,0.3841396464064492
+pooled_across_celltypes,all_evaluable,strong_pos (>= +0.4),976,ir:unified:DeepSets,976,0.2914001697300877,0.22726004288504995,0.3683999989137382
+pooled_across_celltypes,all_evaluable,strong_pos (>= +0.4),976,Input_bag,976,0.333686071442219,0.27024799799742494,0.4437424254425608
+pooled_across_celltypes,all_evaluable,strong_pos (>= +0.4),976,sIB,976,0.333686071442219,0.27024799799742494,0.4437424254425608
+pooled_across_celltypes,all_evaluable,"weak_pos [+0.2, +0.4]",1562,Pooled_baseline,1532,-0.14470367447800234,-0.19638850056513632,-0.09720240339255787
+pooled_across_celltypes,all_evaluable,"weak_pos [+0.2, +0.4]",1562,Pooled+const,1562,-0.18634902345195556,-0.2753432956193022,-0.12169653023404625
+pooled_across_celltypes,all_evaluable,"weak_pos [+0.2, +0.4]",1562,Pooled+unified,1562,-0.15334510773051102,-0.26647831550786194,-0.0780509017284117
+pooled_across_celltypes,all_evaluable,"weak_pos [+0.2, +0.4]",1562,CellType_baseline,1562,0.14597530317675902,0.10727075603705115,0.19789536614721528
+pooled_across_celltypes,all_evaluable,"weak_pos [+0.2, +0.4]",1562,CellType+unified,1562,0.19760161946461557,0.15276912423145508,0.24595860234635117
+pooled_across_celltypes,all_evaluable,"weak_pos [+0.2, +0.4]",1562,CellType_eq_baseline,1562,0.15155201950966912,0.11351764188076169,0.20569915924421034
+pooled_across_celltypes,all_evaluable,"weak_pos [+0.2, +0.4]",1562,CellType_eq+unified,1562,0.18345259094298777,0.1273296011471718,0.23465825317218328
+pooled_across_celltypes,all_evaluable,"weak_pos [+0.2, +0.4]",1562,CellType+unified_ct_refit,1562,0.17591618795203937,0.12680439816442002,0.22654063564354956
+pooled_across_celltypes,all_evaluable,"weak_pos [+0.2, +0.4]",1562,CellType_eq+unified_ct_refit,1562,0.17706652076050286,0.12278741390751587,0.2311779742803078
+pooled_across_celltypes,all_evaluable,"weak_pos [+0.2, +0.4]",1562,LinearRidge_Mean+CellType+unified,1562,0.1848448393262734,0.14483701303260782,0.24756416806179754
+pooled_across_celltypes,all_evaluable,"weak_pos [+0.2, +0.4]",1562,LinearRidge_Mean+CellType_eq+unified,1562,0.17308021683821934,0.12234800752977604,0.24059134335698387
+pooled_across_celltypes,all_evaluable,"weak_pos [+0.2, +0.4]",1562,LinearRidge_MT_Mean+CellType+unified,1562,0.18498538380100496,0.14534929301045746,0.2459549320797896
+pooled_across_celltypes,all_evaluable,"weak_pos [+0.2, +0.4]",1562,LinearRidge_MT_Mean+CellType_eq+unified,1562,0.17145293886651128,0.12002641304911968,0.2368443813568247
+pooled_across_celltypes,all_evaluable,"weak_pos [+0.2, +0.4]",1562,replay:raw,1562,0.14143134039100747,0.09876818299418327,0.1942155099060951
+pooled_across_celltypes,all_evaluable,"weak_pos [+0.2, +0.4]",1562,replay:zero,1562,0.21759382671674599,0.18101793347630538,0.2806307815220017
+pooled_across_celltypes,all_evaluable,"weak_pos [+0.2, +0.4]",1562,replay:const,1562,0.08648996116985871,0.012127331500794846,0.16922324030484767
+pooled_across_celltypes,all_evaluable,"weak_pos [+0.2, +0.4]",1562,replay:unified,1562,0.11781037997427238,0.05535917884889817,0.19708457054816603
+pooled_across_celltypes,all_evaluable,"weak_pos [+0.2, +0.4]",1562,replay:old_genewise,1562,0.09969237086714675,0.02777726922296103,0.1761906515479447
+pooled_across_celltypes,all_evaluable,"weak_pos [+0.2, +0.4]",1562,ir:raw,1562,0.14693292018836188,0.10542833368281236,0.2077461414813433
+pooled_across_celltypes,all_evaluable,"weak_pos [+0.2, +0.4]",1562,ir:zero,1562,0.21787481973141376,0.18045856955113196,0.2844053085458756
+pooled_across_celltypes,all_evaluable,"weak_pos [+0.2, +0.4]",1562,ir:const,1562,0.0930487637273809,0.024546558170326808,0.17765342278098276
+pooled_across_celltypes,all_evaluable,"weak_pos [+0.2, +0.4]",1562,ir:unified,1562,0.12375743121581792,0.06629921974996594,0.20509380192897156
+pooled_across_celltypes,all_evaluable,"weak_pos [+0.2, +0.4]",1562,ir:old_genewise,1562,0.10484533960846384,0.037574778602686966,0.18631481550857126
+pooled_across_celltypes,all_evaluable,"weak_pos [+0.2, +0.4]",1562,replay:raw:Summary-statistics,1562,0.1559509099521904,0.10462966301141638,0.2104972779015252
+pooled_across_celltypes,all_evaluable,"weak_pos [+0.2, +0.4]",1562,replay:raw:DeepSets,1562,0.1269117708298245,0.08539133773775792,0.1799066826386934
+pooled_across_celltypes,all_evaluable,"weak_pos [+0.2, +0.4]",1562,replay:unified:Summary-statistics,1562,0.12416765550568372,0.05608853466255728,0.20577652303291732
+pooled_across_celltypes,all_evaluable,"weak_pos [+0.2, +0.4]",1562,replay:unified:DeepSets,1562,0.11145310444286118,0.0528836762905974,0.1882471023173736
+pooled_across_celltypes,all_evaluable,"weak_pos [+0.2, +0.4]",1562,ir:raw:Summary-statistics,1562,0.1506804512886459,0.09954361428312486,0.21259932748513005
+pooled_across_celltypes,all_evaluable,"weak_pos [+0.2, +0.4]",1562,ir:raw:DeepSets,1562,0.14318538908807796,0.10047052947379806,0.20493315743115342
+pooled_across_celltypes,all_evaluable,"weak_pos [+0.2, +0.4]",1562,ir:unified:Summary-statistics,1562,0.12786700069030407,0.06179724152074299,0.21199146359406895
+pooled_across_celltypes,all_evaluable,"weak_pos [+0.2, +0.4]",1562,ir:unified:DeepSets,1562,0.11964786174133168,0.07035811650316942,0.1987302627491597
+pooled_across_celltypes,all_evaluable,"weak_pos [+0.2, +0.4]",1562,Input_bag,1562,0.16813954291547137,0.10604439899003203,0.2591036337944014
+pooled_across_celltypes,all_evaluable,"weak_pos [+0.2, +0.4]",1562,sIB,1562,0.16813954291547137,0.10604439899003203,0.2591036337944014
+pooled_across_celltypes,train_cross_ct_r>=0.4,all,5036,Pooled_baseline,4938,-0.012886052784155846,-0.06148245574057802,0.019692989979350595
+pooled_across_celltypes,train_cross_ct_r>=0.4,all,5036,Pooled+const,5036,-0.08663369000205486,-0.18554457536573138,-0.016296189492610667
+pooled_across_celltypes,train_cross_ct_r>=0.4,all,5036,Pooled+unified,5036,-0.040072113483551164,-0.1664708307172135,0.042729996452220774
+pooled_across_celltypes,train_cross_ct_r>=0.4,all,5036,CellType_baseline,5036,0.10626716675134396,0.06827379909088037,0.15595550006405373
+pooled_across_celltypes,train_cross_ct_r>=0.4,all,5036,CellType+unified,5036,0.14391534465005457,0.09287628967901433,0.1948384325153731
+pooled_across_celltypes,train_cross_ct_r>=0.4,all,5036,CellType_eq_baseline,5036,0.1101713505738379,0.07291832101499382,0.15853729661603735
+pooled_across_celltypes,train_cross_ct_r>=0.4,all,5036,CellType_eq+unified,5036,0.130930857598848,0.07387880666126447,0.18489934336834993
+pooled_across_celltypes,train_cross_ct_r>=0.4,all,5036,CellType+unified_ct_refit,5036,0.13632881547893466,0.08220863119424951,0.18537015396293635
+pooled_across_celltypes,train_cross_ct_r>=0.4,all,5036,CellType_eq+unified_ct_refit,5036,0.13287003240339224,0.07495061296391192,0.18562802842541956
+pooled_across_celltypes,train_cross_ct_r>=0.4,all,5036,LinearRidge_Mean+CellType+unified,5036,0.14849176174632903,0.10026728757793195,0.21474737482101616
+pooled_across_celltypes,train_cross_ct_r>=0.4,all,5036,LinearRidge_Mean+CellType_eq+unified,5036,0.1354240246118723,0.08057671050801338,0.2054617619869058
+pooled_across_celltypes,train_cross_ct_r>=0.4,all,5036,LinearRidge_MT_Mean+CellType+unified,5036,0.14663142324977116,0.10030205210834627,0.20858039128832367
+pooled_across_celltypes,train_cross_ct_r>=0.4,all,5036,LinearRidge_MT_Mean+CellType_eq+unified,5036,0.13408932211553362,0.08081943083962238,0.19913451346249902
+pooled_across_celltypes,train_cross_ct_r>=0.4,all,5036,replay:raw,5036,0.15379531002048855,0.10426123027418419,0.2052027483401989
+pooled_across_celltypes,train_cross_ct_r>=0.4,all,5036,replay:zero,5036,0.17377190037039109,0.1457868553395317,0.23797084136719876
+pooled_across_celltypes,train_cross_ct_r>=0.4,all,5036,replay:const,5036,0.09068309349286321,0.017900219444235956,0.16673229033493084
+pooled_across_celltypes,train_cross_ct_r>=0.4,all,5036,replay:unified,5036,0.11029121075288685,0.04531605021214759,0.18603937785539196
+pooled_across_celltypes,train_cross_ct_r>=0.4,all,5036,replay:old_genewise,5036,0.1030359208129263,0.02951847143708674,0.1738080743617877
+pooled_across_celltypes,train_cross_ct_r>=0.4,all,5036,ir:raw,5036,0.14909266721717082,0.10900771202125963,0.21066605292053653
+pooled_across_celltypes,train_cross_ct_r>=0.4,all,5036,ir:zero,5036,0.17442643128207058,0.14683463457787946,0.24594761518955333
+pooled_across_celltypes,train_cross_ct_r>=0.4,all,5036,ir:const,5036,0.09478972895871217,0.024192005455171497,0.17679554777056605
+pooled_across_celltypes,train_cross_ct_r>=0.4,all,5036,ir:unified,5036,0.11487954118514083,0.05224946129016422,0.1965781509629865
+pooled_across_celltypes,train_cross_ct_r>=0.4,all,5036,ir:old_genewise,5036,0.10626421555234111,0.03344254692835007,0.18307982818617577
+pooled_across_celltypes,train_cross_ct_r>=0.4,all,5036,replay:raw:Summary-statistics,5036,0.16713093741489285,0.1168137348296856,0.2189892683268451
+pooled_across_celltypes,train_cross_ct_r>=0.4,all,5036,replay:raw:DeepSets,5036,0.14045968262608458,0.08539740452049763,0.19148473721949316
+pooled_across_celltypes,train_cross_ct_r>=0.4,all,5036,replay:unified:Summary-statistics,5036,0.10723232398172823,0.0361153252959779,0.1824481684519029
+pooled_across_celltypes,train_cross_ct_r>=0.4,all,5036,replay:unified:DeepSets,5036,0.11335009752404507,0.05452212815952704,0.18992701361645634
+pooled_across_celltypes,train_cross_ct_r>=0.4,all,5036,ir:raw:Summary-statistics,5036,0.15103929364255023,0.10394879263527737,0.21832436684896553
+pooled_across_celltypes,train_cross_ct_r>=0.4,all,5036,ir:raw:DeepSets,5036,0.14714604079179144,0.10942947597535213,0.20461287930099287
+pooled_across_celltypes,train_cross_ct_r>=0.4,all,5036,ir:unified:Summary-statistics,5036,0.11006188234146938,0.03907639637283887,0.191114109126265
+pooled_across_celltypes,train_cross_ct_r>=0.4,all,5036,ir:unified:DeepSets,5036,0.11969720002881241,0.0633902820768239,0.2023991624844569
+pooled_across_celltypes,train_cross_ct_r>=0.4,all,5036,Input_bag,5036,-0.05158819205681797,-0.10295296715287242,0.03539209748899031
+pooled_across_celltypes,train_cross_ct_r>=0.4,all,5036,sIB,5036,0.13940978269810678,0.11111847170262945,0.15950716309665203
+pooled_across_celltypes,train_cross_ct_r>=0.4,"mod_neg (-0.4, -0.2]",931,Pooled_baseline,923,0.036847590576650886,-0.01898467336808388,0.07414179359977163
+pooled_across_celltypes,train_cross_ct_r>=0.4,"mod_neg (-0.4, -0.2]",931,Pooled+const,931,-0.0679497003050844,-0.16078677073480643,-0.0031765303421062304
+pooled_across_celltypes,train_cross_ct_r>=0.4,"mod_neg (-0.4, -0.2]",931,Pooled+unified,931,-0.01784032294236376,-0.1394263818729679,0.07064622601662117
+pooled_across_celltypes,train_cross_ct_r>=0.4,"mod_neg (-0.4, -0.2]",931,CellType_baseline,931,0.04760208315664143,0.01290676832991688,0.09119342451945289
+pooled_across_celltypes,train_cross_ct_r>=0.4,"mod_neg (-0.4, -0.2]",931,CellType+unified,931,0.08441907179823399,0.028140297319347116,0.1419888090096311
+pooled_across_celltypes,train_cross_ct_r>=0.4,"mod_neg (-0.4, -0.2]",931,CellType_eq_baseline,931,0.05814879070098723,0.020325586671605438,0.10268263236638749
+pooled_across_celltypes,train_cross_ct_r>=0.4,"mod_neg (-0.4, -0.2]",931,CellType_eq+unified,931,0.0710247325177508,0.0075916655901995655,0.1355928210266238
+pooled_across_celltypes,train_cross_ct_r>=0.4,"mod_neg (-0.4, -0.2]",931,CellType+unified_ct_refit,931,0.08334620982311637,0.02744385594051752,0.13497770135025072
+pooled_across_celltypes,train_cross_ct_r>=0.4,"mod_neg (-0.4, -0.2]",931,CellType_eq+unified_ct_refit,931,0.07828610701865271,0.01692210394558092,0.1363061684535353
+pooled_across_celltypes,train_cross_ct_r>=0.4,"mod_neg (-0.4, -0.2]",931,LinearRidge_Mean+CellType+unified,931,0.11417240117562352,0.04645592586082685,0.186519101601723
+pooled_across_celltypes,train_cross_ct_r>=0.4,"mod_neg (-0.4, -0.2]",931,LinearRidge_Mean+CellType_eq+unified,931,0.10203148087143793,0.03309001867710602,0.17566458265000662
+pooled_across_celltypes,train_cross_ct_r>=0.4,"mod_neg (-0.4, -0.2]",931,LinearRidge_MT_Mean+CellType+unified,931,0.10895663591689374,0.04067248408111787,0.18073802644864465
+pooled_across_celltypes,train_cross_ct_r>=0.4,"mod_neg (-0.4, -0.2]",931,LinearRidge_MT_Mean+CellType_eq+unified,931,0.0981605576664653,0.02777903759039779,0.17297212309667065
+pooled_across_celltypes,train_cross_ct_r>=0.4,"mod_neg (-0.4, -0.2]",931,replay:raw,931,0.14808090226994627,0.08121542609536461,0.2034991365096133
+pooled_across_celltypes,train_cross_ct_r>=0.4,"mod_neg (-0.4, -0.2]",931,replay:zero,931,0.14166200788112704,0.09542742892349715,0.1923871913502513
+pooled_across_celltypes,train_cross_ct_r>=0.4,"mod_neg (-0.4, -0.2]",931,replay:const,931,0.08049863372097528,0.013322410528614492,0.1329356730875921
+pooled_across_celltypes,train_cross_ct_r>=0.4,"mod_neg (-0.4, -0.2]",931,replay:unified,931,0.09588777674169723,0.02716270658741193,0.1543870737358092
+pooled_across_celltypes,train_cross_ct_r>=0.4,"mod_neg (-0.4, -0.2]",931,replay:old_genewise,931,0.09228957580192815,0.015385362309799349,0.15220094328861702
+pooled_across_celltypes,train_cross_ct_r>=0.4,"mod_neg (-0.4, -0.2]",931,ir:raw,931,0.1417976044721479,0.0877964639013921,0.1907091110479822
+pooled_across_celltypes,train_cross_ct_r>=0.4,"mod_neg (-0.4, -0.2]",931,ir:zero,931,0.14274813681365778,0.09650503975140058,0.19659042175510774
+pooled_across_celltypes,train_cross_ct_r>=0.4,"mod_neg (-0.4, -0.2]",931,ir:const,931,0.08476576234363559,0.01577687266196569,0.14059074505247257
+pooled_across_celltypes,train_cross_ct_r>=0.4,"mod_neg (-0.4, -0.2]",931,ir:unified,931,0.09840978629915258,0.02588641747373885,0.16406221762523415
+pooled_across_celltypes,train_cross_ct_r>=0.4,"mod_neg (-0.4, -0.2]",931,ir:old_genewise,931,0.09325088922296226,0.014895576355577506,0.1560513698263181
+pooled_across_celltypes,train_cross_ct_r>=0.4,"mod_neg (-0.4, -0.2]",931,replay:raw:Summary-statistics,931,0.15838635049161365,0.09738087140186262,0.21640929623322294
+pooled_across_celltypes,train_cross_ct_r>=0.4,"mod_neg (-0.4, -0.2]",931,replay:raw:DeepSets,931,0.13777545404827907,0.06375905410664631,0.19351801513541614
+pooled_across_celltypes,train_cross_ct_r>=0.4,"mod_neg (-0.4, -0.2]",931,replay:unified:Summary-statistics,931,0.08764414365918127,0.01026123590407661,0.15148394354207628
+pooled_across_celltypes,train_cross_ct_r>=0.4,"mod_neg (-0.4, -0.2]",931,replay:unified:DeepSets,931,0.10413140982421323,0.04140792910090034,0.1597147112960017
+pooled_across_celltypes,train_cross_ct_r>=0.4,"mod_neg (-0.4, -0.2]",931,ir:raw:Summary-statistics,931,0.14141599539021665,0.08146650835483937,0.20082711172792822
+pooled_across_celltypes,train_cross_ct_r>=0.4,"mod_neg (-0.4, -0.2]",931,ir:raw:DeepSets,931,0.1421792135540793,0.09107111440652997,0.1821828850861389
+pooled_across_celltypes,train_cross_ct_r>=0.4,"mod_neg (-0.4, -0.2]",931,ir:unified:Summary-statistics,931,0.08999937882859473,0.011809230087196672,0.15802953190558686
+pooled_across_celltypes,train_cross_ct_r>=0.4,"mod_neg (-0.4, -0.2]",931,ir:unified:DeepSets,931,0.10682019376971044,0.0384170899138277,0.17297578224936216
+pooled_across_celltypes,train_cross_ct_r>=0.4,"mod_neg (-0.4, -0.2]",931,Input_bag,931,-0.15027847197557187,-0.2068469211725136,-0.07637778299669504
+pooled_across_celltypes,train_cross_ct_r>=0.4,"mod_neg (-0.4, -0.2]",931,sIB,931,0.15027847197557187,0.07637778299669497,0.2068469211725136
+pooled_across_celltypes,train_cross_ct_r>=0.4,"near_zero (-0.2, +0.2)",2465,Pooled_baseline,2423,-0.024150355964855475,-0.07898918863564224,0.010089880776716388
+pooled_across_celltypes,train_cross_ct_r>=0.4,"near_zero (-0.2, +0.2)",2465,Pooled+const,2465,-0.11457654913314712,-0.23455560018891441,-0.030508299440730746
+pooled_across_celltypes,train_cross_ct_r>=0.4,"near_zero (-0.2, +0.2)",2465,Pooled+unified,2465,-0.06990284225578339,-0.21262585506435863,0.024009421475834826
+pooled_across_celltypes,train_cross_ct_r>=0.4,"near_zero (-0.2, +0.2)",2465,CellType_baseline,2465,0.04234024667606143,-0.008076968003909883,0.09793079111623412
+pooled_across_celltypes,train_cross_ct_r>=0.4,"near_zero (-0.2, +0.2)",2465,CellType+unified,2465,0.07998410649526266,0.01734238485475553,0.13906167302351657
+pooled_across_celltypes,train_cross_ct_r>=0.4,"near_zero (-0.2, +0.2)",2465,CellType_eq_baseline,2465,0.04285706994575734,-0.005273741615546125,0.09610538288271589
+pooled_across_celltypes,train_cross_ct_r>=0.4,"near_zero (-0.2, +0.2)",2465,CellType_eq+unified,2465,0.06579441518589592,-0.006453803383522552,0.1291907921023201
+pooled_across_celltypes,train_cross_ct_r>=0.4,"near_zero (-0.2, +0.2)",2465,CellType+unified_ct_refit,2465,0.07105068697360788,0.005460810826538827,0.12573126753852182
+pooled_across_celltypes,train_cross_ct_r>=0.4,"near_zero (-0.2, +0.2)",2465,CellType_eq+unified_ct_refit,2465,0.06657739826096828,-0.0043585145264067844,0.1244695893610492
+pooled_across_celltypes,train_cross_ct_r>=0.4,"near_zero (-0.2, +0.2)",2465,LinearRidge_Mean+CellType+unified,2465,0.07746737373512219,0.022202364145130254,0.15620251167952315
+pooled_across_celltypes,train_cross_ct_r>=0.4,"near_zero (-0.2, +0.2)",2465,LinearRidge_Mean+CellType_eq+unified,2465,0.06293154445284257,-0.0023254042457443026,0.14418787406708258
+pooled_across_celltypes,train_cross_ct_r>=0.4,"near_zero (-0.2, +0.2)",2465,LinearRidge_MT_Mean+CellType+unified,2465,0.07525195561706725,0.020833773080002685,0.14503874026742425
+pooled_across_celltypes,train_cross_ct_r>=0.4,"near_zero (-0.2, +0.2)",2465,LinearRidge_MT_Mean+CellType_eq+unified,2465,0.06144504582638459,-0.0033498595269172327,0.1354816873302312
+pooled_across_celltypes,train_cross_ct_r>=0.4,"near_zero (-0.2, +0.2)",2465,replay:raw,2465,0.10025165053562618,0.04821381231871958,0.1539831562136556
+pooled_across_celltypes,train_cross_ct_r>=0.4,"near_zero (-0.2, +0.2)",2465,replay:zero,2465,0.11113667040644729,0.08106579979055027,0.18707795334129804
+pooled_across_celltypes,train_cross_ct_r>=0.4,"near_zero (-0.2, +0.2)",2465,replay:const,2465,0.01990799599318873,-0.06562342969509646,0.10856207435446415
+pooled_across_celltypes,train_cross_ct_r>=0.4,"near_zero (-0.2, +0.2)",2465,replay:unified,2465,0.040859942401524484,-0.03426475874201448,0.1303892854191569
+pooled_across_celltypes,train_cross_ct_r>=0.4,"near_zero (-0.2, +0.2)",2465,replay:old_genewise,2465,0.03778062145202103,-0.047437450022359745,0.11923076169273529
+pooled_across_celltypes,train_cross_ct_r>=0.4,"near_zero (-0.2, +0.2)",2465,ir:raw,2465,0.0895947133776749,0.045690564962858025,0.16207225094709904
+pooled_across_celltypes,train_cross_ct_r>=0.4,"near_zero (-0.2, +0.2)",2465,ir:zero,2465,0.11081847609230983,0.0812643986692256,0.19470328774501905
+pooled_across_celltypes,train_cross_ct_r>=0.4,"near_zero (-0.2, +0.2)",2465,ir:const,2465,0.02369372119879224,-0.05909535002901754,0.11889599989639803
+pooled_across_celltypes,train_cross_ct_r>=0.4,"near_zero (-0.2, +0.2)",2465,ir:unified,2465,0.045807374955447976,-0.027086327847658305,0.1405384939638805
+pooled_across_celltypes,train_cross_ct_r>=0.4,"near_zero (-0.2, +0.2)",2465,ir:old_genewise,2465,0.04111439833549364,-0.04297948177841144,0.12870681411351564
+pooled_across_celltypes,train_cross_ct_r>=0.4,"near_zero (-0.2, +0.2)",2465,replay:raw:Summary-statistics,2465,0.11653352957612591,0.06428654334440072,0.1701739615371297
+pooled_across_celltypes,train_cross_ct_r>=0.4,"near_zero (-0.2, +0.2)",2465,replay:raw:DeepSets,2465,0.08396977149512642,0.022255060753453598,0.14056810273514558
+pooled_across_celltypes,train_cross_ct_r>=0.4,"near_zero (-0.2, +0.2)",2465,replay:unified:Summary-statistics,2465,0.03589690003483103,-0.044115292339352255,0.12275492736037778
+pooled_across_celltypes,train_cross_ct_r>=0.4,"near_zero (-0.2, +0.2)",2465,replay:unified:DeepSets,2465,0.045822984768218014,-0.022765892339300743,0.13807824143915465
+pooled_across_celltypes,train_cross_ct_r>=0.4,"near_zero (-0.2, +0.2)",2465,ir:raw:Summary-statistics,2465,0.09303449536715261,0.04430062457703237,0.17113748175134327
+pooled_across_celltypes,train_cross_ct_r>=0.4,"near_zero (-0.2, +0.2)",2465,ir:raw:DeepSets,2465,0.0861549313881971,0.0417977404441594,0.1541348660344361
+pooled_across_celltypes,train_cross_ct_r>=0.4,"near_zero (-0.2, +0.2)",2465,ir:unified:Summary-statistics,2465,0.03848962171477379,-0.04272999291796981,0.13328901818862154
+pooled_across_celltypes,train_cross_ct_r>=0.4,"near_zero (-0.2, +0.2)",2465,ir:unified:DeepSets,2465,0.053125128196122126,-0.01320512714511987,0.14854324541433309
+pooled_across_celltypes,train_cross_ct_r>=0.4,"near_zero (-0.2, +0.2)",2465,Input_bag,2465,-0.038898748310512994,-0.09891063763722066,0.05171528698311935
+pooled_across_celltypes,train_cross_ct_r>=0.4,"near_zero (-0.2, +0.2)",2465,sIB,2465,0.05188496425818941,0.03459970691770036,0.06601377621278877
+pooled_across_celltypes,train_cross_ct_r>=0.4,strong_neg (<= -0.4),628,Pooled_baseline,608,0.21835423811931884,0.1645861393199582,0.2718687949459566
+pooled_across_celltypes,train_cross_ct_r>=0.4,strong_neg (<= -0.4),628,Pooled+const,628,0.12818523073754237,0.06551292511984995,0.17217285396983897
+pooled_across_celltypes,train_cross_ct_r>=0.4,strong_neg (<= -0.4),628,Pooled+unified,628,0.19558421938995182,0.09028458663975371,0.2700808321030224
+pooled_across_celltypes,train_cross_ct_r>=0.4,strong_neg (<= -0.4),628,CellType_baseline,628,0.2853143054657306,0.24602510070308106,0.3546392255652838
+pooled_across_celltypes,train_cross_ct_r>=0.4,strong_neg (<= -0.4),628,CellType+unified,628,0.32065365632244613,0.2684546330134846,0.3825058372707352
+pooled_across_celltypes,train_cross_ct_r>=0.4,strong_neg (<= -0.4),628,CellType_eq_baseline,628,0.29191483802562795,0.25320340851205886,0.3626232251107896
+pooled_across_celltypes,train_cross_ct_r>=0.4,strong_neg (<= -0.4),628,CellType_eq+unified,628,0.31118600083568243,0.2647408168329216,0.3750934952049972
+pooled_across_celltypes,train_cross_ct_r>=0.4,strong_neg (<= -0.4),628,CellType+unified_ct_refit,628,0.325583943657192,0.27333405001450656,0.3878944428732178
+pooled_across_celltypes,train_cross_ct_r>=0.4,strong_neg (<= -0.4),628,CellType_eq+unified_ct_refit,628,0.3202483821910574,0.2730003527419037,0.38269583644643873
+pooled_across_celltypes,train_cross_ct_r>=0.4,strong_neg (<= -0.4),628,LinearRidge_Mean+CellType+unified,628,0.35444462649876673,0.297847826924717,0.41990235247936514
+pooled_across_celltypes,train_cross_ct_r>=0.4,strong_neg (<= -0.4),628,LinearRidge_Mean+CellType_eq+unified,628,0.3409671008397124,0.287111431701766,0.40696861290250785
+pooled_across_celltypes,train_cross_ct_r>=0.4,strong_neg (<= -0.4),628,LinearRidge_MT_Mean+CellType+unified,628,0.3540446549204513,0.29776117718266765,0.4182776639896949
+pooled_across_celltypes,train_cross_ct_r>=0.4,strong_neg (<= -0.4),628,LinearRidge_MT_Mean+CellType_eq+unified,628,0.34202994457771524,0.28764804935376365,0.4055473821984092
+pooled_across_celltypes,train_cross_ct_r>=0.4,strong_neg (<= -0.4),628,replay:raw,628,0.36694585492356196,0.3035261841184784,0.41753247087653456
+pooled_across_celltypes,train_cross_ct_r>=0.4,strong_neg (<= -0.4),628,replay:zero,628,0.36387637486363605,0.31070775801526607,0.40826326643135274
+pooled_across_celltypes,train_cross_ct_r>=0.4,strong_neg (<= -0.4),628,replay:const,628,0.33533894449499557,0.2787647717174487,0.37168662385671225
+pooled_across_celltypes,train_cross_ct_r>=0.4,strong_neg (<= -0.4),628,replay:unified,628,0.340161974437452,0.2800501880314486,0.3856182806036891
+pooled_across_celltypes,train_cross_ct_r>=0.4,strong_neg (<= -0.4),628,replay:old_genewise,628,0.3329912833097545,0.269766833566452,0.38354509776102513
+pooled_across_celltypes,train_cross_ct_r>=0.4,strong_neg (<= -0.4),628,ir:raw,628,0.3712893838291927,0.3158635611926504,0.4132567943130905
+pooled_across_celltypes,train_cross_ct_r>=0.4,strong_neg (<= -0.4),628,ir:zero,628,0.3657902872074848,0.3127458635713369,0.4098946375164392
+pooled_across_celltypes,train_cross_ct_r>=0.4,strong_neg (<= -0.4),628,ir:const,628,0.33731990762245545,0.2783500522778916,0.375860405561874
+pooled_across_celltypes,train_cross_ct_r>=0.4,strong_neg (<= -0.4),628,ir:unified,628,0.343761524215346,0.2826192738605233,0.39141505379493075
+pooled_across_celltypes,train_cross_ct_r>=0.4,strong_neg (<= -0.4),628,ir:old_genewise,628,0.33528242811682296,0.27018503218636397,0.3870318150861195
+pooled_across_celltypes,train_cross_ct_r>=0.4,strong_neg (<= -0.4),628,replay:raw:Summary-statistics,628,0.36888356689312096,0.3058395003047926,0.42242059725754444
+pooled_across_celltypes,train_cross_ct_r>=0.4,strong_neg (<= -0.4),628,replay:raw:DeepSets,628,0.3650081429540028,0.2997262652794719,0.41378889377661937
+pooled_across_celltypes,train_cross_ct_r>=0.4,strong_neg (<= -0.4),628,replay:unified:Summary-statistics,628,0.33711969205599773,0.2705319205877963,0.3886803039012229
+pooled_across_celltypes,train_cross_ct_r>=0.4,strong_neg (<= -0.4),628,replay:unified:DeepSets,628,0.3432042568189064,0.2880082133646751,0.38455003986527725
+pooled_across_celltypes,train_cross_ct_r>=0.4,strong_neg (<= -0.4),628,ir:raw:Summary-statistics,628,0.3685724042411941,0.31133383329873643,0.4185436948262656
+pooled_across_celltypes,train_cross_ct_r>=0.4,strong_neg (<= -0.4),628,ir:raw:DeepSets,628,0.37400636341719157,0.31617092588359236,0.4093209504230372
+pooled_across_celltypes,train_cross_ct_r>=0.4,strong_neg (<= -0.4),628,ir:unified:Summary-statistics,628,0.34059785755645633,0.27505040258948904,0.3915238964418797
+pooled_across_celltypes,train_cross_ct_r>=0.4,strong_neg (<= -0.4),628,ir:unified:DeepSets,628,0.34692519087423557,0.28953995768065527,0.3920420310003377
+pooled_across_celltypes,train_cross_ct_r>=0.4,strong_neg (<= -0.4),628,Input_bag,628,-0.364861014781397,-0.426371632254618,-0.25662111690780204
+pooled_across_celltypes,train_cross_ct_r>=0.4,strong_neg (<= -0.4),628,sIB,628,0.364861014781397,0.256621116907802,0.42637163225461794
+pooled_across_celltypes,train_cross_ct_r>=0.4,strong_pos (>= +0.4),352,Pooled_baseline,343,-0.25458686602762937,-0.3286824042382885,-0.19935957795698883
+pooled_across_celltypes,train_cross_ct_r>=0.4,strong_pos (>= +0.4),352,Pooled+const,352,-0.21316705708780415,-0.29537062516002166,-0.14724444580371338
+pooled_across_celltypes,train_cross_ct_r>=0.4,strong_pos (>= +0.4),352,Pooled+unified,352,-0.16869328588078591,-0.2840215380226901,-0.09748318607371229
+pooled_across_celltypes,train_cross_ct_r>=0.4,strong_pos (>= +0.4),352,CellType_baseline,352,0.3441621918854098,0.3075019807008057,0.4112626084607491
+pooled_across_celltypes,train_cross_ct_r>=0.4,strong_pos (>= +0.4),352,CellType+unified,352,0.37390053128689493,0.33541145484986395,0.43330959080706005
+pooled_across_celltypes,train_cross_ct_r>=0.4,strong_pos (>= +0.4),352,CellType_eq_baseline,352,0.34896721102409106,0.3126027011375652,0.41808979390187745
+pooled_across_celltypes,train_cross_ct_r>=0.4,strong_pos (>= +0.4),352,CellType_eq+unified,352,0.3554420484818212,0.30876445327645835,0.41716532629619435
+pooled_across_celltypes,train_cross_ct_r>=0.4,strong_pos (>= +0.4),352,CellType+unified_ct_refit,352,0.3546404353222535,0.3070125166312584,0.40977967807440036
+pooled_across_celltypes,train_cross_ct_r>=0.4,strong_pos (>= +0.4),352,CellType_eq+unified_ct_refit,352,0.3567423107195834,0.3097756843854815,0.4138643716979487
+pooled_across_celltypes,train_cross_ct_r>=0.4,strong_pos (>= +0.4),352,LinearRidge_Mean+CellType+unified,352,0.369585575409439,0.32444909480860773,0.4482772394926711
+pooled_across_celltypes,train_cross_ct_r>=0.4,strong_pos (>= +0.4),352,LinearRidge_Mean+CellType_eq+unified,352,0.3504354073956346,0.29627968849101877,0.43111373758748345
+pooled_across_celltypes,train_cross_ct_r>=0.4,strong_pos (>= +0.4),352,LinearRidge_MT_Mean+CellType+unified,352,0.3754645449247722,0.32620081020560826,0.4533649029183991
+pooled_across_celltypes,train_cross_ct_r>=0.4,strong_pos (>= +0.4),352,LinearRidge_MT_Mean+CellType_eq+unified,352,0.3585379582538674,0.30285063547365776,0.4404129302044994
+pooled_across_celltypes,train_cross_ct_r>=0.4,strong_pos (>= +0.4),352,replay:raw,352,0.24468281087599275,0.1790303421497432,0.31061857505694
+pooled_across_celltypes,train_cross_ct_r>=0.4,strong_pos (>= +0.4),352,replay:zero,352,0.36335809077286335,0.30511290889639536,0.4526389178620813
+pooled_across_celltypes,train_cross_ct_r>=0.4,strong_pos (>= +0.4),352,replay:const,352,0.23380617961583872,0.15367193614687744,0.32108518511758377
+pooled_across_celltypes,train_cross_ct_r>=0.4,strong_pos (>= +0.4),352,replay:unified,352,0.26758690331133506,0.19943171939463922,0.3545739989161952
+pooled_across_celltypes,train_cross_ct_r>=0.4,strong_pos (>= +0.4),352,replay:old_genewise,352,0.23970525213422944,0.17052592803087332,0.32333135502822136
+pooled_across_celltypes,train_cross_ct_r>=0.4,strong_pos (>= +0.4),352,ir:raw,352,0.26242006888313707,0.1983424207455505,0.3376493675229611
+pooled_across_celltypes,train_cross_ct_r>=0.4,strong_pos (>= +0.4),352,ir:zero,352,0.36366316764044043,0.3087169821110681,0.45765423430239455
+pooled_across_celltypes,train_cross_ct_r>=0.4,strong_pos (>= +0.4),352,ir:const,352,0.2351391979232888,0.1603305899484348,0.3266313960174479
+pooled_across_celltypes,train_cross_ct_r>=0.4,strong_pos (>= +0.4),352,ir:unified,352,0.2696707648412194,0.2032150419007562,0.3587969586266208
+pooled_across_celltypes,train_cross_ct_r>=0.4,strong_pos (>= +0.4),352,ir:old_genewise,352,0.24380055708180706,0.1772342040861133,0.327360239469056
+pooled_across_celltypes,train_cross_ct_r>=0.4,strong_pos (>= +0.4),352,replay:raw:Summary-statistics,352,0.2575891911119184,0.1694739002436782,0.3239300628474179
+pooled_across_celltypes,train_cross_ct_r>=0.4,strong_pos (>= +0.4),352,replay:raw:DeepSets,352,0.23177643064006695,0.18210619088064117,0.3051998284664535
+pooled_across_celltypes,train_cross_ct_r>=0.4,strong_pos (>= +0.4),352,replay:unified:Summary-statistics,352,0.27640508166076344,0.19919698272535044,0.36733971816588745
+pooled_across_celltypes,train_cross_ct_r>=0.4,strong_pos (>= +0.4),352,replay:unified:DeepSets,352,0.2587687249619068,0.19816650975062944,0.34581314547854664
+pooled_across_celltypes,train_cross_ct_r>=0.4,strong_pos (>= +0.4),352,ir:raw:Summary-statistics,352,0.25950515709038435,0.1679248839282057,0.33607008661975074
+pooled_across_celltypes,train_cross_ct_r>=0.4,strong_pos (>= +0.4),352,ir:raw:DeepSets,352,0.2653349806758898,0.21831343826049632,0.34251891032353776
+pooled_across_celltypes,train_cross_ct_r>=0.4,strong_pos (>= +0.4),352,ir:unified:Summary-statistics,352,0.2759641084925176,0.19920000139198457,0.3681110283546083
+pooled_across_celltypes,train_cross_ct_r>=0.4,strong_pos (>= +0.4),352,ir:unified:DeepSets,352,0.26337742118992113,0.2047400316777818,0.3528485402900659
+pooled_across_celltypes,train_cross_ct_r>=0.4,strong_pos (>= +0.4),352,Input_bag,352,0.3291863912602549,0.25822483006162983,0.45151715614514387
+pooled_across_celltypes,train_cross_ct_r>=0.4,strong_pos (>= +0.4),352,sIB,352,0.3291863912602549,0.25822483006162983,0.45151715614514387
+pooled_across_celltypes,train_cross_ct_r>=0.4,"weak_pos [+0.2, +0.4]",660,Pooled_baseline,641,-0.13192109824747972,-0.19835747423160005,-0.06645876659016592
+pooled_across_celltypes,train_cross_ct_r>=0.4,"weak_pos [+0.2, +0.4]",660,Pooled+const,660,-0.14554608948693523,-0.2552372637744309,-0.058334015426237375
+pooled_across_celltypes,train_cross_ct_r>=0.4,"weak_pos [+0.2, +0.4]",660,Pooled+unified,660,-0.1156517724699543,-0.2471751753658305,-0.033785751808890936
+pooled_across_celltypes,train_cross_ct_r>=0.4,"weak_pos [+0.2, +0.4]",660,CellType_baseline,660,0.1305344377398498,0.06982045562338034,0.1975750435601513
+pooled_across_celltypes,train_cross_ct_r>=0.4,"weak_pos [+0.2, +0.4]",660,CellType+unified,660,0.17578668805941539,0.11642106294454092,0.23772381335483259
+pooled_across_celltypes,train_cross_ct_r>=0.4,"weak_pos [+0.2, +0.4]",660,CellType_eq_baseline,660,0.13467385359145742,0.07286056425568521,0.2021050190892054
+pooled_across_celltypes,train_cross_ct_r>=0.4,"weak_pos [+0.2, +0.4]",660,CellType_eq+unified,660,0.1674547422274696,0.10243366168097175,0.2273391828081069
+pooled_across_celltypes,train_cross_ct_r>=0.4,"weak_pos [+0.2, +0.4]",660,CellType+unified_ct_refit,660,0.15835833358560625,0.08830743635770819,0.22217267105070726
+pooled_across_celltypes,train_cross_ct_r>=0.4,"weak_pos [+0.2, +0.4]",660,CellType_eq+unified_ct_refit,660,0.15976750522205063,0.08901695313869086,0.22607211933857305
+pooled_across_celltypes,train_cross_ct_r>=0.4,"weak_pos [+0.2, +0.4]",660,LinearRidge_Mean+CellType+unified,660,0.14828421578421583,0.11071347079203042,0.23036031881339222
+pooled_across_celltypes,train_cross_ct_r>=0.4,"weak_pos [+0.2, +0.4]",660,LinearRidge_Mean+CellType_eq+unified,660,0.14302609007154465,0.09519632621040197,0.2290696769410327
+pooled_across_celltypes,train_cross_ct_r>=0.4,"weak_pos [+0.2, +0.4]",660,LinearRidge_MT_Mean+CellType+unified,660,0.14696603901149352,0.10956534678096094,0.22534880489322293
+pooled_across_celltypes,train_cross_ct_r>=0.4,"weak_pos [+0.2, +0.4]",660,LinearRidge_MT_Mean+CellType_eq+unified,660,0.13852142806688256,0.09069759422450996,0.21988045432710282
+pooled_across_celltypes,train_cross_ct_r>=0.4,"weak_pos [+0.2, +0.4]",660,replay:raw,660,0.1105442369078732,0.06333596356888724,0.18946613252007705
+pooled_across_celltypes,train_cross_ct_r>=0.4,"weak_pos [+0.2, +0.4]",660,replay:zero,660,0.17099948031766213,0.1389304693463864,0.25980961889505844
+pooled_across_celltypes,train_cross_ct_r>=0.4,"weak_pos [+0.2, +0.4]",660,replay:const,660,0.06025755809846718,-0.02213886982528929,0.17920643952294293
+pooled_across_celltypes,train_cross_ct_r>=0.4,"weak_pos [+0.2, +0.4]",660,replay:unified,660,0.08730749889840797,0.01988942140217172,0.20052872439034705
+pooled_across_celltypes,train_cross_ct_r>=0.4,"weak_pos [+0.2, +0.4]",660,replay:old_genewise,660,0.07021711453529637,-0.0057754318505112015,0.1832787132186257
+pooled_across_celltypes,train_cross_ct_r>=0.4,"weak_pos [+0.2, +0.4]",660,ir:raw,660,0.10973414632505535,0.07102489739662639,0.20058369533314951
+pooled_across_celltypes,train_cross_ct_r>=0.4,"weak_pos [+0.2, +0.4]",660,ir:zero,660,0.17366623275714194,0.14202940162912728,0.26562932020429586
+pooled_across_celltypes,train_cross_ct_r>=0.4,"weak_pos [+0.2, +0.4]",660,ir:const,660,0.06883822406549679,-0.007043402325071819,0.19457713578653496
+pooled_across_celltypes,train_cross_ct_r>=0.4,"weak_pos [+0.2, +0.4]",660,ir:unified,660,0.0957459585868677,0.034487680760142865,0.21585639984466995
+pooled_across_celltypes,train_cross_ct_r>=0.4,"weak_pos [+0.2, +0.4]",660,ir:old_genewise,660,0.07667857395130122,0.005962537864785163,0.1998059413229012
+pooled_across_celltypes,train_cross_ct_r>=0.4,"weak_pos [+0.2, +0.4]",660,replay:raw:Summary-statistics,660,0.1282246709519436,0.07519132493920014,0.2029773442760606
+pooled_across_celltypes,train_cross_ct_r>=0.4,"weak_pos [+0.2, +0.4]",660,replay:raw:DeepSets,660,0.09286380286380284,0.037225210188161016,0.17830307697005243
+pooled_across_celltypes,train_cross_ct_r>=0.4,"weak_pos [+0.2, +0.4]",660,replay:unified:Summary-statistics,660,0.09232374527829076,0.022677808336962854,0.21048118120012194
+pooled_across_celltypes,train_cross_ct_r>=0.4,"weak_pos [+0.2, +0.4]",660,replay:unified:DeepSets,660,0.08229125251852523,0.01613337579017447,0.19203994081285516
+pooled_across_celltypes,train_cross_ct_r>=0.4,"weak_pos [+0.2, +0.4]",660,ir:raw:Summary-statistics,660,0.11641859823678001,0.06629677432004301,0.20676010754231822
+pooled_across_celltypes,train_cross_ct_r>=0.4,"weak_pos [+0.2, +0.4]",660,ir:raw:DeepSets,660,0.10304969441333076,0.06633259849433294,0.196269556942416
+pooled_across_celltypes,train_cross_ct_r>=0.4,"weak_pos [+0.2, +0.4]",660,ir:unified:Summary-statistics,660,0.09783405987951439,0.02667356577764586,0.22123723396236755
+pooled_across_celltypes,train_cross_ct_r>=0.4,"weak_pos [+0.2, +0.4]",660,ir:unified:DeepSets,660,0.09365785729422094,0.04167655897226001,0.20913524278229675
+pooled_across_celltypes,train_cross_ct_r>=0.4,"weak_pos [+0.2, +0.4]",660,Input_bag,660,0.13523582478127924,0.07308434480985028,0.23114089138819055
+pooled_across_celltypes,train_cross_ct_r>=0.4,"weak_pos [+0.2, +0.4]",660,sIB,660,0.13523582478127924,0.07308434480985028,0.23114089138819055
+pooled_across_celltypes,train_split_ctrl_r>=0.6,all,8374,Pooled_baseline,8251,-0.018049360765430095,-0.059379151164446795,0.012442655234981682
+pooled_across_celltypes,train_split_ctrl_r>=0.6,all,8374,Pooled+const,8374,-0.09099459875996374,-0.175022700394493,-0.030328889396834903
+pooled_across_celltypes,train_split_ctrl_r>=0.6,all,8374,Pooled+unified,8374,-0.04232103975953986,-0.1556866154061298,0.033381308042470664
+pooled_across_celltypes,train_split_ctrl_r>=0.6,all,8374,CellType_baseline,8374,0.1509868015617485,0.1244829145429242,0.19505077115567196
+pooled_across_celltypes,train_split_ctrl_r>=0.6,all,8374,CellType+unified,8374,0.18735024031775907,0.14325081730066175,0.23108981080625676
+pooled_across_celltypes,train_split_ctrl_r>=0.6,all,8374,CellType_eq_baseline,8374,0.15446367980882175,0.12986425770994736,0.19868522757230211
+pooled_across_celltypes,train_split_ctrl_r>=0.6,all,8374,CellType_eq+unified,8374,0.1756307103453033,0.1232875831105917,0.22362797775061335
+pooled_across_celltypes,train_split_ctrl_r>=0.6,all,8374,CellType+unified_ct_refit,8374,0.17932086025589744,0.13393057902083,0.22128953240400906
+pooled_across_celltypes,train_split_ctrl_r>=0.6,all,8374,CellType_eq+unified_ct_refit,8374,0.17581466380128916,0.12500105725669344,0.2223396583378385
+pooled_across_celltypes,train_split_ctrl_r>=0.6,all,8374,LinearRidge_Mean+CellType+unified,8374,0.20385823872807404,0.1579473437577799,0.25740054189171124
+pooled_across_celltypes,train_split_ctrl_r>=0.6,all,8374,LinearRidge_Mean+CellType_eq+unified,8374,0.19111784243143198,0.13691226445609786,0.24801772879654993
+pooled_across_celltypes,train_split_ctrl_r>=0.6,all,8374,LinearRidge_MT_Mean+CellType+unified,8374,0.20051548443595274,0.15515357087257453,0.25106760218356394
+pooled_across_celltypes,train_split_ctrl_r>=0.6,all,8374,LinearRidge_MT_Mean+CellType_eq+unified,8374,0.18796677210219115,0.13557592411538452,0.2417976805647786
+pooled_across_celltypes,train_split_ctrl_r>=0.6,all,8374,replay:raw,8374,0.19985660055519147,0.15516127140024383,0.23795432430589875
+pooled_across_celltypes,train_split_ctrl_r>=0.6,all,8374,replay:zero,8374,0.22698474998451135,0.19508598498809623,0.2802977506765178
+pooled_across_celltypes,train_split_ctrl_r>=0.6,all,8374,replay:const,8374,0.14374799165221935,0.07486714065437645,0.19995424669280398
+pooled_across_celltypes,train_split_ctrl_r>=0.6,all,8374,replay:unified,8374,0.16443438172898406,0.1025175277277629,0.22207642013526985
+pooled_across_celltypes,train_split_ctrl_r>=0.6,all,8374,replay:old_genewise,8374,0.15206187676930444,0.08189187771793525,0.21097191347075933
+pooled_across_celltypes,train_split_ctrl_r>=0.6,all,8374,ir:raw,8374,0.19785724883348468,0.1584500509337671,0.2395401296159894
+pooled_across_celltypes,train_split_ctrl_r>=0.6,all,8374,ir:zero,8374,0.22741471237411084,0.19528774653763853,0.28517345538089006
+pooled_across_celltypes,train_split_ctrl_r>=0.6,all,8374,ir:const,8374,0.14791040799817956,0.08167146511036363,0.20718678811109356
+pooled_across_celltypes,train_split_ctrl_r>=0.6,all,8374,ir:unified,8374,0.16834270372304783,0.10797428258468415,0.23014064112945032
+pooled_across_celltypes,train_split_ctrl_r>=0.6,all,8374,ir:old_genewise,8374,0.1553389774251964,0.08709062214239269,0.21718785719700381
+pooled_across_celltypes,train_split_ctrl_r>=0.6,all,8374,replay:raw:Summary-statistics,8374,0.21123376066652855,0.16290771538598708,0.2502939487459185
+pooled_across_celltypes,train_split_ctrl_r>=0.6,all,8374,replay:raw:DeepSets,8374,0.18847944044385392,0.1409277074064602,0.22687881495295695
+pooled_across_celltypes,train_split_ctrl_r>=0.6,all,8374,replay:unified:Summary-statistics,8374,0.1613616288443135,0.09337268636950818,0.220103609318357
+pooled_across_celltypes,train_split_ctrl_r>=0.6,all,8374,replay:unified:DeepSets,8374,0.16750713461365496,0.11167625801504219,0.2264696804740495
+pooled_across_celltypes,train_split_ctrl_r>=0.6,all,8374,ir:raw:Summary-statistics,8374,0.19923314021116745,0.15232648498380724,0.2449189436511694
+pooled_across_celltypes,train_split_ctrl_r>=0.6,all,8374,ir:raw:DeepSets,8374,0.19648135745580192,0.15808252009678245,0.23679303072371805
+pooled_across_celltypes,train_split_ctrl_r>=0.6,all,8374,ir:unified:Summary-statistics,8374,0.1647788237291462,0.09749563211273608,0.22627532076939066
+pooled_across_celltypes,train_split_ctrl_r>=0.6,all,8374,ir:unified:DeepSets,8374,0.17190658371694914,0.11925614748767822,0.2343086483879413
+pooled_across_celltypes,train_split_ctrl_r>=0.6,all,8374,Input_bag,8374,-0.037480086190380034,-0.09452597869256665,0.05174167972129356
+pooled_across_celltypes,train_split_ctrl_r>=0.6,all,8374,sIB,8374,0.16938951900738375,0.1394558644763042,0.18959909586561247
+pooled_across_celltypes,train_split_ctrl_r>=0.6,"mod_neg (-0.4, -0.2]",1539,Pooled_baseline,1525,0.04536166092415099,-0.006586305108090548,0.08193467429666929
+pooled_across_celltypes,train_split_ctrl_r>=0.6,"mod_neg (-0.4, -0.2]",1539,Pooled+const,1539,-0.06999590317519748,-0.1541314464675676,-0.012619834566712377
+pooled_across_celltypes,train_split_ctrl_r>=0.6,"mod_neg (-0.4, -0.2]",1539,Pooled+unified,1539,-0.02633554446419944,-0.13574957777531024,0.05364307572443675
+pooled_across_celltypes,train_split_ctrl_r>=0.6,"mod_neg (-0.4, -0.2]",1539,CellType_baseline,1539,0.0779733986055423,0.04324377780451842,0.12566560962625611
+pooled_across_celltypes,train_split_ctrl_r>=0.6,"mod_neg (-0.4, -0.2]",1539,CellType+unified,1539,0.10948798872775482,0.054782113819218776,0.16270591278451832
+pooled_across_celltypes,train_split_ctrl_r>=0.6,"mod_neg (-0.4, -0.2]",1539,CellType_eq_baseline,1539,0.0854601958570267,0.04390562895664285,0.13927720284962594
+pooled_across_celltypes,train_split_ctrl_r>=0.6,"mod_neg (-0.4, -0.2]",1539,CellType_eq+unified,1539,0.09768160148277101,0.03830988966396256,0.15771653346114295
+pooled_across_celltypes,train_split_ctrl_r>=0.6,"mod_neg (-0.4, -0.2]",1539,CellType+unified_ct_refit,1539,0.10559008892342231,0.05193830023225287,0.15427542495372693
+pooled_across_celltypes,train_split_ctrl_r>=0.6,"mod_neg (-0.4, -0.2]",1539,CellType_eq+unified_ct_refit,1539,0.09963517098020026,0.04013975667149854,0.1552178101192373
+pooled_across_celltypes,train_split_ctrl_r>=0.6,"mod_neg (-0.4, -0.2]",1539,LinearRidge_Mean+CellType+unified,1539,0.13879291598589844,0.08190661628072217,0.1986509526344806
+pooled_across_celltypes,train_split_ctrl_r>=0.6,"mod_neg (-0.4, -0.2]",1539,LinearRidge_Mean+CellType_eq+unified,1539,0.12474211947896159,0.06432242260897356,0.18896827017381032
+pooled_across_celltypes,train_split_ctrl_r>=0.6,"mod_neg (-0.4, -0.2]",1539,LinearRidge_MT_Mean+CellType+unified,1539,0.13360004734273745,0.07476429271482302,0.19505330926433614
+pooled_across_celltypes,train_split_ctrl_r>=0.6,"mod_neg (-0.4, -0.2]",1539,LinearRidge_MT_Mean+CellType_eq+unified,1539,0.12005325192459698,0.05992325111129671,0.18516094669205896
+pooled_across_celltypes,train_split_ctrl_r>=0.6,"mod_neg (-0.4, -0.2]",1539,replay:raw,1539,0.15502400097916666,0.09437132877821693,0.20308976592634562
+pooled_across_celltypes,train_split_ctrl_r>=0.6,"mod_neg (-0.4, -0.2]",1539,replay:zero,1539,0.16162263481951578,0.12152526653034502,0.20652424862441396
+pooled_across_celltypes,train_split_ctrl_r>=0.6,"mod_neg (-0.4, -0.2]",1539,replay:const,1539,0.09061030659471199,0.024220951645055867,0.13744969536494045
+pooled_across_celltypes,train_split_ctrl_r>=0.6,"mod_neg (-0.4, -0.2]",1539,replay:unified,1539,0.10876931890577114,0.042528842388708264,0.16042365516115542
+pooled_across_celltypes,train_split_ctrl_r>=0.6,"mod_neg (-0.4, -0.2]",1539,replay:old_genewise,1539,0.09871110948109003,0.02742649671031631,0.15192679329638106
+pooled_across_celltypes,train_split_ctrl_r>=0.6,"mod_neg (-0.4, -0.2]",1539,ir:raw,1539,0.15159887762226948,0.10555811722935902,0.19206412131511766
+pooled_across_celltypes,train_split_ctrl_r>=0.6,"mod_neg (-0.4, -0.2]",1539,ir:zero,1539,0.16358030281032215,0.12389241916126921,0.21226980091886785
+pooled_across_celltypes,train_split_ctrl_r>=0.6,"mod_neg (-0.4, -0.2]",1539,ir:const,1539,0.09633126782249585,0.0287803976733899,0.1433322858401534
+pooled_across_celltypes,train_split_ctrl_r>=0.6,"mod_neg (-0.4, -0.2]",1539,ir:unified,1539,0.11240381342720526,0.04710826175150123,0.16606986288636844
+pooled_across_celltypes,train_split_ctrl_r>=0.6,"mod_neg (-0.4, -0.2]",1539,ir:old_genewise,1539,0.10046147088057421,0.028277303331868064,0.1547433661515448
+pooled_across_celltypes,train_split_ctrl_r>=0.6,"mod_neg (-0.4, -0.2]",1539,replay:raw:Summary-statistics,1539,0.1637368804035471,0.10725214413313253,0.21225131296037708
+pooled_across_celltypes,train_split_ctrl_r>=0.6,"mod_neg (-0.4, -0.2]",1539,replay:raw:DeepSets,1539,0.1463111215547863,0.07972068411648922,0.19544538810034776
+pooled_across_celltypes,train_split_ctrl_r>=0.6,"mod_neg (-0.4, -0.2]",1539,replay:unified:Summary-statistics,1539,0.101811238360946,0.02963518273362828,0.15758032658751492
+pooled_across_celltypes,train_split_ctrl_r>=0.6,"mod_neg (-0.4, -0.2]",1539,replay:unified:DeepSets,1539,0.11572739945059629,0.05517822170794856,0.16446582430969334
+pooled_across_celltypes,train_split_ctrl_r>=0.6,"mod_neg (-0.4, -0.2]",1539,ir:raw:Summary-statistics,1539,0.1498155515699375,0.10189145694149752,0.19650315855989628
+pooled_across_celltypes,train_split_ctrl_r>=0.6,"mod_neg (-0.4, -0.2]",1539,ir:raw:DeepSets,1539,0.15338220367460137,0.10515540086897934,0.18868195735553084
+pooled_across_celltypes,train_split_ctrl_r>=0.6,"mod_neg (-0.4, -0.2]",1539,ir:unified:Summary-statistics,1539,0.10360189229584937,0.032170071644118725,0.1613719041860413
+pooled_across_celltypes,train_split_ctrl_r>=0.6,"mod_neg (-0.4, -0.2]",1539,ir:unified:DeepSets,1539,0.1212057345585611,0.061011923646865404,0.17264150693000574
+pooled_across_celltypes,train_split_ctrl_r>=0.6,"mod_neg (-0.4, -0.2]",1539,Input_bag,1539,-0.15062958484011119,-0.20825692696330408,-0.06266054384351628
+pooled_across_celltypes,train_split_ctrl_r>=0.6,"mod_neg (-0.4, -0.2]",1539,sIB,1539,0.15062958484011119,0.06266054384351627,0.20825692696330406
+pooled_across_celltypes,train_split_ctrl_r>=0.6,"near_zero (-0.2, +0.2)",3696,Pooled_baseline,3638,-0.03647023535037937,-0.07958484644491427,-0.01069270942112513
+pooled_across_celltypes,train_split_ctrl_r>=0.6,"near_zero (-0.2, +0.2)",3696,Pooled+const,3696,-0.13135797331958338,-0.23533563923872608,-0.05626803823780543
+pooled_across_celltypes,train_split_ctrl_r>=0.6,"near_zero (-0.2, +0.2)",3696,Pooled+unified,3696,-0.08023491659855306,-0.2129554446651511,0.010901008166520607
+pooled_across_celltypes,train_split_ctrl_r>=0.6,"near_zero (-0.2, +0.2)",3696,CellType_baseline,3696,0.05823875433592219,0.023764414124938165,0.1026859244936157
+pooled_across_celltypes,train_split_ctrl_r>=0.6,"near_zero (-0.2, +0.2)",3696,CellType+unified,3696,0.09760362743317284,0.04129132824168584,0.14908374509970818
+pooled_across_celltypes,train_split_ctrl_r>=0.6,"near_zero (-0.2, +0.2)",3696,CellType_eq_baseline,3696,0.058686070352443186,0.026388951761173247,0.10162279697204317
+pooled_across_celltypes,train_split_ctrl_r>=0.6,"near_zero (-0.2, +0.2)",3696,CellType_eq+unified,3696,0.08446509749269494,0.01701541439501282,0.1429493340521121
+pooled_across_celltypes,train_split_ctrl_r>=0.6,"near_zero (-0.2, +0.2)",3696,CellType+unified_ct_refit,3696,0.0884251615988629,0.033115161072039066,0.13457528126126614
+pooled_across_celltypes,train_split_ctrl_r>=0.6,"near_zero (-0.2, +0.2)",3696,CellType_eq+unified_ct_refit,3696,0.08228762128924473,0.01846797110336663,0.13468750247866632
+pooled_across_celltypes,train_split_ctrl_r>=0.6,"near_zero (-0.2, +0.2)",3696,LinearRidge_Mean+CellType+unified,3696,0.11371256359081046,0.05746274536428772,0.18237724397932126
+pooled_across_celltypes,train_split_ctrl_r>=0.6,"near_zero (-0.2, +0.2)",3696,LinearRidge_Mean+CellType_eq+unified,3696,0.09989218483536673,0.030873322131386827,0.17031329619055416
+pooled_across_celltypes,train_split_ctrl_r>=0.6,"near_zero (-0.2, +0.2)",3696,LinearRidge_MT_Mean+CellType+unified,3696,0.11036824376921775,0.056643609122342,0.16882800784249638
+pooled_across_celltypes,train_split_ctrl_r>=0.6,"near_zero (-0.2, +0.2)",3696,LinearRidge_MT_Mean+CellType_eq+unified,3696,0.09660923492092317,0.03156604030128544,0.16045637628105042
+pooled_across_celltypes,train_split_ctrl_r>=0.6,"near_zero (-0.2, +0.2)",3696,replay:raw,3696,0.12860192356945607,0.07653508378310357,0.1725188439600064
+pooled_across_celltypes,train_split_ctrl_r>=0.6,"near_zero (-0.2, +0.2)",3696,replay:zero,3696,0.15382373083265952,0.11565332605236867,0.21943835733325348
+pooled_across_celltypes,train_split_ctrl_r>=0.6,"near_zero (-0.2, +0.2)",3696,replay:const,3696,0.0579875414088076,-0.025095990023586305,0.12704193644716233
+pooled_across_celltypes,train_split_ctrl_r>=0.6,"near_zero (-0.2, +0.2)",3696,replay:unified,3696,0.08066130823841873,0.0053935114927870665,0.15287892775439302
+pooled_across_celltypes,train_split_ctrl_r>=0.6,"near_zero (-0.2, +0.2)",3696,replay:old_genewise,3696,0.06918184178736132,-0.015966826478577688,0.1410725889124814
+pooled_across_celltypes,train_split_ctrl_r>=0.6,"near_zero (-0.2, +0.2)",3696,ir:raw,3696,0.12007392033771887,0.0742040937354885,0.1720026709275133
+pooled_across_celltypes,train_split_ctrl_r>=0.6,"near_zero (-0.2, +0.2)",3696,ir:zero,3696,0.1529269476915581,0.11500570412535856,0.22436389610902552
+pooled_across_celltypes,train_split_ctrl_r>=0.6,"near_zero (-0.2, +0.2)",3696,ir:const,3696,0.06147731312098195,-0.017703365648228775,0.13346654767310712
+pooled_across_celltypes,train_split_ctrl_r>=0.6,"near_zero (-0.2, +0.2)",3696,ir:unified,3696,0.08383375658132149,0.01029210009951864,0.15951869797754598
+pooled_across_celltypes,train_split_ctrl_r>=0.6,"near_zero (-0.2, +0.2)",3696,ir:old_genewise,3696,0.07213056228884156,-0.012704503810638371,0.1475407521900724
+pooled_across_celltypes,train_split_ctrl_r>=0.6,"near_zero (-0.2, +0.2)",3696,replay:raw:Summary-statistics,3696,0.14206938744276418,0.08496842135287858,0.18587972983636664
+pooled_across_celltypes,train_split_ctrl_r>=0.6,"near_zero (-0.2, +0.2)",3696,replay:raw:DeepSets,3696,0.11513445969614805,0.05791827489824192,0.16067379296180215
+pooled_across_celltypes,train_split_ctrl_r>=0.6,"near_zero (-0.2, +0.2)",3696,replay:unified:Summary-statistics,3696,0.07461707063979793,-0.0075923008303079124,0.14599162622900408
+pooled_across_celltypes,train_split_ctrl_r>=0.6,"near_zero (-0.2, +0.2)",3696,replay:unified:DeepSets,3696,0.08670554583703938,0.017286174664997732,0.16042529128774313
+pooled_across_celltypes,train_split_ctrl_r>=0.6,"near_zero (-0.2, +0.2)",3696,ir:raw:Summary-statistics,3696,0.12256823113154275,0.06888189117052361,0.1783043490449263
+pooled_across_celltypes,train_split_ctrl_r>=0.6,"near_zero (-0.2, +0.2)",3696,ir:raw:DeepSets,3696,0.11757960954389521,0.07250044152288472,0.16846291782161515
+pooled_across_celltypes,train_split_ctrl_r>=0.6,"near_zero (-0.2, +0.2)",3696,ir:unified:Summary-statistics,3696,0.07778232169465933,-0.003031582277906214,0.15522044727048834
+pooled_across_celltypes,train_split_ctrl_r>=0.6,"near_zero (-0.2, +0.2)",3696,ir:unified:DeepSets,3696,0.08988519146798361,0.02394911241539922,0.16477731663749529
+pooled_across_celltypes,train_split_ctrl_r>=0.6,"near_zero (-0.2, +0.2)",3696,Input_bag,3696,-0.01777686599115167,-0.08441562336883192,0.07319811768941599
+pooled_across_celltypes,train_split_ctrl_r>=0.6,"near_zero (-0.2, +0.2)",3696,sIB,3696,0.053903005364044375,0.03921505907126257,0.06828672968561746
+pooled_across_celltypes,train_split_ctrl_r>=0.6,strong_neg (<= -0.4),1320,Pooled_baseline,1298,0.23161803914169338,0.17311381725618316,0.2858818969935048
+pooled_across_celltypes,train_split_ctrl_r>=0.6,strong_neg (<= -0.4),1320,Pooled+const,1320,0.14492546534076353,0.0811615876156892,0.19354258242975067
+pooled_across_celltypes,train_split_ctrl_r>=0.6,strong_neg (<= -0.4),1320,Pooled+unified,1320,0.20024845104390568,0.11078250001265146,0.2598834843210333
+pooled_across_celltypes,train_split_ctrl_r>=0.6,strong_neg (<= -0.4),1320,CellType_baseline,1320,0.30493120680476354,0.2671548954027154,0.37006453334194084
+pooled_across_celltypes,train_split_ctrl_r>=0.6,strong_neg (<= -0.4),1320,CellType+unified,1320,0.3420868525413979,0.2861557366787821,0.3981725498070859
+pooled_across_celltypes,train_split_ctrl_r>=0.6,strong_neg (<= -0.4),1320,CellType_eq_baseline,1320,0.30896558602121127,0.2715354935885175,0.37765906715692793
+pooled_across_celltypes,train_split_ctrl_r>=0.6,strong_neg (<= -0.4),1320,CellType_eq+unified,1320,0.3313782177418541,0.2773209398194698,0.390094694173517
+pooled_across_celltypes,train_split_ctrl_r>=0.6,strong_neg (<= -0.4),1320,CellType+unified_ct_refit,1320,0.34210825790371235,0.28667881476485496,0.39934675834356426
+pooled_across_celltypes,train_split_ctrl_r>=0.6,strong_neg (<= -0.4),1320,CellType_eq+unified_ct_refit,1320,0.3365225935680483,0.2848430870426658,0.39498214840295653
+pooled_across_celltypes,train_split_ctrl_r>=0.6,strong_neg (<= -0.4),1320,LinearRidge_Mean+CellType+unified,1320,0.3629520984066439,0.3068828898940292,0.4226304749160475
+pooled_across_celltypes,train_split_ctrl_r>=0.6,strong_neg (<= -0.4),1320,LinearRidge_Mean+CellType_eq+unified,1320,0.34881689018052653,0.2932531361715844,0.40683501666897176
+pooled_across_celltypes,train_split_ctrl_r>=0.6,strong_neg (<= -0.4),1320,LinearRidge_MT_Mean+CellType+unified,1320,0.3590983511438057,0.3030455825833113,0.4176570798301909
+pooled_across_celltypes,train_split_ctrl_r>=0.6,strong_neg (<= -0.4),1320,LinearRidge_MT_Mean+CellType_eq+unified,1320,0.34728431921613756,0.29207530451044494,0.4056500264105194
+pooled_across_celltypes,train_split_ctrl_r>=0.6,strong_neg (<= -0.4),1320,replay:raw,1320,0.35761325164734253,0.2994979028233325,0.4035033272417073
+pooled_across_celltypes,train_split_ctrl_r>=0.6,strong_neg (<= -0.4),1320,replay:zero,1320,0.35614366273457193,0.31492946042854686,0.39904825539176564
+pooled_across_celltypes,train_split_ctrl_r>=0.6,strong_neg (<= -0.4),1320,replay:const,1320,0.31479811224129417,0.2626717856220931,0.35617102526170763
+pooled_across_celltypes,train_split_ctrl_r>=0.6,strong_neg (<= -0.4),1320,replay:unified,1320,0.32496783729738277,0.2728760417169059,0.3683217021759385
+pooled_across_celltypes,train_split_ctrl_r>=0.6,strong_neg (<= -0.4),1320,replay:old_genewise,1320,0.31670010755238026,0.26231217578494437,0.36207402226522706
+pooled_across_celltypes,train_split_ctrl_r>=0.6,strong_neg (<= -0.4),1320,ir:raw,1320,0.35928550195595643,0.3103327500103499,0.4018335592724028
+pooled_across_celltypes,train_split_ctrl_r>=0.6,strong_neg (<= -0.4),1320,ir:zero,1320,0.3576796814296813,0.31587923555691855,0.40050316258704705
+pooled_across_celltypes,train_split_ctrl_r>=0.6,strong_neg (<= -0.4),1320,ir:const,1320,0.31656134269770625,0.2639473894012804,0.35786897776997756
+pooled_across_celltypes,train_split_ctrl_r>=0.6,strong_neg (<= -0.4),1320,ir:unified,1320,0.32872273770001054,0.27631798609816055,0.371574495529521
+pooled_across_celltypes,train_split_ctrl_r>=0.6,strong_neg (<= -0.4),1320,ir:old_genewise,1320,0.31867267622949436,0.26380273496540557,0.3639610596632535
+pooled_across_celltypes,train_split_ctrl_r>=0.6,strong_neg (<= -0.4),1320,replay:raw:Summary-statistics,1320,0.36044054009963106,0.3026924354428175,0.4059943476508374
+pooled_across_celltypes,train_split_ctrl_r>=0.6,strong_neg (<= -0.4),1320,replay:raw:DeepSets,1320,0.3547859631950544,0.29523759567327906,0.40181447975210466
+pooled_across_celltypes,train_split_ctrl_r>=0.6,strong_neg (<= -0.4),1320,replay:unified:Summary-statistics,1320,0.31918598657235053,0.2633553697957463,0.3648643614702545
+pooled_across_celltypes,train_split_ctrl_r>=0.6,strong_neg (<= -0.4),1320,replay:unified:DeepSets,1320,0.3307496880224155,0.28027617963548673,0.37397604077330976
+pooled_across_celltypes,train_split_ctrl_r>=0.6,strong_neg (<= -0.4),1320,ir:raw:Summary-statistics,1320,0.3575641109732019,0.3082113241867457,0.4030847117599689
+pooled_across_celltypes,train_split_ctrl_r>=0.6,strong_neg (<= -0.4),1320,ir:raw:DeepSets,1320,0.3610068929387111,0.3113679844725422,0.4010129859207079
+pooled_across_celltypes,train_split_ctrl_r>=0.6,strong_neg (<= -0.4),1320,ir:unified:Summary-statistics,1320,0.32349063814972917,0.26945349108544153,0.3684703274246259
+pooled_across_celltypes,train_split_ctrl_r>=0.6,strong_neg (<= -0.4),1320,ir:unified:DeepSets,1320,0.3339548372502918,0.2818792993963982,0.3750073761189775
+pooled_across_celltypes,train_split_ctrl_r>=0.6,strong_neg (<= -0.4),1320,Input_bag,1320,-0.3802118966891692,-0.43680007463276926,-0.28310356676816795
+pooled_across_celltypes,train_split_ctrl_r>=0.6,strong_neg (<= -0.4),1320,sIB,1320,0.3802118966891692,0.2831035667681679,0.43680007463276926
+pooled_across_celltypes,train_split_ctrl_r>=0.6,strong_pos (>= +0.4),735,Pooled_baseline,728,-0.28436100915643125,-0.34709809716174056,-0.23819666603287068
+pooled_across_celltypes,train_split_ctrl_r>=0.6,strong_pos (>= +0.4),735,Pooled+const,735,-0.22556551416545095,-0.2935417463888962,-0.174144818013667
+pooled_across_celltypes,train_split_ctrl_r>=0.6,strong_pos (>= +0.4),735,Pooled+unified,735,-0.1889121989121989,-0.28385223878039184,-0.12533663986154564
+pooled_across_celltypes,train_split_ctrl_r>=0.6,strong_pos (>= +0.4),735,CellType_baseline,735,0.40900699861356177,0.35787618916106234,0.4889321894996738
+pooled_across_celltypes,train_split_ctrl_r>=0.6,strong_pos (>= +0.4),735,CellType+unified,735,0.4284808162359182,0.37063610514887135,0.5004275294080944
+pooled_across_celltypes,train_split_ctrl_r>=0.6,strong_pos (>= +0.4),735,CellType_eq_baseline,735,0.41251546458817995,0.36156158252539655,0.4956456338302415
+pooled_across_celltypes,train_split_ctrl_r>=0.6,strong_pos (>= +0.4),735,CellType_eq+unified,735,0.41082017755487144,0.3471207949234194,0.4839565930101649
+pooled_across_celltypes,train_split_ctrl_r>=0.6,strong_pos (>= +0.4),735,CellType+unified_ct_refit,735,0.4169616098187526,0.35468330552330746,0.49051104664719375
+pooled_across_celltypes,train_split_ctrl_r>=0.6,strong_pos (>= +0.4),735,CellType_eq+unified_ct_refit,735,0.4158373372659086,0.3517184197162683,0.4906955981069755
+pooled_across_celltypes,train_split_ctrl_r>=0.6,strong_pos (>= +0.4),735,LinearRidge_Mean+CellType+unified,735,0.44182746958257146,0.3884758699343421,0.5133949757646404
+pooled_across_celltypes,train_split_ctrl_r>=0.6,strong_pos (>= +0.4),735,LinearRidge_Mean+CellType_eq+unified,735,0.42762011231398983,0.36754521111982097,0.4991845410115857
+pooled_across_celltypes,train_split_ctrl_r>=0.6,strong_pos (>= +0.4),735,LinearRidge_MT_Mean+CellType+unified,735,0.44218233014151376,0.38831838714004124,0.5139052833868419
+pooled_across_celltypes,train_split_ctrl_r>=0.6,strong_pos (>= +0.4),735,LinearRidge_MT_Mean+CellType_eq+unified,735,0.42734313305741883,0.3662617544773483,0.5004641867218076
+pooled_across_celltypes,train_split_ctrl_r>=0.6,strong_pos (>= +0.4),735,replay:raw,735,0.3594602147663372,0.2766386733861445,0.41647996870947307
+pooled_across_celltypes,train_split_ctrl_r>=0.6,strong_pos (>= +0.4),735,replay:zero,735,0.4398535553637594,0.38881629814096674,0.509766783274008
+pooled_across_celltypes,train_split_ctrl_r>=0.6,strong_pos (>= +0.4),735,replay:const,735,0.35310815790407646,0.2831701961693075,0.4252026789556922
+pooled_across_celltypes,train_split_ctrl_r>=0.6,strong_pos (>= +0.4),735,replay:unified,735,0.37770614872655683,0.31207307952143004,0.44884963341211664
+pooled_across_celltypes,train_split_ctrl_r>=0.6,strong_pos (>= +0.4),735,replay:old_genewise,735,0.35724014081156935,0.28842098704872754,0.42575888675864193
+pooled_across_celltypes,train_split_ctrl_r>=0.6,strong_pos (>= +0.4),735,ir:raw,735,0.3811545257463626,0.30068889410035027,0.440752998185209
+pooled_across_celltypes,train_split_ctrl_r>=0.6,strong_pos (>= +0.4),735,ir:zero,735,0.4439257190277596,0.39369276234178807,0.5162763453341717
+pooled_across_celltypes,train_split_ctrl_r>=0.6,strong_pos (>= +0.4),735,ir:const,735,0.3568427604141891,0.29011619903384905,0.43065100152520686
+pooled_across_celltypes,train_split_ctrl_r>=0.6,strong_pos (>= +0.4),735,ir:unified,735,0.3838529271182333,0.32098859881834657,0.4551359032612506
+pooled_across_celltypes,train_split_ctrl_r>=0.6,strong_pos (>= +0.4),735,ir:old_genewise,735,0.3639403378178889,0.29774495409318097,0.4324348289249397
+pooled_across_celltypes,train_split_ctrl_r>=0.6,strong_pos (>= +0.4),735,replay:raw:Summary-statistics,735,0.3710065822310719,0.2647014183213451,0.43555477920720903
+pooled_across_celltypes,train_split_ctrl_r>=0.6,strong_pos (>= +0.4),735,replay:raw:DeepSets,735,0.3479138473016024,0.2814545491155602,0.3990723588788398
+pooled_across_celltypes,train_split_ctrl_r>=0.6,strong_pos (>= +0.4),735,replay:unified:Summary-statistics,735,0.38614809227054114,0.31380309641477155,0.4562965677398637
+pooled_across_celltypes,train_split_ctrl_r>=0.6,strong_pos (>= +0.4),735,replay:unified:DeepSets,735,0.36926420518257264,0.3091951863555009,0.4420701759705487
+pooled_across_celltypes,train_split_ctrl_r>=0.6,strong_pos (>= +0.4),735,ir:raw:Summary-statistics,735,0.37844872436709176,0.2734423239220313,0.4431030432489112
+pooled_across_celltypes,train_split_ctrl_r>=0.6,strong_pos (>= +0.4),735,ir:raw:DeepSets,735,0.3838603271256333,0.31962512284251193,0.4418217523263309
+pooled_across_celltypes,train_split_ctrl_r>=0.6,strong_pos (>= +0.4),735,ir:unified:Summary-statistics,735,0.39258815258815255,0.32184801576150535,0.46263041670994587
+pooled_across_celltypes,train_split_ctrl_r>=0.6,strong_pos (>= +0.4),735,ir:unified:DeepSets,735,0.3751177016483138,0.31662953833202806,0.4500975374392176
+pooled_across_celltypes,train_split_ctrl_r>=0.6,strong_pos (>= +0.4),735,Input_bag,735,0.3801111360295034,0.32107483774540346,0.48362436741039877
+pooled_across_celltypes,train_split_ctrl_r>=0.6,strong_pos (>= +0.4),735,sIB,735,0.3801111360295034,0.32107483774540346,0.48362436741039877
+pooled_across_celltypes,train_split_ctrl_r>=0.6,"weak_pos [+0.2, +0.4]",1084,Pooled_baseline,1062,-0.16859556734486789,-0.2228665156012515,-0.11367759156431906
+pooled_across_celltypes,train_split_ctrl_r>=0.6,"weak_pos [+0.2, +0.4]",1084,Pooled+const,1084,-0.17922229426045005,-0.2661129909075214,-0.11085519139154598
+pooled_across_celltypes,train_split_ctrl_r>=0.6,"weak_pos [+0.2, +0.4]",1084,Pooled+unified,1084,-0.1317299090823076,-0.25201377665669056,-0.05148997656708693
+pooled_across_celltypes,train_split_ctrl_r>=0.6,"weak_pos [+0.2, +0.4]",1084,CellType_baseline,1084,0.20847107272631568,0.1625761531490083,0.2740711488876949
+pooled_across_celltypes,train_split_ctrl_r>=0.6,"weak_pos [+0.2, +0.4]",1084,CellType+unified,1084,0.25197218218435913,0.1975265646169125,0.3086879495799659
+pooled_across_celltypes,train_split_ctrl_r>=0.6,"weak_pos [+0.2, +0.4]",1084,CellType_eq_baseline,1084,0.21588418565698045,0.17275529033602427,0.2826103759678068
+pooled_across_celltypes,train_split_ctrl_r>=0.6,"weak_pos [+0.2, +0.4]",1084,CellType_eq+unified,1084,0.24801153643404555,0.1834188863047147,0.3072443342877464
+pooled_across_celltypes,train_split_ctrl_r>=0.6,"weak_pos [+0.2, +0.4]",1084,CellType+unified_ct_refit,1084,0.23455780074783758,0.17919371690362065,0.2920827443689641
+pooled_across_celltypes,train_split_ctrl_r>=0.6,"weak_pos [+0.2, +0.4]",1084,CellType_eq+unified_ct_refit,1084,0.24441711425106258,0.18056117761512658,0.30575373855924104
+pooled_across_celltypes,train_split_ctrl_r>=0.6,"weak_pos [+0.2, +0.4]",1084,LinearRidge_Mean+CellType+unified,1084,0.24851014606549662,0.1958070394868318,0.32002714516387626
+pooled_across_celltypes,train_split_ctrl_r>=0.6,"weak_pos [+0.2, +0.4]",1084,LinearRidge_Mean+CellType_eq+unified,1084,0.244005625370939,0.1816062402446748,0.3178917001365341
+pooled_across_celltypes,train_split_ctrl_r>=0.6,"weak_pos [+0.2, +0.4]",1084,LinearRidge_MT_Mean+CellType+unified,1084,0.24591450984439914,0.19308704122172987,0.3133247041304852
+pooled_across_celltypes,train_split_ctrl_r>=0.6,"weak_pos [+0.2, +0.4]",1084,LinearRidge_MT_Mean+CellType_eq+unified,1084,0.2395678583409211,0.17658343677831145,0.3113285728654008
+pooled_across_celltypes,train_split_ctrl_r>=0.6,"weak_pos [+0.2, +0.4]",1084,replay:raw,1084,0.2061363247248856,0.1563345864338253,0.259774987751518
+pooled_across_celltypes,train_split_ctrl_r>=0.6,"weak_pos [+0.2, +0.4]",1084,replay:zero,1084,0.26761859245715336,0.22753562111486428,0.33992688116989045
+pooled_across_celltypes,train_split_ctrl_r>=0.6,"weak_pos [+0.2, +0.4]",1084,replay:const,1084,0.16135282562865588,0.08660221289544241,0.24964527381722829
+pooled_across_celltypes,train_split_ctrl_r>=0.6,"weak_pos [+0.2, +0.4]",1084,replay:unified,1084,0.18900532380698434,0.12328673903044109,0.27659346788867667
+pooled_across_celltypes,train_split_ctrl_r>=0.6,"weak_pos [+0.2, +0.4]",1084,replay:old_genewise,1084,0.17079153677400902,0.09492646334934783,0.2562400893632931
+pooled_across_celltypes,train_split_ctrl_r>=0.6,"weak_pos [+0.2, +0.4]",1084,ir:raw,1084,0.2078849451081923,0.1571325836089521,0.2703074907871957
+pooled_across_celltypes,train_split_ctrl_r>=0.6,"weak_pos [+0.2, +0.4]",1084,ir:zero,1084,0.26658683925750354,0.22288006540097305,0.3438343870768402
+pooled_across_celltypes,train_split_ctrl_r>=0.6,"weak_pos [+0.2, +0.4]",1084,ir:const,1084,0.16880755058799343,0.09895883951911244,0.25853895409044564
+pooled_across_celltypes,train_split_ctrl_r>=0.6,"weak_pos [+0.2, +0.4]",1084,ir:unified,1084,0.19448049132089726,0.13241081356959408,0.28540959873766475
+pooled_across_celltypes,train_split_ctrl_r>=0.6,"weak_pos [+0.2, +0.4]",1084,ir:old_genewise,1084,0.1766233894232049,0.10523073834544738,0.26689393888579993
+pooled_across_celltypes,train_split_ctrl_r>=0.6,"weak_pos [+0.2, +0.4]",1084,replay:raw:Summary-statistics,1084,0.2244655406094521,0.1663993780028901,0.27629467886182674
+pooled_across_celltypes,train_split_ctrl_r>=0.6,"weak_pos [+0.2, +0.4]",1084,replay:raw:DeepSets,1084,0.18780710884031912,0.13690123890367678,0.245411739846834
+pooled_across_celltypes,train_split_ctrl_r>=0.6,"weak_pos [+0.2, +0.4]",1084,replay:unified:Summary-statistics,1084,0.1970717167211632,0.1265747977192824,0.2851856629195359
+pooled_across_celltypes,train_split_ctrl_r>=0.6,"weak_pos [+0.2, +0.4]",1084,replay:unified:DeepSets,1084,0.1809389308928054,0.11812814417969268,0.2702915878529479
+pooled_across_celltypes,train_split_ctrl_r>=0.6,"weak_pos [+0.2, +0.4]",1084,ir:raw:Summary-statistics,1084,0.21647191983907849,0.15807893236707937,0.277923395276921
+pooled_across_celltypes,train_split_ctrl_r>=0.6,"weak_pos [+0.2, +0.4]",1084,ir:raw:DeepSets,1084,0.19929797037730618,0.14854676929428332,0.26651310320744925
+pooled_across_celltypes,train_split_ctrl_r>=0.6,"weak_pos [+0.2, +0.4]",1084,ir:unified:Summary-statistics,1084,0.20052690237192086,0.12991818612592285,0.29393493818547645
+pooled_across_celltypes,train_split_ctrl_r>=0.6,"weak_pos [+0.2, +0.4]",1084,ir:unified:DeepSets,1084,0.18843408026987363,0.1329799801565027,0.2789588100155042
+pooled_across_celltypes,train_split_ctrl_r>=0.6,"weak_pos [+0.2, +0.4]",1084,Input_bag,1084,0.19018635116421095,0.12072062519159929,0.2924798034219578
+pooled_across_celltypes,train_split_ctrl_r>=0.6,"weak_pos [+0.2, +0.4]",1084,sIB,1084,0.19018635116421095,0.12072062519159929,0.2924798034219578
+within_celltype_4donor,all_evaluable,all,19066,Pooled_baseline,17338,0.013527813677333793,-0.047013253264857245,0.0737524599226036
+within_celltype_4donor,all_evaluable,all,19066,Pooled+const,16893,-0.021162904592759477,-0.07307925675469913,0.045291002881643956
+within_celltype_4donor,all_evaluable,all,19066,Pooled+unified,19066,0.08834574635476683,-0.08396097765656232,0.20865543084257024
+within_celltype_4donor,all_evaluable,all,19066,CellType_baseline,16910,-0.014615744371024694,-0.07075747013080665,0.06281905465524276
+within_celltype_4donor,all_evaluable,all,19066,CellType+unified,19066,0.0703241372075941,-0.1220663309905941,0.2049605464060516
+within_celltype_4donor,all_evaluable,all,19066,CellType_eq_baseline,16879,-0.015228632974765777,-0.06987397821647,0.06125670719353539
+within_celltype_4donor,all_evaluable,all,19066,CellType_eq+unified,19066,0.07030315745305724,-0.1246724827208411,0.20448850192897197
+within_celltype_4donor,all_evaluable,all,19066,CellType+unified_ct_refit,19066,0.08903807825448341,-0.09327394897257481,0.20469422007762572
+within_celltype_4donor,all_evaluable,all,19066,CellType_eq+unified_ct_refit,19066,0.0789258365677116,-0.1233501754140583,0.22412330850728993
+within_celltype_4donor,all_evaluable,all,19066,LinearRidge_Mean+CellType+unified,19066,0.06429245777824316,-0.08908298075690256,0.14191667540823208
+within_celltype_4donor,all_evaluable,all,19066,LinearRidge_Mean+CellType_eq+unified,19066,0.06442882618273293,-0.08627457836521141,0.1400126752683655
+within_celltype_4donor,all_evaluable,all,19066,LinearRidge_MT_Mean+CellType+unified,19066,0.06424000839190104,-0.08076045782486539,0.13855082345536557
+within_celltype_4donor,all_evaluable,all,19066,LinearRidge_MT_Mean+CellType_eq+unified,19066,0.06455470470995425,-0.07870456046063401,0.13773208853456415
+within_celltype_4donor,all_evaluable,all,19066,replay:raw,19066,0.1261128011468932,-0.0052604791931336985,0.20536455237362694
+within_celltype_4donor,all_evaluable,all,19066,replay:zero,19066,0.0519336340431483,0.001999972804021894,0.08315961902319902
+within_celltype_4donor,all_evaluable,all,19066,replay:const,19066,0.051799013951536584,0.002502065409850906,0.0828356469340424
+within_celltype_4donor,all_evaluable,all,19066,replay:unified,19066,0.06144620441274158,0.0006119095073254797,0.0919438179656631
+within_celltype_4donor,all_evaluable,all,19066,replay:old_genewise,19066,0.06544984090352793,-0.013434686916014876,0.1048155821299117
+within_celltype_4donor,all_evaluable,all,19066,ir:raw,19066,0.13005699499982476,0.036244468532310795,0.17553959734411945
+within_celltype_4donor,all_evaluable,all,19066,ir:zero,19066,0.04883037868456941,-0.0037385874020459055,0.08451572704562318
+within_celltype_4donor,all_evaluable,all,19066,ir:const,19066,0.048036644637924376,-0.0031452634318992184,0.0839465103674958
+within_celltype_4donor,all_evaluable,all,19066,ir:unified,19066,0.06054232665477803,-0.006078301106099121,0.09559833094397296
+within_celltype_4donor,all_evaluable,all,19066,ir:old_genewise,19066,0.06342004965208568,-0.019301374173921963,0.10694725631432328
+within_celltype_4donor,all_evaluable,all,19066,replay:raw:Summary-statistics,19066,0.1438791566138666,-0.014212258781387085,0.23826007902374358
+within_celltype_4donor,all_evaluable,all,19066,replay:raw:DeepSets,19066,0.10834644567991811,0.0006705751172348783,0.1762365501479838
+within_celltype_4donor,all_evaluable,all,19066,replay:unified:Summary-statistics,19066,0.06641490961222417,-0.004440714710304733,0.10324700552855456
+within_celltype_4donor,all_evaluable,all,19066,replay:unified:DeepSets,19066,0.05647749921325922,0.004984634272371652,0.08323008574503389
+within_celltype_4donor,all_evaluable,all,19066,ir:raw:Summary-statistics,19066,0.14818000629392572,0.016190834178352074,0.21818944718346986
+within_celltype_4donor,all_evaluable,all,19066,ir:raw:DeepSets,19066,0.11193398370572344,0.037689351997544474,0.15447915816792335
+within_celltype_4donor,all_evaluable,all,19066,ir:unified:Summary-statistics,19066,0.061841323123186145,-0.015395254690334986,0.10106054601753744
+within_celltype_4donor,all_evaluable,all,19066,ir:unified:DeepSets,19066,0.05924333018637037,0.003654459557637928,0.09101716843246253
+within_celltype_4donor,all_evaluable,all,19066,Input_bag,19066,-0.10563306409314864,-0.19210461904262383,0.07348741797498796
+within_celltype_4donor,all_evaluable,all,19066,sIB,19066,0.029224798069862598,-0.05901794351783865,0.08468885858479892
+within_celltype_4donor,all_evaluable,"mod_neg (-0.4, -0.2]",3398,Pooled_baseline,3119,0.024860645460526538,-0.04752024234569792,0.09213595899999864
+within_celltype_4donor,all_evaluable,"mod_neg (-0.4, -0.2]",3398,Pooled+const,3043,-0.020485041230393998,-0.07633674629331004,0.047201220165121544
+within_celltype_4donor,all_evaluable,"mod_neg (-0.4, -0.2]",3398,Pooled+unified,3398,0.08622719246615666,-0.10530197501798431,0.21870251315020456
+within_celltype_4donor,all_evaluable,"mod_neg (-0.4, -0.2]",3398,CellType_baseline,3044,-0.013723048667321786,-0.07278122127353318,0.07438298845764196
+within_celltype_4donor,all_evaluable,"mod_neg (-0.4, -0.2]",3398,CellType+unified,3398,0.06733372572101248,-0.14454417631286376,0.2134752468772476
+within_celltype_4donor,all_evaluable,"mod_neg (-0.4, -0.2]",3398,CellType_eq_baseline,3042,-0.012820132771734513,-0.06768878273176307,0.0750028417497281
+within_celltype_4donor,all_evaluable,"mod_neg (-0.4, -0.2]",3398,CellType_eq+unified,3398,0.0652736904061214,-0.14692466156562684,0.2124179291126769
+within_celltype_4donor,all_evaluable,"mod_neg (-0.4, -0.2]",3398,CellType+unified_ct_refit,3398,0.08298999411418495,-0.1290170688640375,0.2138512850696487
+within_celltype_4donor,all_evaluable,"mod_neg (-0.4, -0.2]",3398,CellType_eq+unified_ct_refit,3398,0.06280164802825192,-0.1613400039238768,0.22189686743836254
+within_celltype_4donor,all_evaluable,"mod_neg (-0.4, -0.2]",3398,LinearRidge_Mean+CellType+unified,3398,0.07316068275456164,-0.11340003923876761,0.17807860833169847
+within_celltype_4donor,all_evaluable,"mod_neg (-0.4, -0.2]",3398,LinearRidge_Mean+CellType_eq+unified,3398,0.07233666862860516,-0.11071218363743361,0.17899417958276095
+within_celltype_4donor,all_evaluable,"mod_neg (-0.4, -0.2]",3398,LinearRidge_MT_Mean+CellType+unified,3398,0.07704532077692776,-0.10125400562422356,0.17907265711856668
+within_celltype_4donor,all_evaluable,"mod_neg (-0.4, -0.2]",3398,LinearRidge_MT_Mean+CellType_eq+unified,3398,0.07680988816951158,-0.09850729187103506,0.18009895309392465
+within_celltype_4donor,all_evaluable,"mod_neg (-0.4, -0.2]",3398,replay:raw,3398,0.14559544830292323,-0.03263548274584184,0.25267650381150286
+within_celltype_4donor,all_evaluable,"mod_neg (-0.4, -0.2]",3398,replay:zero,3398,0.07066902099274089,0.017315005558825435,0.10066051925969506
+within_celltype_4donor,all_evaluable,"mod_neg (-0.4, -0.2]",3398,replay:const,3398,0.06766725524818532,0.015987073005907626,0.09926426749864545
+within_celltype_4donor,all_evaluable,"mod_neg (-0.4, -0.2]",3398,replay:unified,3398,0.07191485187365111,-0.004619819937653896,0.10446286486604306
+within_celltype_4donor,all_evaluable,"mod_neg (-0.4, -0.2]",3398,replay:old_genewise,3398,0.07843829703747307,-0.017247868263322055,0.12273120693560138
+within_celltype_4donor,all_evaluable,"mod_neg (-0.4, -0.2]",3398,ir:raw,3398,0.1431822640769077,0.015166056285832407,0.21299303817390433
+within_celltype_4donor,all_evaluable,"mod_neg (-0.4, -0.2]",3398,ir:zero,3398,0.06618599175985873,0.01307931680945218,0.10027712379831259
+within_celltype_4donor,all_evaluable,"mod_neg (-0.4, -0.2]",3398,ir:const,3398,0.06150676868746328,0.008741253024655006,0.09691185446776976
+within_celltype_4donor,all_evaluable,"mod_neg (-0.4, -0.2]",3398,ir:unified,3398,0.07345497351383168,-0.007085322520873045,0.10897859307217748
+within_celltype_4donor,all_evaluable,"mod_neg (-0.4, -0.2]",3398,ir:old_genewise,3398,0.0736511673533451,-0.02943398077300364,0.12312253395243371
+within_celltype_4donor,all_evaluable,"mod_neg (-0.4, -0.2]",3398,replay:raw:Summary-statistics,3398,0.15722974298607043,-0.0478075338434375,0.2918339764131391
+within_celltype_4donor,all_evaluable,"mod_neg (-0.4, -0.2]",3398,replay:raw:DeepSets,3398,0.13396115361977634,-0.015303609966646897,0.22991808846681935
+within_celltype_4donor,all_evaluable,"mod_neg (-0.4, -0.2]",3398,replay:unified:Summary-statistics,3398,0.07537767314106333,-0.008371482135461076,0.11575436531292913
+within_celltype_4donor,all_evaluable,"mod_neg (-0.4, -0.2]",3398,replay:unified:DeepSets,3398,0.06845203060623896,-0.0006567043794825262,0.0966363656181196
+within_celltype_4donor,all_evaluable,"mod_neg (-0.4, -0.2]",3398,ir:raw:Summary-statistics,3398,0.15430645477732038,-0.026159178601792014,0.2510854969153966
+within_celltype_4donor,all_evaluable,"mod_neg (-0.4, -0.2]",3398,ir:raw:DeepSets,3398,0.13205807337649622,0.03884529025788584,0.19850456695659763
+within_celltype_4donor,all_evaluable,"mod_neg (-0.4, -0.2]",3398,ir:unified:Summary-statistics,3398,0.07751618599175981,-0.012207616680836142,0.11656257493514696
+within_celltype_4donor,all_evaluable,"mod_neg (-0.4, -0.2]",3398,ir:unified:DeepSets,3398,0.0693937610359034,-0.004163669260785305,0.10642502125433241
+within_celltype_4donor,all_evaluable,"mod_neg (-0.4, -0.2]",3398,Input_bag,3398,-0.10052972336668639,-0.21116996926296505,0.11359623307828111
+within_celltype_4donor,all_evaluable,"mod_neg (-0.4, -0.2]",3398,sIB,3398,0.10052972336668639,-0.11359623307828111,0.21116996926296505
+within_celltype_4donor,all_evaluable,"near_zero (-0.2, +0.2)",5752,Pooled_baseline,5249,0.015337009901044541,-0.04805688687802254,0.07438721359726141
+within_celltype_4donor,all_evaluable,"near_zero (-0.2, +0.2)",5752,Pooled+const,5129,-0.0256070829278303,-0.07900569976633269,0.04236179022868073
+within_celltype_4donor,all_evaluable,"near_zero (-0.2, +0.2)",5752,Pooled+unified,5752,0.07885952712100153,-0.08936794931231602,0.19091650870276008
+within_celltype_4donor,all_evaluable,"near_zero (-0.2, +0.2)",5752,CellType_baseline,5074,0.0015501438541343652,-0.06737015995267531,0.08172798876197036
+within_celltype_4donor,all_evaluable,"near_zero (-0.2, +0.2)",5752,CellType+unified,5752,0.06369958275382465,-0.12242321686486367,0.18795394838510276
+within_celltype_4donor,all_evaluable,"near_zero (-0.2, +0.2)",5752,CellType_eq_baseline,5074,0.0003164655446095959,-0.06573704042127175,0.07664180134304328
+within_celltype_4donor,all_evaluable,"near_zero (-0.2, +0.2)",5752,CellType_eq+unified,5752,0.06314325452016677,-0.1219691701437179,0.1860299799103692
+within_celltype_4donor,all_evaluable,"near_zero (-0.2, +0.2)",5752,CellType+unified_ct_refit,5752,0.08230180806675952,-0.09346797249265905,0.19982035234121462
+within_celltype_4donor,all_evaluable,"near_zero (-0.2, +0.2)",5752,CellType_eq+unified_ct_refit,5752,0.07729485396383858,-0.11343494050378626,0.20823771441817293
+within_celltype_4donor,all_evaluable,"near_zero (-0.2, +0.2)",5752,LinearRidge_Mean+CellType+unified,5752,0.05232962447844239,-0.07975177715963529,0.11926286509040313
+within_celltype_4donor,all_evaluable,"near_zero (-0.2, +0.2)",5752,LinearRidge_Mean+CellType_eq+unified,5752,0.054554937413073795,-0.07730644413537321,0.1203841176016072
+within_celltype_4donor,all_evaluable,"near_zero (-0.2, +0.2)",5752,LinearRidge_MT_Mean+CellType+unified,5752,0.04732267037552167,-0.07324988409828458,0.10794313089167054
+within_celltype_4donor,all_evaluable,"near_zero (-0.2, +0.2)",5752,LinearRidge_MT_Mean+CellType_eq+unified,5752,0.05010431154381093,-0.07189769741925511,0.11092373667130268
+within_celltype_4donor,all_evaluable,"near_zero (-0.2, +0.2)",5752,replay:raw,5752,0.11953523412146506,0.0067594846237057915,0.1999884098284654
+within_celltype_4donor,all_evaluable,"near_zero (-0.2, +0.2)",5752,replay:zero,5752,0.028894297635604995,-0.03832515582341723,0.07651444908051297
+within_celltype_4donor,all_evaluable,"near_zero (-0.2, +0.2)",5752,replay:const,5752,0.02910871580899398,-0.038031699119147,0.07872559624993536
+within_celltype_4donor,all_evaluable,"near_zero (-0.2, +0.2)",5752,replay:unified,5752,0.04497566063977742,-0.0070889996394168766,0.07893647298202232
+within_celltype_4donor,all_evaluable,"near_zero (-0.2, +0.2)",5752,replay:old_genewise,5752,0.05556907742234591,-0.00382987133627524,0.08957005292845006
+within_celltype_4donor,all_evaluable,"near_zero (-0.2, +0.2)",5752,ir:raw,5752,0.11767501159017156,0.024125730824705063,0.17644861046721272
+within_celltype_4donor,all_evaluable,"near_zero (-0.2, +0.2)",5752,ir:zero,5752,0.023736671302735296,-0.044832071292432885,0.07244501107505284
+within_celltype_4donor,all_evaluable,"near_zero (-0.2, +0.2)",5752,ir:const,5752,0.023829392675011635,-0.04403028898161025,0.073893814711791
+within_celltype_4donor,all_evaluable,"near_zero (-0.2, +0.2)",5752,ir:unified,5752,0.03915159944367178,-0.014121014268788916,0.07620344614433616
+within_celltype_4donor,all_evaluable,"near_zero (-0.2, +0.2)",5752,ir:old_genewise,5752,0.051141631896152014,-0.009671354247153962,0.0906194463761398
+within_celltype_4donor,all_evaluable,"near_zero (-0.2, +0.2)",5752,replay:raw:Summary-statistics,5752,0.13932545201669017,-3.927780353393505e-05,0.22966284010119636
+within_celltype_4donor,all_evaluable,"near_zero (-0.2, +0.2)",5752,replay:raw:DeepSets,5752,0.09974501622624049,-0.010888561926300853,0.17709460155565812
+within_celltype_4donor,all_evaluable,"near_zero (-0.2, +0.2)",5752,replay:unified:Summary-statistics,5752,0.05599211868335646,-0.004019213928810535,0.09540095554525305
+within_celltype_4donor,all_evaluable,"near_zero (-0.2, +0.2)",5752,replay:unified:DeepSets,5752,0.03395920259619837,-0.013703124195126959,0.06554885901200225
+within_celltype_4donor,all_evaluable,"near_zero (-0.2, +0.2)",5752,ir:raw:Summary-statistics,5752,0.1428140936485864,0.02594395508164628,0.22302838304229183
+within_celltype_4donor,all_evaluable,"near_zero (-0.2, +0.2)",5752,ir:raw:DeepSets,5752,0.09253592953175709,0.004696434090557921,0.15450358651419085
+within_celltype_4donor,all_evaluable,"near_zero (-0.2, +0.2)",5752,ir:unified:Summary-statistics,5752,0.04760083449235045,-0.015273270488847617,0.08976137124607216
+within_celltype_4donor,all_evaluable,"near_zero (-0.2, +0.2)",5752,ir:unified:DeepSets,5752,0.03070236439499302,-0.019357840107144697,0.06668340802554999
+within_celltype_4donor,all_evaluable,"near_zero (-0.2, +0.2)",5752,Input_bag,5752,-0.09412378303198889,-0.18243219749652298,0.07636750674725326
+within_celltype_4donor,all_evaluable,"near_zero (-0.2, +0.2)",5752,sIB,5752,-0.013664812239221164,-0.040335639419282296,0.013386648122392212
+within_celltype_4donor,all_evaluable,strong_neg (<= -0.4),5415,Pooled_baseline,4990,0.00967588026876207,-0.0714865597962878,0.10260114178946673
+within_celltype_4donor,all_evaluable,strong_neg (<= -0.4),5415,Pooled+const,4903,-0.02877387902057916,-0.09768465716729698,0.0625979779760772
+within_celltype_4donor,all_evaluable,strong_neg (<= -0.4),5415,Pooled+unified,5415,0.13000923361034178,-0.10836359905611984,0.29292972196573325
+within_celltype_4donor,all_evaluable,strong_neg (<= -0.4),5415,CellType_baseline,4940,-0.04427704642411628,-0.1083171612632165,0.05105895186183232
+within_celltype_4donor,all_evaluable,strong_neg (<= -0.4),5415,CellType+unified,5415,0.10681440443213303,-0.14435058810609327,0.27523545706371216
+within_celltype_4donor,all_evaluable,strong_neg (<= -0.4),5415,CellType_eq_baseline,4914,-0.046660545976868764,-0.11313855734252788,0.04643018111150541
+within_celltype_4donor,all_evaluable,strong_neg (<= -0.4),5415,CellType_eq+unified,5415,0.108107109879963,-0.14517376536055662,0.2760849492151433
+within_celltype_4donor,all_evaluable,strong_neg (<= -0.4),5415,CellType+unified_ct_refit,5415,0.12439519852262237,-0.1255407580638537,0.2772022160664818
+within_celltype_4donor,all_evaluable,strong_neg (<= -0.4),5415,CellType_eq+unified_ct_refit,5415,0.10751615881809784,-0.1489483943777573,0.2937765466297323
+within_celltype_4donor,all_evaluable,strong_neg (<= -0.4),5415,LinearRidge_Mean+CellType+unified,5415,0.11819021237303802,-0.12033240997229877,0.26177695701241355
+within_celltype_4donor,all_evaluable,strong_neg (<= -0.4),5415,LinearRidge_Mean+CellType_eq+unified,5415,0.11612188365650994,-0.11880787995949554,0.25619842002667464
+within_celltype_4donor,all_evaluable,strong_neg (<= -0.4),5415,LinearRidge_MT_Mean+CellType+unified,5415,0.12457987072945537,-0.11369652200677145,0.266810300605314
+within_celltype_4donor,all_evaluable,strong_neg (<= -0.4),5415,LinearRidge_MT_Mean+CellType_eq+unified,5415,0.12291782086795963,-0.10807940904893841,0.26111008515440687
+within_celltype_4donor,all_evaluable,strong_neg (<= -0.4),5415,replay:raw,5415,0.18951061865189286,-0.019895352416128043,0.30159587565404733
+within_celltype_4donor,all_evaluable,strong_neg (<= -0.4),5415,replay:zero,5415,0.11807940904893803,0.0508464142813174,0.15219158031531066
+within_celltype_4donor,all_evaluable,strong_neg (<= -0.4),5415,replay:const,5415,0.11653431825176977,0.051211483875380506,0.15046681030060516
+within_celltype_4donor,all_evaluable,strong_neg (<= -0.4),5415,replay:unified,5415,0.12108956602031397,-0.007134041243459498,0.1823675660887112
+within_celltype_4donor,all_evaluable,strong_neg (<= -0.4),5415,replay:old_genewise,5415,0.11896583564173602,-0.031271160357033076,0.19606716596559634
+within_celltype_4donor,all_evaluable,strong_neg (<= -0.4),5415,ir:raw,5415,0.18707294552169937,0.0019864231729420996,0.2613867856776446
+within_celltype_4donor,all_evaluable,strong_neg (<= -0.4),5415,ir:zero,5415,0.11803016312711612,0.04556461817311289,0.159506172839506
+within_celltype_4donor,all_evaluable,strong_neg (<= -0.4),5415,ir:const,5415,0.11665127731609734,0.04517003785244737,0.15811249982104267
+within_celltype_4donor,all_evaluable,strong_neg (<= -0.4),5415,ir:unified,5415,0.12139119729147427,-0.010896002188707607,0.18284600389863548
+within_celltype_4donor,all_evaluable,strong_neg (<= -0.4),5415,ir:old_genewise,5415,0.11898430286241919,-0.03543073082315915,0.1963544338428922
+within_celltype_4donor,all_evaluable,strong_neg (<= -0.4),5415,replay:raw:Summary-statistics,5415,0.1943367189904587,-0.0443965664648956,0.32538134810710984
+within_celltype_4donor,all_evaluable,strong_neg (<= -0.4),5415,replay:raw:DeepSets,5415,0.18468451831332763,-0.0007769228138569299,0.27730378578024095
+within_celltype_4donor,all_evaluable,strong_neg (<= -0.4),5415,replay:unified:Summary-statistics,5415,0.11460757156048025,-0.022142860088892227,0.18462569679559518
+within_celltype_4donor,all_evaluable,strong_neg (<= -0.4),5415,replay:unified:DeepSets,5415,0.12757156048014803,0.009153927704250883,0.18016654697171738
+within_celltype_4donor,all_evaluable,strong_neg (<= -0.4),5415,ir:raw:Summary-statistics,5415,0.19221914435210874,-0.027786669402551343,0.29788858110187794
+within_celltype_4donor,all_evaluable,strong_neg (<= -0.4),5415,ir:raw:DeepSets,5415,0.18192674669129005,0.037132792996135026,0.22867309599534807
+within_celltype_4donor,all_evaluable,strong_neg (<= -0.4),5415,ir:unified:Summary-statistics,5415,0.11534626038781197,-0.026547382100475348,0.18701822783078553
+within_celltype_4donor,all_evaluable,strong_neg (<= -0.4),5415,ir:unified:DeepSets,5415,0.12743613419513716,0.005205020348141304,0.17931842276255924
+within_celltype_4donor,all_evaluable,strong_neg (<= -0.4),5415,Input_bag,5415,-0.13159741458910473,-0.2630440135426282,0.09744741971888805
+within_celltype_4donor,all_evaluable,strong_neg (<= -0.4),5415,sIB,5415,0.13159741458910473,-0.09744741971888808,0.263044013542628
+within_celltype_4donor,all_evaluable,strong_pos (>= +0.4),2344,Pooled_baseline,2053,0.0013913670121333127,-0.052330693261746254,0.050566120395018066
+within_celltype_4donor,all_evaluable,strong_pos (>= +0.4),2344,Pooled+const,1961,-0.013026696308058324,-0.08243896375882592,0.06263812379110274
+within_celltype_4donor,all_evaluable,strong_pos (>= +0.4),2344,Pooled+unified,2344,0.05076791808873747,-0.043375521425862665,0.13065747061054203
+within_celltype_4donor,all_evaluable,strong_pos (>= +0.4),2344,CellType_baseline,1990,-0.0005263338574758379,-0.07734533441532469,0.06428050449565766
+within_celltype_4donor,all_evaluable,strong_pos (>= +0.4),2344,CellType+unified,2344,0.028071672354948857,-0.14819871065604856,0.15111869548729617
+within_celltype_4donor,all_evaluable,strong_pos (>= +0.4),2344,CellType_eq_baseline,1984,-0.001972399736295121,-0.08471833503859925,0.06114517080105055
+within_celltype_4donor,all_evaluable,strong_pos (>= +0.4),2344,CellType_eq+unified,2344,0.02909556313993187,-0.14729925104285163,0.14676004929844516
+within_celltype_4donor,all_evaluable,strong_pos (>= +0.4),2344,CellType+unified_ct_refit,2344,0.07465870307167276,-0.035839732650739455,0.15899341107318915
+within_celltype_4donor,all_evaluable,strong_pos (>= +0.4),2344,CellType_eq+unified_ct_refit,2344,0.05904436860068288,-0.07792946530147894,0.15185817216533906
+within_celltype_4donor,all_evaluable,strong_pos (>= +0.4),2344,LinearRidge_Mean+CellType+unified,2344,0.007849829351535833,-0.08220041714069021,0.11690438945771696
+within_celltype_4donor,all_evaluable,strong_pos (>= +0.4),2344,LinearRidge_Mean+CellType_eq+unified,2344,0.006911262798634818,-0.08184489950701555,0.11472080015168744
+within_celltype_4donor,all_evaluable,strong_pos (>= +0.4),2344,LinearRidge_MT_Mean+CellType+unified,2344,0.00580204778156996,-0.09533560864618885,0.10447715206674248
+within_celltype_4donor,all_evaluable,strong_pos (>= +0.4),2344,LinearRidge_MT_Mean+CellType_eq+unified,2344,0.005290102389078528,-0.09158134243458477,0.09973454683352294
+within_celltype_4donor,all_evaluable,strong_pos (>= +0.4),2344,replay:raw,2344,0.029308873720136516,-0.0703956911262799,0.1388596574390089
+within_celltype_4donor,all_evaluable,strong_pos (>= +0.4),2344,replay:zero,2344,-0.020975540386803222,-0.079638715080268,0.045980280621918855
+within_celltype_4donor,all_evaluable,strong_pos (>= +0.4),2344,replay:const,2344,-0.01498862343572239,-0.07327139426115534,0.05097569839464032
+within_celltype_4donor,all_evaluable,strong_pos (>= +0.4),2344,replay:unified,2344,-0.0006968145620023145,-0.054101883453419285,0.042585087220326064
+within_celltype_4donor,all_evaluable,strong_pos (>= +0.4),2344,replay:old_genewise,2344,-0.0016069397042093314,-0.05133690431045387,0.04202218430034132
+within_celltype_4donor,all_evaluable,strong_pos (>= +0.4),2344,ir:raw,2344,0.047027872582480076,-0.042448410441157824,0.1013809884970294
+within_celltype_4donor,all_evaluable,strong_pos (>= +0.4),2344,ir:zero,2344,-0.02302332195676907,-0.08616206863860443,0.044853684742763085
+within_celltype_4donor,all_evaluable,strong_pos (>= +0.4),2344,ir:const,2344,-0.01956769055745161,-0.08258872140058125,0.04568046075085325
+within_celltype_4donor,all_evaluable,strong_pos (>= +0.4),2344,ir:unified,2344,-0.0006114903299203262,-0.05253780337504733,0.04159694570850711
+within_celltype_4donor,all_evaluable,strong_pos (>= +0.4),2344,ir:old_genewise,2344,-0.0017918088737201346,-0.055179496903046354,0.04934663759322461
+within_celltype_4donor,all_evaluable,strong_pos (>= +0.4),2344,replay:raw:Summary-statistics,2344,0.06837315130830492,-0.036705220578940746,0.20426635104759383
+within_celltype_4donor,all_evaluable,strong_pos (>= +0.4),2344,replay:raw:DeepSets,2344,-0.009755403868031857,-0.15254313613955262,0.07821387940841862
+within_celltype_4donor,all_evaluable,strong_pos (>= +0.4),2344,replay:unified:Summary-statistics,2344,0.01515927189988621,-0.043782288359990824,0.05321767159651117
+within_celltype_4donor,all_evaluable,strong_pos (>= +0.4),2344,replay:unified:DeepSets,2344,-0.0165529010238908,-0.06696768374317379,0.03710829857160905
+within_celltype_4donor,all_evaluable,strong_pos (>= +0.4),2344,ir:raw:Summary-statistics,2344,0.08102957906712167,-0.05119532928833268,0.1607721843003412
+within_celltype_4donor,all_evaluable,strong_pos (>= +0.4),2344,ir:raw:DeepSets,2344,0.013026166097838503,-0.09458349134117046,0.08848833902161546
+within_celltype_4donor,all_evaluable,strong_pos (>= +0.4),2344,ir:unified:Summary-statistics,2344,-0.003953356086461916,-0.05515026545316638,0.04588863607634936
+within_celltype_4donor,all_evaluable,strong_pos (>= +0.4),2344,ir:unified:DeepSets,2344,0.0027303754266211747,-0.05182657059790164,0.0418136139552521
+within_celltype_4donor,all_evaluable,strong_pos (>= +0.4),2344,Input_bag,2344,-0.10853242320819177,-0.17349260523321924,-0.00501753886992804
+within_celltype_4donor,all_evaluable,strong_pos (>= +0.4),2344,sIB,2344,-0.10853242320819177,-0.17349260523321924,-0.00501753886992804
+within_celltype_4donor,all_evaluable,"weak_pos [+0.2, +0.4]",2157,Pooled_baseline,1927,0.013161285084906544,-0.061522142667727396,0.05284973127358985
+within_celltype_4donor,all_evaluable,"weak_pos [+0.2, +0.4]",2157,Pooled+const,1857,0.0015042766900634258,-0.047740162774261234,0.04518138735057132
+within_celltype_4donor,all_evaluable,"weak_pos [+0.2, +0.4]",2157,Pooled+unified,2157,0.05322206768660182,-0.06423714062393632,0.1323030958635966
+within_celltype_4donor,all_evaluable,"weak_pos [+0.2, +0.4]",2157,CellType_baseline,1862,0.0035076834720357553,-0.06511412079281083,0.0897841168527939
+within_celltype_4donor,all_evaluable,"weak_pos [+0.2, +0.4]",2157,CellType+unified,2157,0.04700973574408908,-0.11081491783856182,0.1482073868026578
+within_celltype_4donor,all_evaluable,"weak_pos [+0.2, +0.4]",2157,CellType_eq_baseline,1865,0.007266576806614431,-0.06399369049997036,0.09365245077165274
+within_celltype_4donor,all_evaluable,"weak_pos [+0.2, +0.4]",2157,CellType_eq+unified,2157,0.047195178488641715,-0.11439756863957146,0.1471284130992193
+within_celltype_4donor,all_evaluable,"weak_pos [+0.2, +0.4]",2157,CellType+unified_ct_refit,2157,0.04339360222531297,-0.08525472621439241,0.1406918044609281
+within_celltype_4donor,all_evaluable,"weak_pos [+0.2, +0.4]",2157,CellType_eq+unified_ct_refit,2157,0.058507185906351476,-0.09159468669103783,0.17292767732962444
+within_celltype_4donor,all_evaluable,"weak_pos [+0.2, +0.4]",2157,LinearRidge_Mean+CellType+unified,2157,0.008252202132591539,-0.07515582341729769,0.07866088133314726
+within_celltype_4donor,all_evaluable,"weak_pos [+0.2, +0.4]",2157,LinearRidge_Mean+CellType_eq+unified,2157,0.011033843300880832,-0.0727862772369031,0.07743007263174152
+within_celltype_4donor,all_evaluable,"weak_pos [+0.2, +0.4]",2157,LinearRidge_MT_Mean+CellType+unified,2157,0.0012053778395920143,-0.07968886828413949,0.07505279967032401
+within_celltype_4donor,all_evaluable,"weak_pos [+0.2, +0.4]",2157,LinearRidge_MT_Mean+CellType_eq+unified,2157,0.0016689847009735642,-0.07958584453716584,0.07827937073579687
+within_celltype_4donor,all_evaluable,"weak_pos [+0.2, +0.4]",2157,replay:raw,2157,0.05900169989182513,-0.04722351001905939,0.14636240320060445
+within_celltype_4donor,all_evaluable,"weak_pos [+0.2, +0.4]",2157,replay:zero,2157,-0.0029670839128419324,-0.08531911605625096,0.06390906437267124
+within_celltype_4donor,all_evaluable,"weak_pos [+0.2, +0.4]",2157,replay:const,2157,-0.002627105547828793,-0.08478854375933653,0.06500884287161528
+within_celltype_4donor,all_evaluable,"weak_pos [+0.2, +0.4]",2157,replay:unified,2157,0.00667593880389429,-0.06229502567008364,0.059221483885368895
+within_celltype_4donor,all_evaluable,"weak_pos [+0.2, +0.4]",2157,replay:old_genewise,2157,0.0098593725853809,-0.0528808444513127,0.05660639777468709
+within_celltype_4donor,all_evaluable,"weak_pos [+0.2, +0.4]",2157,ir:raw,2157,0.08949157780868487,-0.014000927213722725,0.15111866618588896
+within_celltype_4donor,all_evaluable,"weak_pos [+0.2, +0.4]",2157,ir:zero,2157,-0.0072322670375521,-0.08537449132024935,0.05978854375933656
+within_celltype_4donor,all_evaluable,"weak_pos [+0.2, +0.4]",2157,ir:const,2157,-0.007417709782104769,-0.08625148096636279,0.06052859767509735
+within_celltype_4donor,all_evaluable,"weak_pos [+0.2, +0.4]",2157,ir:unified,2157,0.010941121928604554,-0.06013778827035795,0.06358539810092895
+within_celltype_4donor,all_evaluable,"weak_pos [+0.2, +0.4]",2157,ir:old_genewise,2157,0.011420182352032146,-0.05269434361537573,0.060437660047307586
+within_celltype_4donor,all_evaluable,"weak_pos [+0.2, +0.4]",2157,replay:raw:Summary-statistics,2157,0.09037243084530984,-0.018156218341661142,0.1970354916808324
+within_celltype_4donor,all_evaluable,"weak_pos [+0.2, +0.4]",2157,replay:raw:DeepSets,2157,0.027630968938340255,-0.10505486014526351,0.10502154913374172
+within_celltype_4donor,all_evaluable,"weak_pos [+0.2, +0.4]",2157,replay:unified:Summary-statistics,2157,0.01480451244011746,-0.0575756795274644,0.07602029369055746
+within_celltype_4donor,all_evaluable,"weak_pos [+0.2, +0.4]",2157,replay:unified:DeepSets,2157,-0.0014526348323288566,-0.06887223338312805,0.04655042153883138
+within_celltype_4donor,all_evaluable,"weak_pos [+0.2, +0.4]",2157,ir:raw:Summary-statistics,2157,0.11525266573945303,-0.003756932639640096,0.19710331564758976
+within_celltype_4donor,all_evaluable,"weak_pos [+0.2, +0.4]",2157,ir:raw:DeepSets,2157,0.06373048987791691,-0.05534349834303478,0.1354247153968989
+within_celltype_4donor,all_evaluable,"weak_pos [+0.2, +0.4]",2157,ir:unified:Summary-statistics,2157,0.012301035388657105,-0.061495733099812884,0.06976424732567528
+within_celltype_4donor,all_evaluable,"weak_pos [+0.2, +0.4]",2157,ir:unified:DeepSets,2157,0.009581208468552007,-0.05922313426578164,0.058537093711140006
+within_celltype_4donor,all_evaluable,"weak_pos [+0.2, +0.4]",2157,Input_bag,2157,-0.07603152526657421,-0.17458404162159377,0.06938757020149092
+within_celltype_4donor,all_evaluable,"weak_pos [+0.2, +0.4]",2157,sIB,2157,-0.07603152526657421,-0.17458404162159377,0.06938757020149092
+within_celltype_4donor,train_cross_ct_r>=0.4,all,8860,Pooled_baseline,7948,0.019116152448863603,-0.058370807706617546,0.09566770391651438
+within_celltype_4donor,train_cross_ct_r>=0.4,all,8860,Pooled+const,7763,-0.01931705347769734,-0.08429997944484764,0.05997324012069273
+within_celltype_4donor,train_cross_ct_r>=0.4,all,8860,Pooled+unified,8860,0.106049661399548,-0.08189428141459758,0.23811093679997108
+within_celltype_4donor,train_cross_ct_r>=0.4,all,8860,CellType_baseline,7763,-0.0015713200772337961,-0.08001935067364313,0.08967683601547206
+within_celltype_4donor,train_cross_ct_r>=0.4,all,8860,CellType+unified,8860,0.08415349887133189,-0.12641647855530422,0.22619381740657124
+within_celltype_4donor,train_cross_ct_r>=0.4,all,8860,CellType_eq_baseline,7741,0.00010137945045510283,-0.07743512732067716,0.0898545697616033
+within_celltype_4donor,train_cross_ct_r>=0.4,all,8860,CellType_eq+unified,8860,0.08381489841986453,-0.1262302483069977,0.22681213945322387
+within_celltype_4donor,train_cross_ct_r>=0.4,all,8860,CellType+unified_ct_refit,8860,0.10893905191873522,-0.08523263105091552,0.23677451718083795
+within_celltype_4donor,train_cross_ct_r>=0.4,all,8860,CellType_eq+unified_ct_refit,8860,0.10243792325056399,-0.11136524956107398,0.2545859668923998
+within_celltype_4donor,train_cross_ct_r>=0.4,all,8860,LinearRidge_Mean+CellType+unified,8860,0.07925507900677203,-0.09538625532982198,0.17404188612992225
+within_celltype_4donor,train_cross_ct_r>=0.4,all,8860,LinearRidge_Mean+CellType_eq+unified,8860,0.07731376975169311,-0.09471030850263353,0.17210972477898298
+within_celltype_4donor,train_cross_ct_r>=0.4,all,8860,LinearRidge_MT_Mean+CellType+unified,8860,0.08018058690744924,-0.08425696012039126,0.17184361675445162
+within_celltype_4donor,train_cross_ct_r>=0.4,all,8860,LinearRidge_MT_Mean+CellType_eq+unified,8860,0.07828442437923255,-0.08189114622523175,0.1700351141208929
+within_celltype_4donor,train_cross_ct_r>=0.4,all,8860,replay:raw,8860,0.1479119638826181,0.0015220014960285787,0.22632723016470233
+within_celltype_4donor,train_cross_ct_r>=0.4,all,8860,replay:zero,8860,0.06127915726109846,0.005488253490510602,0.10257649862051652
+within_celltype_4donor,train_cross_ct_r>=0.4,all,8860,replay:const,8860,0.060981941309255036,0.004924755455229504,0.10292061353403245
+within_celltype_4donor,train_cross_ct_r>=0.4,all,8860,replay:unified,8860,0.07107223476297987,-0.013852311679625546,0.10911713067469284
+within_celltype_4donor,train_cross_ct_r>=0.4,all,8860,replay:old_genewise,8860,0.07564710308502631,-0.027049556893236366,0.12190170136276215
+within_celltype_4donor,train_cross_ct_r>=0.4,all,8860,ir:raw,8860,0.14750940556809644,0.03194089122983042,0.1997367799515098
+within_celltype_4donor,train_cross_ct_r>=0.4,all,8860,ir:zero,8860,0.0583860045146726,-0.0014291238190786808,0.10507900677200895
+within_celltype_4donor,train_cross_ct_r>=0.4,all,8860,ir:const,8860,0.05766365688487584,-0.0039043558230917007,0.10558001003260606
+within_celltype_4donor,train_cross_ct_r>=0.4,all,8860,ir:unified,8860,0.06946576373212943,-0.020768852938717466,0.11189699857871398
+within_celltype_4donor,train_cross_ct_r>=0.4,all,8860,ir:old_genewise,8860,0.07384123401053416,-0.033745924253824576,0.125468710810133
+within_celltype_4donor,train_cross_ct_r>=0.4,all,8860,replay:raw:Summary-statistics,8860,0.1672535741158757,0.002524872502300237,0.25999811888638125
+within_celltype_4donor,train_cross_ct_r>=0.4,all,8860,replay:raw:DeepSets,8860,0.12857035364936029,-0.00397167878939927,0.19684098319538545
+within_celltype_4donor,train_cross_ct_r>=0.4,all,8860,replay:unified:Summary-statistics,8860,0.07452219714070728,-0.019338893069141366,0.11775039712398605
+within_celltype_4donor,train_cross_ct_r>=0.4,all,8860,replay:unified:DeepSets,8860,0.0676222723852521,-0.009116712649443973,0.10221492315907028
+within_celltype_4donor,train_cross_ct_r>=0.4,all,8860,ir:raw:Summary-statistics,8860,0.16658389766741824,0.01950610316863138,0.2430248306997742
+within_celltype_4donor,train_cross_ct_r>=0.4,all,8860,ir:raw:DeepSets,8860,0.12843491346877348,0.040185603210433886,0.16722744753783123
+within_celltype_4donor,train_cross_ct_r>=0.4,all,8860,ir:unified:Summary-statistics,8860,0.07167042889390529,-0.028228827021152255,0.11967822506479397
+within_celltype_4donor,train_cross_ct_r>=0.4,all,8860,ir:unified:DeepSets,8860,0.06726109857035385,-0.012993896831368734,0.10771005768748382
+within_celltype_4donor,train_cross_ct_r>=0.4,all,8860,Input_bag,8860,-0.12544018058690615,-0.23804865813895135,0.07083526551841134
+within_celltype_4donor,train_cross_ct_r>=0.4,all,8860,sIB,8860,0.03632054176072236,-0.07437114371708056,0.1103054928517682
+within_celltype_4donor,train_cross_ct_r>=0.4,"mod_neg (-0.4, -0.2]",1590,Pooled_baseline,1447,0.02823301596696737,-0.07259488065348144,0.1289968570979655
+within_celltype_4donor,train_cross_ct_r>=0.4,"mod_neg (-0.4, -0.2]",1590,Pooled+const,1428,-0.01374746044272689,-0.08716323296354993,0.06936798428116259
+within_celltype_4donor,train_cross_ct_r>=0.4,"mod_neg (-0.4, -0.2]",1590,Pooled+unified,1590,0.11874213836477969,-0.0769818308874914,0.26487770789657566
+within_celltype_4donor,train_cross_ct_r>=0.4,"mod_neg (-0.4, -0.2]",1590,CellType_baseline,1415,0.0017543809662287433,-0.09623524128720752,0.11438064263496031
+within_celltype_4donor,train_cross_ct_r>=0.4,"mod_neg (-0.4, -0.2]",1590,CellType+unified,1590,0.0974842767295597,-0.11250873515024458,0.2533927323549964
+within_celltype_4donor,train_cross_ct_r>=0.4,"mod_neg (-0.4, -0.2]",1590,CellType_eq_baseline,1415,0.002039622117538139,-0.08664648954461618,0.11711672665363115
+within_celltype_4donor,train_cross_ct_r>=0.4,"mod_neg (-0.4, -0.2]",1590,CellType_eq+unified,1590,0.09622641509433957,-0.11685059265596918,0.25438155136268326
+within_celltype_4donor,train_cross_ct_r>=0.4,"mod_neg (-0.4, -0.2]",1590,CellType+unified_ct_refit,1590,0.10905660377358489,-0.1047239692522712,0.25215932914046074
+within_celltype_4donor,train_cross_ct_r>=0.4,"mod_neg (-0.4, -0.2]",1590,CellType_eq+unified_ct_refit,1590,0.10389937106918236,-0.1434136967155836,0.27281970649895176
+within_celltype_4donor,train_cross_ct_r>=0.4,"mod_neg (-0.4, -0.2]",1590,LinearRidge_Mean+CellType+unified,1590,0.10402515723270446,-0.104262753319357,0.23466107617051016
+within_celltype_4donor,train_cross_ct_r>=0.4,"mod_neg (-0.4, -0.2]",1590,LinearRidge_Mean+CellType_eq+unified,1590,0.10201257861635225,-0.10300489168413682,0.2379385045422781
+within_celltype_4donor,train_cross_ct_r>=0.4,"mod_neg (-0.4, -0.2]",1590,LinearRidge_MT_Mean+CellType+unified,1590,0.11207547169811327,-0.08843151642208234,0.23693501048217985
+within_celltype_4donor,train_cross_ct_r>=0.4,"mod_neg (-0.4, -0.2]",1590,LinearRidge_MT_Mean+CellType_eq+unified,1590,0.11031446540880507,-0.08735499650594009,0.24235849056603756
+within_celltype_4donor,train_cross_ct_r>=0.4,"mod_neg (-0.4, -0.2]",1590,replay:raw,1590,0.17111111111111119,-0.014445026787794017,0.2776147216398787
+within_celltype_4donor,train_cross_ct_r>=0.4,"mod_neg (-0.4, -0.2]",1590,replay:zero,1590,0.07706498951781968,0.015606801770323786,0.12796850850629957
+within_celltype_4donor,train_cross_ct_r>=0.4,"mod_neg (-0.4, -0.2]",1590,replay:const,1590,0.07450733752620542,0.013481947356161183,0.12688213370603318
+within_celltype_4donor,train_cross_ct_r>=0.4,"mod_neg (-0.4, -0.2]",1590,replay:unified,1590,0.08222222222222214,-0.014053426426536906,0.12627766130910786
+within_celltype_4donor,train_cross_ct_r>=0.4,"mod_neg (-0.4, -0.2]",1590,replay:old_genewise,1590,0.08949685534591192,-0.029073726711374256,0.14812485441416268
+within_celltype_4donor,train_cross_ct_r>=0.4,"mod_neg (-0.4, -0.2]",1590,ir:raw,1590,0.16048218029350114,0.01843931982296764,0.23973911017936178
+within_celltype_4donor,train_cross_ct_r>=0.4,"mod_neg (-0.4, -0.2]",1590,ir:zero,1590,0.07234800838574426,0.01027078965758207,0.12564640111809922
+within_celltype_4donor,train_cross_ct_r>=0.4,"mod_neg (-0.4, -0.2]",1590,ir:const,1590,0.06855345911949684,0.006451269119346744,0.12362741672490092
+within_celltype_4donor,train_cross_ct_r>=0.4,"mod_neg (-0.4, -0.2]",1590,ir:unified,1590,0.08291404612159334,-0.013699044956906626,0.13018867924528293
+within_celltype_4donor,train_cross_ct_r>=0.4,"mod_neg (-0.4, -0.2]",1590,ir:old_genewise,1590,0.08712788259958074,-0.03751572327044027,0.1496203121360353
+within_celltype_4donor,train_cross_ct_r>=0.4,"mod_neg (-0.4, -0.2]",1590,replay:raw:Summary-statistics,1590,0.1844444444444445,-0.013748311204286266,0.31568367109247597
+within_celltype_4donor,train_cross_ct_r>=0.4,"mod_neg (-0.4, -0.2]",1590,replay:raw:DeepSets,1590,0.15777777777777785,-0.011539715816445443,0.24991229909154422
+within_celltype_4donor,train_cross_ct_r>=0.4,"mod_neg (-0.4, -0.2]",1590,replay:unified:Summary-statistics,1590,0.08310272536687628,-0.024831120428604688,0.13799208013044476
+within_celltype_4donor,train_cross_ct_r>=0.4,"mod_neg (-0.4, -0.2]",1590,replay:unified:DeepSets,1590,0.08134171907756821,-0.003963428837642695,0.11688795713952946
+within_celltype_4donor,train_cross_ct_r>=0.4,"mod_neg (-0.4, -0.2]",1590,ir:raw:Summary-statistics,1590,0.170398322851153,-0.006294549266247469,0.2798928488236665
+within_celltype_4donor,train_cross_ct_r>=0.4,"mod_neg (-0.4, -0.2]",1590,ir:raw:DeepSets,1590,0.1505660377358491,0.04225250407640335,0.2064756580479851
+within_celltype_4donor,train_cross_ct_r>=0.4,"mod_neg (-0.4, -0.2]",1590,ir:unified:Summary-statistics,1590,0.08696016771488467,-0.01930584672723041,0.14285313300722102
+within_celltype_4donor,train_cross_ct_r>=0.4,"mod_neg (-0.4, -0.2]",1590,ir:unified:DeepSets,1590,0.0788679245283019,-0.00880503144654097,0.12583391567668295
+within_celltype_4donor,train_cross_ct_r>=0.4,"mod_neg (-0.4, -0.2]",1590,Input_bag,1590,-0.13144654088050323,-0.2640150244584206,0.0916841369671558
+within_celltype_4donor,train_cross_ct_r>=0.4,"mod_neg (-0.4, -0.2]",1590,sIB,1590,0.13144654088050323,-0.0916841369671558,0.26401502445842057
+within_celltype_4donor,train_cross_ct_r>=0.4,"near_zero (-0.2, +0.2)",2635,Pooled_baseline,2385,0.024704092993396293,-0.05628517823639775,0.09757402124806287
+within_celltype_4donor,train_cross_ct_r>=0.4,"near_zero (-0.2, +0.2)",2635,Pooled+const,2329,-0.01314948322159041,-0.09177373825337451,0.07135671660502681
+within_celltype_4donor,train_cross_ct_r>=0.4,"near_zero (-0.2, +0.2)",2635,Pooled+unified,2635,0.09829222011385234,-0.0907902724475594,0.2204933586337761
+within_celltype_4donor,train_cross_ct_r>=0.4,"near_zero (-0.2, +0.2)",2635,CellType_baseline,2313,0.023847997117428126,-0.06567647370012011,0.11626619982224021
+within_celltype_4donor,train_cross_ct_r>=0.4,"near_zero (-0.2, +0.2)",2635,CellType+unified,2635,0.08068311195445937,-0.11593295382669201,0.20067467847353998
+within_celltype_4donor,train_cross_ct_r>=0.4,"near_zero (-0.2, +0.2)",2635,CellType_eq_baseline,2312,0.022882754504779723,-0.06508197079789745,0.11194590699631769
+within_celltype_4donor,train_cross_ct_r>=0.4,"near_zero (-0.2, +0.2)",2635,CellType_eq+unified,2635,0.07817836812144227,-0.11730065359477128,0.19856630824372748
+within_celltype_4donor,train_cross_ct_r>=0.4,"near_zero (-0.2, +0.2)",2635,CellType+unified_ct_refit,2635,0.10398481973434567,-0.08800969850305698,0.22454142947501532
+within_celltype_4donor,train_cross_ct_r>=0.4,"near_zero (-0.2, +0.2)",2635,CellType_eq+unified_ct_refit,2635,0.10148007590132854,-0.09317098882563778,0.23695129664769124
+within_celltype_4donor,train_cross_ct_r>=0.4,"near_zero (-0.2, +0.2)",2635,LinearRidge_Mean+CellType+unified,2635,0.06497153700189756,-0.0780855998313303,0.12941598144634192
+within_celltype_4donor,train_cross_ct_r>=0.4,"near_zero (-0.2, +0.2)",2635,LinearRidge_Mean+CellType_eq+unified,2635,0.06512333965844405,-0.0791482184271558,0.12821870058933435
+within_celltype_4donor,train_cross_ct_r>=0.4,"near_zero (-0.2, +0.2)",2635,LinearRidge_MT_Mean+CellType+unified,2635,0.05912713472485771,-0.07029728020240353,0.11347248576850096
+within_celltype_4donor,train_cross_ct_r>=0.4,"near_zero (-0.2, +0.2)",2635,LinearRidge_MT_Mean+CellType_eq+unified,2635,0.05760910815939286,-0.0689479232553236,0.11226180121368977
+within_celltype_4donor,train_cross_ct_r>=0.4,"near_zero (-0.2, +0.2)",2635,replay:raw,2635,0.1413535736875396,0.02432988966195802,0.2188034998945814
+within_celltype_4donor,train_cross_ct_r>=0.4,"near_zero (-0.2, +0.2)",2635,replay:zero,2635,0.027349778621125868,-0.04595263194883689,0.08640101201771029
+within_celltype_4donor,train_cross_ct_r>=0.4,"near_zero (-0.2, +0.2)",2635,replay:const,2635,0.028716002530044298,-0.044414294750158186,0.08860777285824717
+within_celltype_4donor,train_cross_ct_r>=0.4,"near_zero (-0.2, +0.2)",2635,replay:unified,2635,0.047640733712839944,-0.016417878979548814,0.0933610437641836
+within_celltype_4donor,train_cross_ct_r>=0.4,"near_zero (-0.2, +0.2)",2635,replay:old_genewise,2635,0.06312460468058198,-0.009853195522981889,0.09961351875808522
+within_celltype_4donor,train_cross_ct_r>=0.4,"near_zero (-0.2, +0.2)",2635,ir:raw,2635,0.13053763440860217,0.021702157565535188,0.19411589008363184
+within_celltype_4donor,train_cross_ct_r>=0.4,"near_zero (-0.2, +0.2)",2635,ir:zero,2635,0.020721062618595812,-0.05411611669479184,0.08180476491671934
+within_celltype_4donor,train_cross_ct_r>=0.4,"near_zero (-0.2, +0.2)",2635,ir:const,2635,0.021492726122707164,-0.05340187695864096,0.08506571087216247
+within_celltype_4donor,train_cross_ct_r>=0.4,"near_zero (-0.2, +0.2)",2635,ir:unified,2635,0.040936116382036654,-0.025078361093541446,0.08627450980392153
+within_celltype_4donor,train_cross_ct_r>=0.4,"near_zero (-0.2, +0.2)",2635,ir:old_genewise,2635,0.05739405439595194,-0.016322299529130575,0.09743657319558645
+within_celltype_4donor,train_cross_ct_r>=0.4,"near_zero (-0.2, +0.2)",2635,replay:raw:Summary-statistics,2635,0.16275774826059478,0.03665872513880087,0.24731815306767857
+within_celltype_4donor,train_cross_ct_r>=0.4,"near_zero (-0.2, +0.2)",2635,replay:raw:DeepSets,2635,0.11994939911448457,-0.007491742216599899,0.19615433270082222
+within_celltype_4donor,train_cross_ct_r>=0.4,"near_zero (-0.2, +0.2)",2635,replay:unified:Summary-statistics,2635,0.059304237824161894,-0.01184385433167621,0.1037479794785297
+within_celltype_4donor,train_cross_ct_r>=0.4,"near_zero (-0.2, +0.2)",2635,replay:unified:DeepSets,2635,0.03597722960151805,-0.02559561458992196,0.08671023965141612
+within_celltype_4donor,train_cross_ct_r>=0.4,"near_zero (-0.2, +0.2)",2635,ir:raw:Summary-statistics,2635,0.1584819734345351,0.024795136692669886,0.24399465879541735
+within_celltype_4donor,train_cross_ct_r>=0.4,"near_zero (-0.2, +0.2)",2635,ir:raw:DeepSets,2635,0.10259329538266916,0.004548665576205607,0.16230444866118504
+within_celltype_4donor,train_cross_ct_r>=0.4,"near_zero (-0.2, +0.2)",2635,ir:unified:Summary-statistics,2635,0.05216951296647687,-0.021562789201980508,0.09863026214069849
+within_celltype_4donor,train_cross_ct_r>=0.4,"near_zero (-0.2, +0.2)",2635,ir:unified:DeepSets,2635,0.0297027197975965,-0.03414325707470043,0.07988052568697719
+within_celltype_4donor,train_cross_ct_r>=0.4,"near_zero (-0.2, +0.2)",2635,Input_bag,2635,-0.1328273244781786,-0.24121462377047007,0.06504743833017076
+within_celltype_4donor,train_cross_ct_r>=0.4,"near_zero (-0.2, +0.2)",2635,sIB,2635,-0.023225806451612898,-0.054440227703984836,0.017145688382880026
+within_celltype_4donor,train_cross_ct_r>=0.4,strong_neg (<= -0.4),2661,Pooled_baseline,2424,0.006983001753305968,-0.09147883434562812,0.12852235673133483
+within_celltype_4donor,train_cross_ct_r>=0.4,strong_neg (<= -0.4),2661,Pooled+const,2387,-0.033915811719151166,-0.1164713757666121,0.07698352412489148
+within_celltype_4donor,train_cross_ct_r>=0.4,strong_neg (<= -0.4),2661,Pooled+unified,2661,0.12777151446824536,-0.1350037579857194,0.3262537057914733
+within_celltype_4donor,train_cross_ct_r>=0.4,strong_neg (<= -0.4),2661,CellType_baseline,2406,-0.03496568881687053,-0.11681384399278998,0.07906000208847815
+within_celltype_4donor,train_cross_ct_r>=0.4,strong_neg (<= -0.4),2661,CellType+unified,2661,0.10514844043592654,-0.17098835024426906,0.30761200885214424
+within_celltype_4donor,train_cross_ct_r>=0.4,strong_neg (<= -0.4),2661,CellType_eq_baseline,2387,-0.038251165781647264,-0.12373479179866342,0.06954830528078317
+within_celltype_4donor,train_cross_ct_r>=0.4,strong_neg (<= -0.4),2661,CellType_eq+unified,2661,0.10499812100714036,-0.17302747505115032,0.3096267067518476
+within_celltype_4donor,train_cross_ct_r>=0.4,strong_neg (<= -0.4),2661,CellType+unified_ct_refit,2661,0.1243893273205564,-0.14710843876571053,0.31806756023215976
+within_celltype_4donor,train_cross_ct_r>=0.4,strong_neg (<= -0.4),2661,CellType_eq+unified_ct_refit,2661,0.11476888387824136,-0.16464487034949263,0.33897135579773674
+within_celltype_4donor,train_cross_ct_r>=0.4,strong_neg (<= -0.4),2661,LinearRidge_Mean+CellType+unified,2661,0.12747087561067327,-0.15186437847091758,0.3303352958369868
+within_celltype_4donor,train_cross_ct_r>=0.4,strong_neg (<= -0.4),2661,LinearRidge_Mean+CellType_eq+unified,2661,0.1213077790304402,-0.15431500271410062,0.32306359346945557
+within_celltype_4donor,train_cross_ct_r>=0.4,strong_neg (<= -0.4),2661,LinearRidge_MT_Mean+CellType+unified,2661,0.13431040962044402,-0.14384734226898788,0.33752933316631206
+within_celltype_4donor,train_cross_ct_r>=0.4,strong_neg (<= -0.4),2661,LinearRidge_MT_Mean+CellType_eq+unified,2661,0.1301014656144312,-0.14000584575556374,0.32982587999498947
+within_celltype_4donor,train_cross_ct_r>=0.4,strong_neg (<= -0.4),2661,replay:raw,2661,0.2008392834773897,-0.041006583434242475,0.35187516528177937
+within_celltype_4donor,train_cross_ct_r>=0.4,strong_neg (<= -0.4),2661,replay:zero,2661,0.1508204935487912,0.05151224129052022,0.1947951897782784
+within_celltype_4donor,train_cross_ct_r>=0.4,strong_neg (<= -0.4),2661,replay:const,2661,0.14761367906801945,0.04905806783860147,0.19078319206090705
+within_celltype_4donor,train_cross_ct_r>=0.4,strong_neg (<= -0.4),2661,replay:unified,2661,0.14218965301265205,-0.025874427603101064,0.23556307152699502
+within_celltype_4donor,train_cross_ct_r>=0.4,strong_neg (<= -0.4),2661,replay:old_genewise,2661,0.1343104096204436,-0.05623094910017119,0.25529319247846133
+within_celltype_4donor,train_cross_ct_r>=0.4,strong_neg (<= -0.4),2661,ir:raw,2661,0.2024677439559063,-0.016334711261430573,0.3137570114270603
+within_celltype_4donor,train_cross_ct_r>=0.4,strong_neg (<= -0.4),2661,ir:zero,2661,0.15104597269197043,0.039667627040795,0.201236307709438
+within_celltype_4donor,train_cross_ct_r>=0.4,strong_neg (<= -0.4),2661,ir:const,2661,0.14882876111737436,0.03815023467527226,0.19957590435230407
+within_celltype_4donor,train_cross_ct_r>=0.4,strong_neg (<= -0.4),2661,ir:unified,2661,0.14084930477264201,-0.03402821272982874,0.24219522039890337
+within_celltype_4donor,train_cross_ct_r>=0.4,strong_neg (<= -0.4),2661,ir:old_genewise,2661,0.1338093448578231,-0.06551929795259386,0.2620379069411388
+within_celltype_4donor,train_cross_ct_r>=0.4,strong_neg (<= -0.4),2661,replay:raw:Summary-statistics,2661,0.20388325191030982,-0.056285857447074976,0.3685215805809568
+within_celltype_4donor,train_cross_ct_r>=0.4,strong_neg (<= -0.4),2661,replay:raw:DeepSets,2661,0.19779531504446982,-0.024209779113950385,0.33428330668540013
+within_celltype_4donor,train_cross_ct_r>=0.4,strong_neg (<= -0.4),2661,replay:unified:Summary-statistics,2661,0.13253162971314061,-0.039765752223474886,0.23793784013250402
+within_celltype_4donor,train_cross_ct_r>=0.4,strong_neg (<= -0.4),2661,replay:unified:DeepSets,2661,0.1518476763121635,-0.012045040154773458,0.23465558756802637
+within_celltype_4donor,train_cross_ct_r>=0.4,strong_neg (<= -0.4),2661,ir:raw:Summary-statistics,2661,0.20453463610171665,-0.04953581917129482,0.3432098765432101
+within_celltype_4donor,train_cross_ct_r>=0.4,strong_neg (<= -0.4),2661,ir:raw:DeepSets,2661,0.20040085181009668,0.01746767436357808,0.2852589530530153
+within_celltype_4donor,train_cross_ct_r>=0.4,strong_neg (<= -0.4),2661,ir:unified:Summary-statistics,2661,0.1336339721909058,-0.050070288251423116,0.2472337049563654
+within_celltype_4donor,train_cross_ct_r>=0.4,strong_neg (<= -0.4),2661,ir:unified:DeepSets,2661,0.1480646373543782,-0.018291667909386775,0.24021879827967724
+within_celltype_4donor,train_cross_ct_r>=0.4,strong_neg (<= -0.4),2661,Input_bag,2661,-0.1364900413378432,-0.31805712138293885,0.13248987431625536
+within_celltype_4donor,train_cross_ct_r>=0.4,strong_neg (<= -0.4),2661,sIB,2661,0.1364900413378432,-0.13248987431625536,0.3180571213829388
+within_celltype_4donor,train_cross_ct_r>=0.4,strong_pos (>= +0.4),998,Pooled_baseline,836,0.001496700522606327,-0.04192263195716726,0.0470053807563088
+within_celltype_4donor,train_cross_ct_r>=0.4,strong_pos (>= +0.4),998,Pooled+const,790,-0.023236601709132845,-0.09246094395748919,0.053848374210878104
+within_celltype_4donor,train_cross_ct_r>=0.4,strong_pos (>= +0.4),998,Pooled+unified,998,0.07875751503005995,-0.029625918503674,0.16479625918503638
+within_celltype_4donor,train_cross_ct_r>=0.4,strong_pos (>= +0.4),998,CellType_baseline,806,-0.009135929867282217,-0.0801034634636353,0.05727585568801464
+within_celltype_4donor,train_cross_ct_r>=0.4,strong_pos (>= +0.4),998,CellType+unified,998,0.041282565130260476,-0.17813961255845023,0.16691629486682516
+within_celltype_4donor,train_cross_ct_r>=0.4,strong_pos (>= +0.4),998,CellType_eq_baseline,797,-0.0005755782021340997,-0.07652365492233891,0.06427818376433159
+within_celltype_4donor,train_cross_ct_r>=0.4,strong_pos (>= +0.4),998,CellType_eq+unified,998,0.044889779559118166,-0.17636049877532844,0.16346025384101504
+within_celltype_4donor,train_cross_ct_r>=0.4,strong_pos (>= +0.4),998,CellType+unified_ct_refit,998,0.11122244488977917,0.008684034736138945,0.17189935426408368
+within_celltype_4donor,train_cross_ct_r>=0.4,strong_pos (>= +0.4),998,CellType_eq+unified_ct_refit,998,0.07895791583166312,-0.08038298819861947,0.17124248496993963
+within_celltype_4donor,train_cross_ct_r>=0.4,strong_pos (>= +0.4),998,LinearRidge_Mean+CellType+unified,998,0.016432865731462912,-0.0848363393453574,0.14557099430929368
+within_celltype_4donor,train_cross_ct_r>=0.4,strong_pos (>= +0.4),998,LinearRidge_Mean+CellType_eq+unified,998,0.018436873747495,-0.08573814295257182,0.14785125807169894
+within_celltype_4donor,train_cross_ct_r>=0.4,strong_pos (>= +0.4),998,LinearRidge_MT_Mean+CellType+unified,998,0.014829659318637271,-0.0752727677577377,0.1338938989089289
+within_celltype_4donor,train_cross_ct_r>=0.4,strong_pos (>= +0.4),998,LinearRidge_MT_Mean+CellType_eq+unified,998,0.017234468937875783,-0.07481629926519706,0.13650634602538395
+within_celltype_4donor,train_cross_ct_r>=0.4,strong_pos (>= +0.4),998,replay:raw,998,0.05384101536406144,-0.059378015289838874,0.17235767831960208
+within_celltype_4donor,train_cross_ct_r>=0.4,strong_pos (>= +0.4),998,replay:zero,998,-0.03620574482297933,-0.12150319156832184,0.058748051658873285
+within_celltype_4donor,train_cross_ct_r>=0.4,strong_pos (>= +0.4),998,replay:const,998,-0.029258517034068197,-0.1173903362280115,0.06420247903213835
+within_celltype_4donor,train_cross_ct_r>=0.4,strong_pos (>= +0.4),998,replay:unified,998,0.0001336005344021585,-0.06320233058710004,0.06613226452905809
+within_celltype_4donor,train_cross_ct_r>=0.4,strong_pos (>= +0.4),998,replay:old_genewise,998,-0.0030060120240480714,-0.06060268685519181,0.050594800712536164
+within_celltype_4donor,train_cross_ct_r>=0.4,strong_pos (>= +0.4),998,ir:raw,998,0.06783567134268535,-0.04083463222741789,0.136236361612113
+within_celltype_4donor,train_cross_ct_r>=0.4,strong_pos (>= +0.4),998,ir:zero,998,-0.03109552438209751,-0.11708602389965111,0.06264380613078009
+within_celltype_4donor,train_cross_ct_r>=0.4,strong_pos (>= +0.4),998,ir:const,998,-0.02935871743486974,-0.11868180806056566,0.06669171676686701
+within_celltype_4donor,train_cross_ct_r>=0.4,strong_pos (>= +0.4),998,ir:unified,998,0.0019372077488309706,-0.06433737846062498,0.07199192300774762
+within_celltype_4donor,train_cross_ct_r>=0.4,strong_pos (>= +0.4),998,ir:old_genewise,998,-0.003740814963259861,-0.07307670897350264,0.0567831960216729
+within_celltype_4donor,train_cross_ct_r>=0.4,strong_pos (>= +0.4),998,replay:raw:Summary-statistics,998,0.10668002672010689,-0.010020040080160279,0.24678987604839306
+within_celltype_4donor,train_cross_ct_r>=0.4,strong_pos (>= +0.4),998,replay:raw:DeepSets,998,0.0010020040080160446,-0.1588510354041416,0.09700977200533269
+within_celltype_4donor,train_cross_ct_r>=0.4,strong_pos (>= +0.4),998,replay:unified:Summary-statistics,998,0.018971275885103552,-0.04353892971127441,0.08565649818154818
+within_celltype_4donor,train_cross_ct_r>=0.4,strong_pos (>= +0.4),998,replay:unified:DeepSets,998,-0.018704074816299276,-0.08565278705559273,0.049729087805240095
+within_celltype_4donor,train_cross_ct_r>=0.4,strong_pos (>= +0.4),998,ir:raw:Summary-statistics,998,0.11282565130260518,-0.02664217323535961,0.20515675493562302
+within_celltype_4donor,train_cross_ct_r>=0.4,strong_pos (>= +0.4),998,ir:raw:DeepSets,998,0.022845691382765515,-0.07748830995323974,0.0999832999331997
+within_celltype_4donor,train_cross_ct_r>=0.4,strong_pos (>= +0.4),998,ir:unified:Summary-statistics,998,0.0038744154976619984,-0.07065983819490841,0.07214899437793498
+within_celltype_4donor,train_cross_ct_r>=0.4,strong_pos (>= +0.4),998,ir:unified:DeepSets,998,1.0679500036474452e-17,-0.0793457284940251,0.07377718399762484
+within_celltype_4donor,train_cross_ct_r>=0.4,strong_pos (>= +0.4),998,Input_bag,998,-0.10541082164328638,-0.18392340236027613,-0.005783789801825949
+within_celltype_4donor,train_cross_ct_r>=0.4,strong_pos (>= +0.4),998,sIB,998,-0.10541082164328638,-0.18392340236027613,-0.005783789801825949
+within_celltype_4donor,train_cross_ct_r>=0.4,"weak_pos [+0.2, +0.4]",976,Pooled_baseline,856,0.039701759209349506,-0.027403648482057497,0.0779739473413941
+within_celltype_4donor,train_cross_ct_r>=0.4,"weak_pos [+0.2, +0.4]",976,Pooled+const,829,-0.0004678025189829249,-0.05021476135124098,0.055444075672231245
+within_celltype_4donor,train_cross_ct_r>=0.4,"weak_pos [+0.2, +0.4]",976,Pooled+unified,976,0.07499999999999993,-0.059653916211293206,0.17008196721311464
+within_celltype_4donor,train_cross_ct_r>=0.4,"weak_pos [+0.2, +0.4]",976,CellType_baseline,823,0.026306175707202503,-0.06338250065687653,0.13145300813722313
+within_celltype_4donor,train_cross_ct_r>=0.4,"weak_pos [+0.2, +0.4]",976,CellType+unified,976,0.05840163934426221,-0.11788137522768669,0.21374260018214913
+within_celltype_4donor,train_cross_ct_r>=0.4,"weak_pos [+0.2, +0.4]",976,CellType_eq_baseline,830,0.04428681103915255,-0.05197649652781727,0.1632198589384074
+within_celltype_4donor,train_cross_ct_r>=0.4,"weak_pos [+0.2, +0.4]",976,CellType_eq+unified,976,0.06086065573770484,-0.11931352459016392,0.20469034608378858
+within_celltype_4donor,train_cross_ct_r>=0.4,"weak_pos [+0.2, +0.4]",976,CellType+unified_ct_refit,976,0.07766393442622946,-0.06695127504553727,0.21403688524590148
+within_celltype_4donor,train_cross_ct_r>=0.4,"weak_pos [+0.2, +0.4]",976,CellType_eq+unified_ct_refit,976,0.09303278688524587,-0.07172131147540983,0.22040642076502712
+within_celltype_4donor,train_cross_ct_r>=0.4,"weak_pos [+0.2, +0.4]",976,LinearRidge_Mean+CellType+unified,976,0.010245901639344267,-0.08522440746343925,0.0986836114830496
+within_celltype_4donor,train_cross_ct_r>=0.4,"weak_pos [+0.2, +0.4]",976,LinearRidge_Mean+CellType_eq+unified,976,0.010245901639344267,-0.08142304189435336,0.09016962659380684
+within_celltype_4donor,train_cross_ct_r>=0.4,"weak_pos [+0.2, +0.4]",976,LinearRidge_MT_Mean+CellType+unified,976,0.004303278688524614,-0.09062443078324225,0.09495104735883417
+within_celltype_4donor,train_cross_ct_r>=0.4,"weak_pos [+0.2, +0.4]",976,LinearRidge_MT_Mean+CellType_eq+unified,976,0.0030737704918032934,-0.09010701275045539,0.09139685792349724
+within_celltype_4donor,train_cross_ct_r>=0.4,"weak_pos [+0.2, +0.4]",976,replay:raw,976,0.07971311475409837,-0.03820203400121432,0.16697878718882803
+within_celltype_4donor,train_cross_ct_r>=0.4,"weak_pos [+0.2, +0.4]",976,replay:zero,976,-0.017281420765027297,-0.12766013964784448,0.07942566029143894
+within_celltype_4donor,train_cross_ct_r>=0.4,"weak_pos [+0.2, +0.4]",976,replay:const,976,-0.017862021857923457,-0.12894941560412868,0.07938771250758955
+within_celltype_4donor,train_cross_ct_r>=0.4,"weak_pos [+0.2, +0.4]",976,replay:unified,976,-0.0051912568306010844,-0.1014716703458425,0.07301438221007893
+within_celltype_4donor,train_cross_ct_r>=0.4,"weak_pos [+0.2, +0.4]",976,replay:old_genewise,976,0.007377049180327883,-0.08230874316939889,0.07445895947176678
+within_celltype_4donor,train_cross_ct_r>=0.4,"weak_pos [+0.2, +0.4]",976,ir:raw,976,0.10382513661202183,-0.013281724347298117,0.17607771706132355
+within_celltype_4donor,train_cross_ct_r>=0.4,"weak_pos [+0.2, +0.4]",976,ir:zero,976,-0.02380464480874315,-0.133926172586521,0.07813638433515484
+within_celltype_4donor,train_cross_ct_r>=0.4,"weak_pos [+0.2, +0.4]",976,ir:const,976,-0.02199453551912569,-0.13340505464480876,0.07974987974987977
+within_celltype_4donor,train_cross_ct_r>=0.4,"weak_pos [+0.2, +0.4]",976,ir:unified,976,-0.0009904371584699481,-0.10967098039331645,0.08132300355618383
+within_celltype_4donor,train_cross_ct_r>=0.4,"weak_pos [+0.2, +0.4]",976,ir:old_genewise,976,0.012431693989071024,-0.0878510170006072,0.08511137674559799
+within_celltype_4donor,train_cross_ct_r>=0.4,"weak_pos [+0.2, +0.4]",976,replay:raw:Summary-statistics,976,0.11345628415300545,0.0020453855494839057,0.20593123861566445
+within_celltype_4donor,train_cross_ct_r>=0.4,"weak_pos [+0.2, +0.4]",976,replay:raw:DeepSets,976,0.04596994535519126,-0.11240133576199147,0.13130692167577396
+within_celltype_4donor,train_cross_ct_r>=0.4,"weak_pos [+0.2, +0.4]",976,replay:unified:Summary-statistics,976,0.00027322404371585605,-0.09631147540983603,0.08183060109289615
+within_celltype_4donor,train_cross_ct_r>=0.4,"weak_pos [+0.2, +0.4]",976,replay:unified:DeepSets,976,-0.010655737704918022,-0.10793108682452941,0.06830980570734664
+within_celltype_4donor,train_cross_ct_r>=0.4,"weak_pos [+0.2, +0.4]",976,ir:raw:Summary-statistics,976,0.13374316939890712,0.006817319368548886,0.20453855494839077
+within_celltype_4donor,train_cross_ct_r>=0.4,"weak_pos [+0.2, +0.4]",976,ir:raw:DeepSets,976,0.07390710382513661,-0.06906496660595014,0.16715000431720606
+within_celltype_4donor,train_cross_ct_r>=0.4,"weak_pos [+0.2, +0.4]",976,ir:unified:Summary-statistics,976,-0.00020491803278687814,-0.10830297510625374,0.07779371584699456
+within_celltype_4donor,train_cross_ct_r>=0.4,"weak_pos [+0.2, +0.4]",976,ir:unified:DeepSets,976,-0.00177595628415302,-0.11119404963670647,0.08583978445658771
+within_celltype_4donor,train_cross_ct_r>=0.4,"weak_pos [+0.2, +0.4]",976,Input_bag,976,-0.08606557377049164,-0.22768670309653916,0.08147882513661187
+within_celltype_4donor,train_cross_ct_r>=0.4,"weak_pos [+0.2, +0.4]",976,sIB,976,-0.08606557377049164,-0.22768670309653916,0.08147882513661187
+within_celltype_4donor,train_split_ctrl_r>=0.6,all,15012,Pooled_baseline,13669,0.009713033387107151,-0.05173882432453727,0.06828826135910603
+within_celltype_4donor,train_split_ctrl_r>=0.6,all,15012,Pooled+const,13310,-0.02564619529920449,-0.07448721560594929,0.03797657678331919
+within_celltype_4donor,train_split_ctrl_r>=0.6,all,15012,Pooled+unified,15012,0.0959499067412727,-0.08928486840157576,0.22151760073422647
+within_celltype_4donor,train_split_ctrl_r>=0.6,all,15012,CellType_baseline,13317,-0.020495770164263565,-0.07667485011313592,0.05698834548457088
+within_celltype_4donor,train_split_ctrl_r>=0.6,all,15012,CellType+unified,15012,0.0751398880895279,-0.12605175119164005,0.2132261968203224
+within_celltype_4donor,train_split_ctrl_r>=0.6,all,15012,CellType_eq_baseline,13299,-0.021062062651059213,-0.0746311836968052,0.05414911154896505
+within_celltype_4donor,train_split_ctrl_r>=0.6,all,15012,CellType_eq+unified,15012,0.07475353050892572,-0.12695029161855667,0.21266912396009163
+within_celltype_4donor,train_split_ctrl_r>=0.6,all,15012,CellType+unified_ct_refit,15012,0.09559019451105681,-0.09777189359623475,0.21380206945554647
+within_celltype_4donor,train_split_ctrl_r>=0.6,all,15012,CellType_eq+unified_ct_refit,15012,0.08658406608046827,-0.13393951505462293,0.2374568123279179
+within_celltype_4donor,train_split_ctrl_r>=0.6,all,15012,LinearRidge_Mean+CellType+unified,15012,0.07823074873434496,-0.08928264795570941,0.15819307516949443
+within_celltype_4donor,train_split_ctrl_r>=0.6,all,15012,LinearRidge_Mean+CellType_eq+unified,15012,0.07740474287236801,-0.08944429641472051,0.15566953844332004
+within_celltype_4donor,train_split_ctrl_r>=0.6,all,15012,LinearRidge_MT_Mean+CellType+unified,15012,0.07796429523048153,-0.08258578322527112,0.1549064433394843
+within_celltype_4donor,train_split_ctrl_r>=0.6,all,15012,LinearRidge_MT_Mean+CellType_eq+unified,15012,0.07775113242739078,-0.08020583533173459,0.15272448707700506
+within_celltype_4donor,train_split_ctrl_r>=0.6,all,15012,replay:raw,15012,0.14314548361310936,-0.006512444365495121,0.2177881151868628
+within_celltype_4donor,train_split_ctrl_r>=0.6,all,15012,replay:zero,15012,0.07024158451016972,0.0240708050843277,0.10191599806574528
+within_celltype_4donor,train_split_ctrl_r>=0.6,all,15012,replay:const,15012,0.06958877342570369,0.023287542805261977,0.10204182333145867
+within_celltype_4donor,train_split_ctrl_r>=0.6,all,15012,replay:unified,15012,0.07773780975219793,-0.0010935695887733232,0.11335820232702745
+within_celltype_4donor,train_split_ctrl_r>=0.6,all,15012,replay:old_genewise,15012,0.08044453326227896,-0.018973654409805363,0.12105796844006335
+within_celltype_4donor,train_split_ctrl_r>=0.6,all,15012,ir:raw,15012,0.14279243272048983,0.0339888582960791,0.18545163868904938
+within_celltype_4donor,train_split_ctrl_r>=0.6,all,15012,ir:zero,15012,0.06737942978950176,0.01821561269502943,0.10540521286674377
+within_celltype_4donor,train_split_ctrl_r>=0.6,all,15012,ir:const,15012,0.06675548450128792,0.016758321737671604,0.10599421697210158
+within_celltype_4donor,train_split_ctrl_r>=0.6,all,15012,ir:unified,15012,0.07608801847410954,-0.009464773859924199,0.11493367034767217
+within_celltype_4donor,train_split_ctrl_r>=0.6,all,15012,ir:old_genewise,15012,0.07740030198063752,-0.028083705874806283,0.12169051216911933
+within_celltype_4donor,train_split_ctrl_r>=0.6,all,15012,replay:raw:Summary-statistics,15012,0.1585531574740195,-0.017462655987970133,0.2508856001618451
+within_celltype_4donor,train_split_ctrl_r>=0.6,all,15012,replay:raw:DeepSets,15012,0.12773780975219723,0.0025254981200232333,0.19313369735515512
+within_celltype_4donor,train_split_ctrl_r>=0.6,all,15012,replay:unified:Summary-statistics,15012,0.08378186339817016,-0.006539459790192895,0.12350613336491315
+within_celltype_4donor,train_split_ctrl_r>=0.6,all,15012,replay:unified:DeepSets,15012,0.07169375610622623,0.004528722700851544,0.10382496471958237
+within_celltype_4donor,train_split_ctrl_r>=0.6,all,15012,ir:raw:Summary-statistics,15012,0.15862421174171654,0.012231215027979156,0.22153635116598247
+within_celltype_4donor,train_split_ctrl_r>=0.6,all,15012,ir:raw:DeepSets,15012,0.12696065369926235,0.04756318402068511,0.16417076215570714
+within_celltype_4donor,train_split_ctrl_r>=0.6,all,15012,ir:unified:Summary-statistics,15012,0.07900790478728131,-0.019303076057672456,0.12163429750027202
+within_celltype_4donor,train_split_ctrl_r>=0.6,all,15012,ir:unified:DeepSets,15012,0.07316813216093808,0.00029442638810920626,0.10890102732628758
+within_celltype_4donor,train_split_ctrl_r>=0.6,all,15012,Input_bag,15012,-0.11296296296296149,-0.20368927080557805,0.07916896112739426
+within_celltype_4donor,train_split_ctrl_r>=0.6,all,15012,sIB,15012,0.045949906741273555,-0.05356122509399886,0.10488239038398904
+within_celltype_4donor,train_split_ctrl_r>=0.6,"mod_neg (-0.4, -0.2]",2752,Pooled_baseline,2535,0.0135462735046927,-0.06180050536638909,0.07927600161760064
+within_celltype_4donor,train_split_ctrl_r>=0.6,"mod_neg (-0.4, -0.2]",2752,Pooled+const,2472,-0.03675408409422709,-0.0923767316024835,0.027672723993600483
+within_celltype_4donor,train_split_ctrl_r>=0.6,"mod_neg (-0.4, -0.2]",2752,Pooled+unified,2752,0.09643895348837217,-0.10877523417312658,0.23524103682170538
+within_celltype_4donor,train_split_ctrl_r>=0.6,"mod_neg (-0.4, -0.2]",2752,CellType_baseline,2459,-0.019011118727491536,-0.0758483017519832,0.05320406221476492
+within_celltype_4donor,train_split_ctrl_r>=0.6,"mod_neg (-0.4, -0.2]",2752,CellType+unified,2752,0.07594476744186043,-0.1473837209302327,0.2276465600775192
+within_celltype_4donor,train_split_ctrl_r>=0.6,"mod_neg (-0.4, -0.2]",2752,CellType_eq_baseline,2462,-0.01852799065182961,-0.07019287919032229,0.053109509219947774
+within_celltype_4donor,train_split_ctrl_r>=0.6,"mod_neg (-0.4, -0.2]",2752,CellType_eq+unified,2752,0.07318313953488367,-0.15042811102394996,0.2247395833333332
+within_celltype_4donor,train_split_ctrl_r>=0.6,"mod_neg (-0.4, -0.2]",2752,CellType+unified_ct_refit,2752,0.09665697674418613,-0.1227498676419561,0.2237322351421189
+within_celltype_4donor,train_split_ctrl_r>=0.6,"mod_neg (-0.4, -0.2]",2752,CellType_eq+unified_ct_refit,2752,0.0720930232558139,-0.16789607558139522,0.22973191214470273
+within_celltype_4donor,train_split_ctrl_r>=0.6,"mod_neg (-0.4, -0.2]",2752,LinearRidge_Mean+CellType+unified,2752,0.08633720930232577,-0.11228904231266176,0.19289446059431548
+within_celltype_4donor,train_split_ctrl_r>=0.6,"mod_neg (-0.4, -0.2]",2752,LinearRidge_Mean+CellType_eq+unified,2752,0.08437500000000012,-0.10902434593023262,0.18814801356589128
+within_celltype_4donor,train_split_ctrl_r>=0.6,"mod_neg (-0.4, -0.2]",2752,LinearRidge_MT_Mean+CellType+unified,2752,0.09026162790697695,-0.09778999789834712,0.19374192506459975
+within_celltype_4donor,train_split_ctrl_r>=0.6,"mod_neg (-0.4, -0.2]",2752,LinearRidge_MT_Mean+CellType_eq+unified,2752,0.0890261627906978,-0.09449289405684753,0.18968023255813932
+within_celltype_4donor,train_split_ctrl_r>=0.6,"mod_neg (-0.4, -0.2]",2752,replay:raw,2752,0.166327519379845,-0.021854005167958674,0.2625837774547804
+within_celltype_4donor,train_split_ctrl_r>=0.6,"mod_neg (-0.4, -0.2]",2752,replay:zero,2752,0.08524709302325584,0.03173449612403103,0.1203537158161068
+within_celltype_4donor,train_split_ctrl_r>=0.6,"mod_neg (-0.4, -0.2]",2752,replay:const,2752,0.08125000000000011,0.028891445951765717,0.11948448266580523
+within_celltype_4donor,train_split_ctrl_r>=0.6,"mod_neg (-0.4, -0.2]",2752,replay:unified,2752,0.08507751937984488,-0.006069996231696872,0.12000733473298889
+within_celltype_4donor,train_split_ctrl_r>=0.6,"mod_neg (-0.4, -0.2]",2752,replay:old_genewise,2752,0.09256298449612406,-0.0200796726959518,0.13592908860895764
+within_celltype_4donor,train_split_ctrl_r>=0.6,"mod_neg (-0.4, -0.2]",2752,ir:raw,2752,0.1552083333333332,0.009186584840654351,0.2191470176571919
+within_celltype_4donor,train_split_ctrl_r>=0.6,"mod_neg (-0.4, -0.2]",2752,ir:zero,2752,0.07656250000000007,0.02318225727342332,0.1220809108527132
+within_celltype_4donor,train_split_ctrl_r>=0.6,"mod_neg (-0.4, -0.2]",2752,ir:const,2752,0.07198401162790706,0.01756298449612407,0.11870592431093877
+within_celltype_4donor,train_split_ctrl_r>=0.6,"mod_neg (-0.4, -0.2]",2752,ir:unified,2752,0.08359980620155037,-0.015835284776055294,0.12397751130490949
+within_celltype_4donor,train_split_ctrl_r>=0.6,"mod_neg (-0.4, -0.2]",2752,ir:old_genewise,2752,0.0856952519379845,-0.03712078084625334,0.13238923880275622
+within_celltype_4donor,train_split_ctrl_r>=0.6,"mod_neg (-0.4, -0.2]",2752,replay:raw:Summary-statistics,2752,0.17814922480620182,-0.03765732665805369,0.30060831180017167
+within_celltype_4donor,train_split_ctrl_r>=0.6,"mod_neg (-0.4, -0.2]",2752,replay:raw:DeepSets,2752,0.15450581395348853,-0.0058186638673556855,0.243680690137812
+within_celltype_4donor,train_split_ctrl_r>=0.6,"mod_neg (-0.4, -0.2]",2752,replay:unified:Summary-statistics,2752,0.09021317829457359,-0.013141284453057732,0.13317997685185182
+within_celltype_4donor,train_split_ctrl_r>=0.6,"mod_neg (-0.4, -0.2]",2752,replay:unified:DeepSets,2752,0.0799418604651162,-8.074935400521156e-05,0.1099267872523686
+within_celltype_4donor,train_split_ctrl_r>=0.6,"mod_neg (-0.4, -0.2]",2752,ir:raw:Summary-statistics,2752,0.16557655038759694,-0.02767078488372089,0.2568179371231688
+within_celltype_4donor,train_split_ctrl_r>=0.6,"mod_neg (-0.4, -0.2]",2752,ir:raw:DeepSets,2752,0.14484011627906987,0.03975559862187768,0.20609411785816803
+within_celltype_4donor,train_split_ctrl_r>=0.6,"mod_neg (-0.4, -0.2]",2752,ir:unified:Summary-statistics,2752,0.08946220930232554,-0.021183247200689044,0.13140611541774333
+within_celltype_4donor,train_split_ctrl_r>=0.6,"mod_neg (-0.4, -0.2]",2752,ir:unified:DeepSets,2752,0.07773740310077511,-0.01128270348837208,0.11862214685615839
+within_celltype_4donor,train_split_ctrl_r>=0.6,"mod_neg (-0.4, -0.2]",2752,Input_bag,2752,-0.11329941860465119,-0.22142684108527122,0.11143612726098197
+within_celltype_4donor,train_split_ctrl_r>=0.6,"mod_neg (-0.4, -0.2]",2752,sIB,2752,0.11329941860465119,-0.111436127260982,0.22142684108527105
+within_celltype_4donor,train_split_ctrl_r>=0.6,"near_zero (-0.2, +0.2)",4365,Pooled_baseline,3982,0.017017164969204242,-0.051151460403481175,0.07514133718126785
+within_celltype_4donor,train_split_ctrl_r>=0.6,"near_zero (-0.2, +0.2)",4365,Pooled+const,3885,-0.023337927868081944,-0.08228662795402628,0.042613344538781295
+within_celltype_4donor,train_split_ctrl_r>=0.6,"near_zero (-0.2, +0.2)",4365,Pooled+unified,4365,0.07578465063001157,-0.10561855670103092,0.1981693902969732
+within_celltype_4donor,train_split_ctrl_r>=0.6,"near_zero (-0.2, +0.2)",4365,CellType_baseline,3843,-0.002844389540440604,-0.07140040007139987,0.0712526532597262
+within_celltype_4donor,train_split_ctrl_r>=0.6,"near_zero (-0.2, +0.2)",4365,CellType+unified,4365,0.05942726231386036,-0.13932162402952816,0.18855161002927315
+within_celltype_4donor,train_split_ctrl_r>=0.6,"near_zero (-0.2, +0.2)",4365,CellType_eq_baseline,3843,-0.005484754248113331,-0.07036573380898496,0.06646552875884869
+within_celltype_4donor,train_split_ctrl_r>=0.6,"near_zero (-0.2, +0.2)",4365,CellType_eq+unified,4365,0.05759450171821312,-0.13906325569555864,0.18576759577446866
+within_celltype_4donor,train_split_ctrl_r>=0.6,"near_zero (-0.2, +0.2)",4365,CellType+unified_ct_refit,4365,0.07931271477663243,-0.10845360824742269,0.19949089983454246
+within_celltype_4donor,train_split_ctrl_r>=0.6,"near_zero (-0.2, +0.2)",4365,CellType_eq+unified_ct_refit,4365,0.07734249713631165,-0.13536858851979114,0.22224894998090852
+within_celltype_4donor,train_split_ctrl_r>=0.6,"near_zero (-0.2, +0.2)",4365,LinearRidge_Mean+CellType+unified,4365,0.05851088201603678,-0.08500814560264731,0.1256242840778922
+within_celltype_4donor,train_split_ctrl_r>=0.6,"near_zero (-0.2, +0.2)",4365,LinearRidge_Mean+CellType_eq+unified,4365,0.05906071019473091,-0.08697976326842306,0.1258813796614483
+within_celltype_4donor,train_split_ctrl_r>=0.6,"near_zero (-0.2, +0.2)",4365,LinearRidge_MT_Mean+CellType+unified,4365,0.05218785796105388,-0.07820224004072794,0.11426880488736167
+within_celltype_4donor,train_split_ctrl_r>=0.6,"near_zero (-0.2, +0.2)",4365,LinearRidge_MT_Mean+CellType_eq+unified,4365,0.0540206185567011,-0.07832887870688554,0.11956981036018836
+within_celltype_4donor,train_split_ctrl_r>=0.6,"near_zero (-0.2, +0.2)",4365,replay:raw,4365,0.1206414662084766,-0.003594035043061548,0.20329133256968332
+within_celltype_4donor,train_split_ctrl_r>=0.6,"near_zero (-0.2, +0.2)",4365,replay:zero,4365,0.04533791523482247,-0.01750496372661318,0.09101226082898461
+within_celltype_4donor,train_split_ctrl_r>=0.6,"near_zero (-0.2, +0.2)",4365,replay:const,4365,0.044543718976708724,-0.01792923507700146,0.09167239404352805
+within_celltype_4donor,train_split_ctrl_r>=0.6,"near_zero (-0.2, +0.2)",4365,replay:unified,4365,0.05494463535700648,-0.004474566204234059,0.09475885622162802
+within_celltype_4donor,train_split_ctrl_r>=0.6,"near_zero (-0.2, +0.2)",4365,replay:old_genewise,4365,0.06253531882397867,-0.00918925798650888,0.09645114759662292
+within_celltype_4donor,train_split_ctrl_r>=0.6,"near_zero (-0.2, +0.2)",4365,ir:raw,4365,0.11593738067964873,0.024602265495736256,0.1799053922192524
+within_celltype_4donor,train_split_ctrl_r>=0.6,"near_zero (-0.2, +0.2)",4365,ir:zero,4365,0.038159602901870954,-0.024941453480972445,0.08234695176275925
+within_celltype_4donor,train_split_ctrl_r>=0.6,"near_zero (-0.2, +0.2)",4365,ir:const,4365,0.03802214585719746,-0.025779432353315566,0.08505557676806226
+within_celltype_4donor,train_split_ctrl_r>=0.6,"near_zero (-0.2, +0.2)",4365,ir:unified,4365,0.04709431080565105,-0.013423698612702036,0.0883119087013704
+within_celltype_4donor,train_split_ctrl_r>=0.6,"near_zero (-0.2, +0.2)",4365,ir:old_genewise,4365,0.05504390988927058,-0.018175512282041468,0.09385452462772034
+within_celltype_4donor,train_split_ctrl_r>=0.6,"near_zero (-0.2, +0.2)",4365,replay:raw:Summary-statistics,4365,0.1356853760977475,-0.015616986975520938,0.22691414439500932
+within_celltype_4donor,train_split_ctrl_r>=0.6,"near_zero (-0.2, +0.2)",4365,replay:raw:DeepSets,4365,0.10559755631920612,-0.0068138814645117085,0.18576216537270335
+within_celltype_4donor,train_split_ctrl_r>=0.6,"near_zero (-0.2, +0.2)",4365,replay:unified:Summary-statistics,4365,0.06561282932416947,-0.0035577153407553683,0.10885410037758265
+within_celltype_4donor,train_split_ctrl_r>=0.6,"near_zero (-0.2, +0.2)",4365,replay:unified:DeepSets,4365,0.044276441389843414,-0.00808917737898263,0.08435323066479984
+within_celltype_4donor,train_split_ctrl_r>=0.6,"near_zero (-0.2, +0.2)",4365,ir:raw:Summary-statistics,4365,0.1372432226040477,0.02001230325399848,0.21288501144641675
+within_celltype_4donor,train_split_ctrl_r>=0.6,"near_zero (-0.2, +0.2)",4365,ir:raw:DeepSets,4365,0.09463153875525009,0.006575452887022183,0.1569220652496708
+within_celltype_4donor,train_split_ctrl_r>=0.6,"near_zero (-0.2, +0.2)",4365,ir:unified:Summary-statistics,4365,0.057365406643757194,-0.016477451105171622,0.10218488821008864
+within_celltype_4donor,train_split_ctrl_r>=0.6,"near_zero (-0.2, +0.2)",4365,ir:unified:DeepSets,4365,0.036823214967544836,-0.018069190906097786,0.07910822621017338
+within_celltype_4donor,train_split_ctrl_r>=0.6,"near_zero (-0.2, +0.2)",4365,Input_bag,4365,-0.08659793814433007,-0.1771414025709558,0.10253277332315103
+within_celltype_4donor,train_split_ctrl_r>=0.6,"near_zero (-0.2, +0.2)",4365,sIB,4365,-0.006414662084765203,-0.03250731831487844,0.01835306096474481
+within_celltype_4donor,train_split_ctrl_r>=0.6,strong_neg (<= -0.4),4618,Pooled_baseline,4253,0.0023418112127185178,-0.07206347107397323,0.09449098785276831
+within_celltype_4donor,train_split_ctrl_r>=0.6,strong_neg (<= -0.4),4618,Pooled+const,4179,-0.03655656191902337,-0.09676352397011362,0.053498331492030426
+within_celltype_4donor,train_split_ctrl_r>=0.6,strong_neg (<= -0.4),4618,Pooled+unified,4618,0.14495452576873114,-0.10249545535011444,0.30499314277464973
+within_celltype_4donor,train_split_ctrl_r>=0.6,strong_neg (<= -0.4),4618,CellType_baseline,4211,-0.04764545064722422,-0.10873901217361243,0.05088414408132328
+within_celltype_4donor,train_split_ctrl_r>=0.6,strong_neg (<= -0.4),4618,CellType+unified,4618,0.12187093980077959,-0.14042731341128895,0.2892161108705069
+within_celltype_4donor,train_split_ctrl_r>=0.6,strong_neg (<= -0.4),4618,CellType_eq_baseline,4192,-0.04952303974725558,-0.11254549354441318,0.044769188334957716
+within_celltype_4donor,train_split_ctrl_r>=0.6,strong_neg (<= -0.4),4618,CellType_eq+unified,4618,0.12347336509311384,-0.14062256388046748,0.29108320100091434
+within_celltype_4donor,train_split_ctrl_r>=0.6,strong_neg (<= -0.4),4618,CellType+unified_ct_refit,4618,0.139540926808142,-0.11959249501809788,0.28987452480631354
+within_celltype_4donor,train_split_ctrl_r>=0.6,strong_neg (<= -0.4),4618,CellType_eq+unified_ct_refit,4618,0.12455608488523154,-0.14214210095760543,0.3090804099898946
+within_celltype_4donor,train_split_ctrl_r>=0.6,strong_neg (<= -0.4),4618,LinearRidge_Mean+CellType+unified,4618,0.13988739714161974,-0.11905225927529947,0.28757037678648767
+within_celltype_4donor,train_split_ctrl_r>=0.6,strong_neg (<= -0.4),4618,LinearRidge_Mean+CellType_eq+unified,4618,0.13681247293200516,-0.11684230787738799,0.28093018441853584
+within_celltype_4donor,train_split_ctrl_r>=0.6,strong_neg (<= -0.4),4618,LinearRidge_MT_Mean+CellType+unified,4618,0.14595062797747937,-0.11091995091670258,0.2891151773254411
+within_celltype_4donor,train_split_ctrl_r>=0.6,strong_neg (<= -0.4),4618,LinearRidge_MT_Mean+CellType_eq+unified,4618,0.14382849718492854,-0.10610653962754413,0.28314686492469043
+within_celltype_4donor,train_split_ctrl_r>=0.6,strong_neg (<= -0.4),4618,replay:raw,4618,0.2120975891439297,-0.016538544824599523,0.3250236995332274
+within_celltype_4donor,train_split_ctrl_r>=0.6,strong_neg (<= -0.4),4618,replay:zero,4618,0.1364876569943699,0.05255022616813446,0.18041167412540315
+within_celltype_4donor,train_split_ctrl_r>=0.6,strong_neg (<= -0.4),4618,replay:const,4618,0.13482026851450857,0.05057544551914402,0.17861888074908855
+within_celltype_4donor,train_split_ctrl_r>=0.6,strong_neg (<= -0.4),4618,replay:unified,4618,0.1407319185794717,-0.009170837142902852,0.21267022761176088
+within_celltype_4donor,train_split_ctrl_r>=0.6,strong_neg (<= -0.4),4618,replay:old_genewise,4618,0.13877580482171223,-0.036596931491907694,0.22636061787209474
+within_celltype_4donor,train_split_ctrl_r>=0.6,strong_neg (<= -0.4),4618,ir:raw,4618,0.20827197921178048,0.007772524581749535,0.2857183244309715
+within_celltype_4donor,train_split_ctrl_r>=0.6,strong_neg (<= -0.4),4618,ir:zero,4618,0.13897791251624092,0.04840719888359562,0.19068038913751376
+within_celltype_4donor,train_split_ctrl_r>=0.6,strong_neg (<= -0.4),4618,ir:const,4618,0.13795293777970277,0.04807275877003036,0.18924498339829673
+within_celltype_4donor,train_split_ctrl_r>=0.6,strong_neg (<= -0.4),4618,ir:unified,4618,0.14212501804532976,-0.012784113693598362,0.2144992107045898
+within_celltype_4donor,train_split_ctrl_r>=0.6,strong_neg (<= -0.4),4618,ir:old_genewise,4618,0.1392594196621914,-0.03944528655983852,0.22532601895962656
+within_celltype_4donor,train_split_ctrl_r>=0.6,strong_neg (<= -0.4),4618,replay:raw:Summary-statistics,4618,0.21661613974303492,-0.03923443690550664,0.34947431949056074
+within_celltype_4donor,train_split_ctrl_r>=0.6,strong_neg (<= -0.4),4618,replay:raw:DeepSets,4618,0.20757903854482518,0.0053538488683569745,0.302359906865573
+within_celltype_4donor,train_split_ctrl_r>=0.6,strong_neg (<= -0.4),4618,replay:unified:Summary-statistics,4618,0.13756315865454036,-0.02332357374782592,0.21845556036764327
+within_celltype_4donor,train_split_ctrl_r>=0.6,strong_neg (<= -0.4),4618,replay:unified:DeepSets,4618,0.1439006785044033,0.005974006704842334,0.20680910447042977
+within_celltype_4donor,train_split_ctrl_r>=0.6,strong_neg (<= -0.4),4618,ir:raw:Summary-statistics,4618,0.21381550454742382,-0.019874725309979097,0.3212229119548303
+within_celltype_4donor,train_split_ctrl_r>=0.6,strong_neg (<= -0.4),4618,ir:raw:DeepSets,4618,0.20272845387613744,0.037651380267230916,0.2535809954605961
+within_celltype_4donor,train_split_ctrl_r>=0.6,strong_neg (<= -0.4),4618,ir:unified:Summary-statistics,4618,0.1386170059188685,-0.028346343907998034,0.22052195114126671
+within_celltype_4donor,train_split_ctrl_r>=0.6,strong_neg (<= -0.4),4618,ir:unified:DeepSets,4618,0.14563303017179177,0.0018658871084164725,0.20935469900389783
+within_celltype_4donor,train_split_ctrl_r>=0.6,strong_neg (<= -0.4),4618,Input_bag,4618,-0.15288003464703373,-0.28357392825896705,0.09238644229908498
+within_celltype_4donor,train_split_ctrl_r>=0.6,strong_neg (<= -0.4),4618,sIB,4618,0.15288003464703373,-0.09238644229908513,0.28357392825896705
+within_celltype_4donor,train_split_ctrl_r>=0.6,strong_pos (>= +0.4),1734,Pooled_baseline,1521,0.003702808602626711,-0.05398224381334061,0.04050139426355488
+within_celltype_4donor,train_split_ctrl_r>=0.6,strong_pos (>= +0.4),1734,Pooled+const,1449,-0.01045454613662857,-0.07297986420379791,0.06031610497204234
+within_celltype_4donor,train_split_ctrl_r>=0.6,strong_pos (>= +0.4),1734,Pooled+unified,1734,0.05582468281430212,-0.0431917211328976,0.1363674227861077
+within_celltype_4donor,train_split_ctrl_r>=0.6,strong_pos (>= +0.4),1734,CellType_baseline,1475,-0.013439914863578916,-0.07985375482608087,0.039702345532606306
+within_celltype_4donor,train_split_ctrl_r>=0.6,strong_pos (>= +0.4),1734,CellType+unified,1734,0.025490196078431268,-0.1591695501730104,0.15471570952401995
+within_celltype_4donor,train_split_ctrl_r>=0.6,strong_pos (>= +0.4),1734,CellType_eq_baseline,1467,-0.01090116409752123,-0.08401268143865394,0.04357289956942826
+within_celltype_4donor,train_split_ctrl_r>=0.6,strong_pos (>= +0.4),1734,CellType_eq+unified,1734,0.025028835063437036,-0.15791009867999492,0.15119565391516038
+within_celltype_4donor,train_split_ctrl_r>=0.6,strong_pos (>= +0.4),1734,CellType+unified_ct_refit,1734,0.06908881199538638,-0.05280372933487119,0.1526336024605921
+within_celltype_4donor,train_split_ctrl_r>=0.6,strong_pos (>= +0.4),1734,CellType_eq+unified_ct_refit,1734,0.05963091118800447,-0.08998091661698636,0.15199282327310012
+within_celltype_4donor,train_split_ctrl_r>=0.6,strong_pos (>= +0.4),1734,LinearRidge_Mean+CellType+unified,1734,0.012226066897347159,-0.08387771110487412,0.1378956811482763
+within_celltype_4donor,train_split_ctrl_r>=0.6,strong_pos (>= +0.4),1734,LinearRidge_Mean+CellType_eq+unified,1734,0.012341407151095721,-0.08676470588235298,0.13687684224016394
+within_celltype_4donor,train_split_ctrl_r>=0.6,strong_pos (>= +0.4),1734,LinearRidge_MT_Mean+CellType+unified,1734,0.00772779700115342,-0.09355696526976803,0.12302960399846212
+within_celltype_4donor,train_split_ctrl_r>=0.6,strong_pos (>= +0.4),1734,LinearRidge_MT_Mean+CellType_eq+unified,1734,0.009573241061130342,-0.0914500776306821,0.12341407151095721
+within_celltype_4donor,train_split_ctrl_r>=0.6,strong_pos (>= +0.4),1734,replay:raw,1734,0.041272587466359076,-0.07128780597206207,0.15395894741338784
+within_celltype_4donor,train_split_ctrl_r>=0.6,strong_pos (>= +0.4),1734,replay:zero,1734,-0.014571318723567919,-0.07645136485966925,0.05782498184458962
+within_celltype_4donor,train_split_ctrl_r>=0.6,strong_pos (>= +0.4),1734,replay:const,1734,-0.0075355632449058485,-0.07270974838737239,0.06495578623606306
+within_celltype_4donor,train_split_ctrl_r>=0.6,strong_pos (>= +0.4),1734,replay:unified,1734,0.0075547866205305575,-0.04727241659190906,0.066361869366483
+within_celltype_4donor,train_split_ctrl_r>=0.6,strong_pos (>= +0.4),1734,replay:old_genewise,1734,0.0035563244905805263,-0.04374652911273443,0.05190418215216369
+within_celltype_4donor,train_split_ctrl_r>=0.6,strong_pos (>= +0.4),1734,ir:raw,1734,0.055151864667435616,-0.04210570720662996,0.11762569951727962
+within_celltype_4donor,train_split_ctrl_r>=0.6,strong_pos (>= +0.4),1734,ir:zero,1734,-0.014052287581699395,-0.08039642872399494,0.058468109610666764
+within_celltype_4donor,train_split_ctrl_r>=0.6,strong_pos (>= +0.4),1734,ir:const,1734,-0.010246059207996993,-0.07881955328016342,0.0611303344867359
+within_celltype_4donor,train_split_ctrl_r>=0.6,strong_pos (>= +0.4),1734,ir:unified,1734,0.007170319108035386,-0.05654489642709261,0.06356529539920545
+within_celltype_4donor,train_split_ctrl_r>=0.6,strong_pos (>= +0.4),1734,ir:old_genewise,1734,0.002153018069973084,-0.05637740826177963,0.05551128839335297
+within_celltype_4donor,train_split_ctrl_r>=0.6,strong_pos (>= +0.4),1734,replay:raw:Summary-statistics,1734,0.08300653594771236,-0.0322555427399718,0.22534618634721348
+within_celltype_4donor,train_split_ctrl_r>=0.6,strong_pos (>= +0.4),1734,replay:raw:DeepSets,1734,-0.0004613610149942201,-0.14609979067879883,0.08945597846981923
+within_celltype_4donor,train_split_ctrl_r>=0.6,strong_pos (>= +0.4),1734,replay:unified:Summary-statistics,1734,0.026489811610918835,-0.030891110256738886,0.07937438591994526
+within_celltype_4donor,train_split_ctrl_r>=0.6,strong_pos (>= +0.4),1734,replay:unified:DeepSets,1734,-0.011380238369857696,-0.06732453329915837,0.05479964970737747
+within_celltype_4donor,train_split_ctrl_r>=0.6,strong_pos (>= +0.4),1734,ir:raw:Summary-statistics,1734,0.09281045751633979,-0.026979473706694002,0.18040791063471645
+within_celltype_4donor,train_split_ctrl_r>=0.6,strong_pos (>= +0.4),1734,ir:raw:DeepSets,1734,0.01749327181853133,-0.09339570250758261,0.09073572130377211
+within_celltype_4donor,train_split_ctrl_r>=0.6,strong_pos (>= +0.4),1734,ir:unified:Summary-statistics,1734,0.007843137254901891,-0.06548763296168135,0.07138280148660772
+within_celltype_4donor,train_split_ctrl_r>=0.6,strong_pos (>= +0.4),1734,ir:unified:DeepSets,1734,0.006497500961168787,-0.053398265624332523,0.06075185797611306
+within_celltype_4donor,train_split_ctrl_r>=0.6,strong_pos (>= +0.4),1734,Input_bag,1734,-0.10784313725490215,-0.16557894399589898,-0.014097142124823771
+within_celltype_4donor,train_split_ctrl_r>=0.6,strong_pos (>= +0.4),1734,sIB,1734,-0.10784313725490215,-0.16557894399589898,-0.014097142124823771
+within_celltype_4donor,train_split_ctrl_r>=0.6,"weak_pos [+0.2, +0.4]",1543,Pooled_baseline,1378,0.010938754828964486,-0.0707761061721878,0.05426224348581021
+within_celltype_4donor,train_split_ctrl_r>=0.6,"weak_pos [+0.2, +0.4]",1543,Pooled+const,1325,0.0061068647755404375,-0.0404398029498382,0.04710510628410255
+within_celltype_4donor,train_split_ctrl_r>=0.6,"weak_pos [+0.2, +0.4]",1543,Pooled+unified,1543,0.05055087491898885,-0.07438971700151223,0.1255166702671563
+within_celltype_4donor,train_split_ctrl_r>=0.6,"weak_pos [+0.2, +0.4]",1543,CellType_baseline,1329,0.003909725941725846,-0.08975121328206427,0.0836425220811987
+within_celltype_4donor,train_split_ctrl_r>=0.6,"weak_pos [+0.2, +0.4]",1543,CellType+unified,1543,0.03408943616331812,-0.13573846043061857,0.14522568842335515
+within_celltype_4donor,train_split_ctrl_r>=0.6,"weak_pos [+0.2, +0.4]",1543,CellType_eq_baseline,1335,0.007626998288707253,-0.08564084021745644,0.08662438184734414
+within_celltype_4donor,train_split_ctrl_r>=0.6,"weak_pos [+0.2, +0.4]",1543,CellType_eq+unified,1543,0.036163318211276684,-0.13962698927054082,0.14438323612011217
+within_celltype_4donor,train_split_ctrl_r>=0.6,"weak_pos [+0.2, +0.4]",1543,CellType+unified_ct_refit,1543,0.03797796500324035,-0.09368834161445952,0.13717865629725642
+within_celltype_4donor,train_split_ctrl_r>=0.6,"weak_pos [+0.2, +0.4]",1543,CellType_eq+unified_ct_refit,1543,0.05521710952689554,-0.09944912508101099,0.17333117303953338
+within_celltype_4donor,train_split_ctrl_r>=0.6,"weak_pos [+0.2, +0.4]",1543,LinearRidge_Mean+CellType+unified,1543,0.00920285158781595,-0.09542233743789155,0.10540793547922515
+within_celltype_4donor,train_split_ctrl_r>=0.6,"weak_pos [+0.2, +0.4]",1543,LinearRidge_Mean+CellType_eq+unified,1543,0.012184057031756327,-0.09397278029812055,0.10174983797796497
+within_celltype_4donor,train_split_ctrl_r>=0.6,"weak_pos [+0.2, +0.4]",1543,LinearRidge_MT_Mean+CellType+unified,1543,0.004406999351911864,-0.0897998127745373,0.09944552459134441
+within_celltype_4donor,train_split_ctrl_r>=0.6,"weak_pos [+0.2, +0.4]",1543,LinearRidge_MT_Mean+CellType_eq+unified,1543,0.0036292935839274116,-0.09411679988478432,0.1004136799193411
+within_celltype_4donor,train_split_ctrl_r>=0.6,"weak_pos [+0.2, +0.4]",1543,replay:raw,1543,0.0735796068265284,-0.04432622836705798,0.16319819495451388
+within_celltype_4donor,train_split_ctrl_r>=0.6,"weak_pos [+0.2, +0.4]",1543,replay:zero,1543,0.010974292503780514,-0.06626703501946535,0.07491478841122394
+within_celltype_4donor,train_split_ctrl_r>=0.6,"weak_pos [+0.2, +0.4]",1543,replay:const,1543,0.011082307193778358,-0.06546290295480181,0.07561568373298766
+within_celltype_4donor,train_split_ctrl_r>=0.6,"weak_pos [+0.2, +0.4]",1543,replay:unified,1543,0.01946424713761068,-0.05243033052495129,0.08151508605170303
+within_celltype_4donor,train_split_ctrl_r>=0.6,"weak_pos [+0.2, +0.4]",1543,replay:old_genewise,1543,0.021322099805573515,-0.04745445380571757,0.07496399510333408
+within_celltype_4donor,train_split_ctrl_r>=0.6,"weak_pos [+0.2, +0.4]",1543,ir:raw,1543,0.09913588248001727,-0.007370802429130344,0.16334515494107205
+within_celltype_4donor,train_split_ctrl_r>=0.6,"weak_pos [+0.2, +0.4]",1543,ir:zero,1543,0.010887880751782292,-0.06541985052470577,0.07213040973572406
+within_celltype_4donor,train_split_ctrl_r>=0.6,"weak_pos [+0.2, +0.4]",1543,ir:const,1543,0.01216245409375679,-0.06459578502676366,0.07395825832313192
+within_celltype_4donor,train_split_ctrl_r>=0.6,"weak_pos [+0.2, +0.4]",1543,ir:unified,1543,0.0245193346295096,-0.050886920621204486,0.0848275365449702
+within_celltype_4donor,train_split_ctrl_r>=0.6,"weak_pos [+0.2, +0.4]",1543,ir:old_genewise,1543,0.025275437459494482,-0.046950385252394276,0.08019730683372935
+within_celltype_4donor,train_split_ctrl_r>=0.6,"weak_pos [+0.2, +0.4]",1543,replay:raw:Summary-statistics,1543,0.09941672067401161,-0.016442236144115597,0.2025155421137275
+within_celltype_4donor,train_split_ctrl_r>=0.6,"weak_pos [+0.2, +0.4]",1543,replay:raw:DeepSets,1543,0.04774249297904514,-0.09162046038261203,0.12801613019370625
+within_celltype_4donor,train_split_ctrl_r>=0.6,"weak_pos [+0.2, +0.4]",1543,replay:unified:Summary-statistics,1543,0.02713329012745734,-0.05039245337365881,0.09680756582895274
+within_celltype_4donor,train_split_ctrl_r>=0.6,"weak_pos [+0.2, +0.4]",1543,replay:unified:DeepSets,1543,0.011795204147764114,-0.05927126089148128,0.0694906507284991
+within_celltype_4donor,train_split_ctrl_r>=0.6,"weak_pos [+0.2, +0.4]",1543,ir:raw:Summary-statistics,1543,0.11548930654569019,0.005112695326564434,0.19350008913800656
+within_celltype_4donor,train_split_ctrl_r>=0.6,"weak_pos [+0.2, +0.4]",1543,ir:raw:DeepSets,1543,0.08278245841434438,-0.035500828112623305,0.1549068444171207
+within_celltype_4donor,train_split_ctrl_r>=0.6,"weak_pos [+0.2, +0.4]",1543,ir:unified:Summary-statistics,1543,0.02315834953553686,-0.05787187057439813,0.0900854516214205
+within_celltype_4donor,train_split_ctrl_r>=0.6,"weak_pos [+0.2, +0.4]",1543,ir:unified:DeepSets,1543,0.025880319723482394,-0.04505532752454334,0.08125345046926387
+within_celltype_4donor,train_split_ctrl_r>=0.6,"weak_pos [+0.2, +0.4]",1543,Input_bag,1543,-0.0732339598185353,-0.17721610138978902,0.08454054054054054
+within_celltype_4donor,train_split_ctrl_r>=0.6,"weak_pos [+0.2, +0.4]",1543,sIB,1543,-0.0732339598185353,-0.17721610138978902,0.08454054054054054

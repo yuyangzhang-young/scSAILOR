@@ -1,5 +1,4 @@
 file,bytes,sha256,licence
-cc_by_4_0/CHECKS.json,7260,548da55968ab8df8138ced1e7b4b48bbdbd3fdbc8e9937fa9babd2e1864333e8,CC-BY-4.0
 cc_by_4_0/LOCKED_PROTOCOL.md,8444,90b9f6cc8f33ec6932ba4d5924880c5aa8732dda5c094ebf55853812267c0029,CC-BY-4.0
 cc_by_4_0/SCHEMA.md,7298,6555887adb8e2d25477aa7493c1c92c2c764dda368562394832fa66964bc278e,CC-BY-4.0
 cc_by_4_0/t1_checks.json,3138,ba107fedb0e7a8c2eca236987c159b21123253ecafc2af0121dd5dcdc2a9798d,CC-BY-4.0
@@ -12,7 +11,8 @@ cc_by_4_0/t1_tahoe_master_comparison.csv,54487,417f4930b0ab3d8bfb2046e19d7beb3f4
 cc_by_4_0/t1_tahoe_rankings_levels.csv,178385,3c2bd96eb313f09603b19ae2358832d8102e556c5817dce10d56364359993e6e,CC-BY-4.0
 cc_by_4_0/t1_tahoe_rankings_paired_deltas.csv,281552,172f5eaf6b801d1f5550c314b9a5b59cf820ef6e256e1fb2716e19935914212f,CC-BY-4.0
 cc_by_4_0/t1_tahoe_tail_risk_and_testA.csv,96162,0b8dd2cabbab5c03d01cd664663fa5c688be8fc4c745054967e2ceaf7328bfb6,CC-BY-4.0
-cc_by_nc_4_0/LICENCE.txt,563,5fe437c37fbe1f0a8ea22abe4bba93ed79d21cf06a72e82e188644d998bddc4a,CC-BY-NC-4.0
+cc_by_nc_4_0/CHECKS.json,7260,548da55968ab8df8138ced1e7b4b48bbdbd3fdbc8e9937fa9babd2e1864333e8,CC-BY-NC-4.0
+cc_by_nc_4_0/LICENCE.txt,603,3f9d1d722fe99f5f47108fedf0523c7cb0939e923cfef043917b89fb8619e4a3,CC-BY-NC-4.0
 cc_by_nc_4_0/SUMMARY.md,41688,9abeb4909cc233439a9f3cc2807d290956dedfc2d7f48ac9b37491c83204e843,CC-BY-NC-4.0
 cc_by_nc_4_0/t2_checks.json,1457,3cc4faedcf72fbff94200a21bc0d25bb2dd2f7209ffbab9befe5affbeb1f4887,CC-BY-NC-4.0
 cc_by_nc_4_0/t2_parse_5models_vs_celltype.csv,9571,ccbb2b8ea4d9443a598684b155525a80dbe42e97ca3b30f59b0d9e333396cf76,CC-BY-NC-4.0

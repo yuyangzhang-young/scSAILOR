@@ -1,0 +1,20 @@
+{
+  "unified_offset_sha256": "48ccfb8c76a0229171cbf17ec5e66ee9239e68070f4130a19a2e8547fe5f28b1",
+  "mixseq_h5ad_sha256": "94a7240047b9ce6822dc2aa1e7a66c1fd8b00be842e5a95fc72cbeb6f2834d2c",
+  "zero_cml_lines_in_entire_h5ad": true,
+  "total_h5ad_cells_scanned": 182875,
+  "scaling_nested_subset_verified": true,
+  "max_offset_alignment_resid": 8.743006318923108e-16,
+  "max_4part_sum_err": 5.204170427930421e-18,
+  "pool_inferred_drug13_fallback_units": 0,
+  "scaling_sp_fallback_count": 0,
+  "r03_parity_9metric_max_diff": 0.0,
+  "r03_parity_9metric_n_cells": 396,
+  "r03_parity_deltas_max_diff": 0.0,
+  "r03_parity_deltas_n_cells": 440,
+  "r03_parity_hallmark_mag_max_diff": 1.1102230246251565e-16,
+  "r03_parity_hallmark_mag_n_cells": 48,
+  "r03_parity_overall_max_diff": 1.1102230246251565e-16,
+  "expC_wall_sec": 715.6782131160144,
+  "expC_peak_rss_mb": 46079.2421875
+}

@@ -10,10 +10,10 @@ All post-hoc multi-screen analyses and zero-adjustment external validations (`GS
 |---|---|
 | **Module path** | `src/scsailor/resolution/unified_offset.py` (`scsailor.resolution.unified_offset`) |
 | **Primary entry point** | `fit_unified_offset` → `UnifiedOffsetFit.predict` (with `replace_shared_offset(..., clip_min=0.0)`) |
-| **Estimator introduction commit SHA** | `b4962ef36efd9b995311eac4a19083f9ecc7c6d2` (unchanged in `d2720dadef78eafac4f596cc1415d94196556bc9`, `v0.2.0`, and `v0.2.1`) |
-| **Release tag** | `v0.2.1` (`scsailor.__version__ == "0.2.1"`; supersedes initial `v0.2.0` with final `SUMMARY.md` reports & full extended-training fit index, identical `unified_offset.py` SHA-256) |
+| **Estimator introduction commit SHA** | `b4962ef36efd9b995311eac4a19083f9ecc7c6d2` (unchanged in `d2720dadef78eafac4f596cc1415d94196556bc9`, `v0.2.0`, `v0.2.1`, and `v0.2.2`) |
+| **Release tag** | `v0.2.2` (`scsailor.__version__ == "0.2.2"`; adds Step-Further Experiments A–C `r04` tables & scripts and strict `CC BY-NC 4.0` `CHECKS.json` isolation, identical `unified_offset.py` SHA-256) |
 | **Frozen `unified_offset.py` SHA-256** | `182a19c8f9310e949ee3782bf6bd08901750969372579a5625839e86878d3e5a` |
-| **Pre-release traced-run snapshot SHA-256** | `48ccfb8c76a0229171cbf17ec5e66ee9239e68070f4130a19a2e8547fe5f28b1` (recorded in `CHECKS.json` of `jean-three-analyses-20261219-r03` and `jean-followup-tasks12-20261219-r02`; differs from `182a19c8...` solely by added input-validation guards, sparse-stratum boundary warning, docstrings, and zero-weight short-circuiting, with **exact `0.0` numerical difference** across all valid inputs and verified `<= 1e-12` parity on live `GSE306429` external validation) |
+| **Pre-release traced-run snapshot SHA-256** | `48ccfb8c76a0229171cbf17ec5e66ee9239e68070f4130a19a2e8547fe5f28b1` (recorded in `CHECKS.json` of `jean-three-analyses-20261219-r03`, `jean-followup-tasks12-20261219-r02`, and `jean-step-further-20261219-r04`; differs from `182a19c8...` solely by added input-validation guards, sparse-stratum boundary warning, docstrings, and zero-weight short-circuiting, with **exact `0.0` numerical difference** across all valid inputs and verified `<= 1e-12` parity on live `GSE306429` external validation) |
 
 ### Complete Default Parameters
 

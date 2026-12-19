@@ -28,6 +28,10 @@ python -m reproduce.posthoc_upgrade.verify_frozen_estimator \
 | `task1_tahoe_plate_complete.py` | Complete Tahoe-100M plate-matched baseline comparison (`Pooled + unified`, `Plate + unified`, `Orig + unified`, `IR + unified`) with paired 14-line cluster bootstrap 95% CIs and exact telescoping magnitude attribution | `results/followup_tasks12/cc_by_4_0/` |
 | `task2_parse_celltype_baseline.py` | Parse PBMC zero-donor-leakage cell-type-matched baseline (`CellType + unified` and equal-donor `CellType_eq + unified`) across 9-metrics, 5-model Section 5, Hallmark rankings, and Level-B/A magnitude recovery with 12-donor paired 95% CIs | `results/followup_tasks12/cc_by_nc_4_0/` |
 | `run_all_tasks12.py` | Unified orchestrator and parity/integrity auditor for Follow-Up Tasks 1 & 2 (`CHECKS.json`) | `results/followup_tasks12/` |
+| `tahoe_step_further.py` | Step-Further Experiments A & B on Tahoe-100M (organ-of-origin EB + LOLO linear ridge ladder; zero-retraining stratum debiasing & contrast shrinkage `B1–B3`) | `results/step_further/cc_by_4_0/` |
+| `parse_step_further.py` | Step-Further Experiments A & B on Parse PBMC (8-donor LODO within-cell-type & multi-task linear ridge ladder; `B1–B3`) | `results/step_further/cc_by_nc_4_0/` |
+| `expC_mixseq_ladder_and_scaling.py` | Step-Further Experiment C on external `MIX-seq` 24h (160 solid-tumor lines: 5-rung non-neural attribution ladder + nested sample-size scaling curve) | `results/step_further/cc_by_4_0/` |
+| `run_all_step_further.py` | Unified orchestrator and parity/integrity auditor for Step-Further Experiments A–C (`r04`, `CHECKS.json`) | `results/step_further/` |
 
 ## Licence
 

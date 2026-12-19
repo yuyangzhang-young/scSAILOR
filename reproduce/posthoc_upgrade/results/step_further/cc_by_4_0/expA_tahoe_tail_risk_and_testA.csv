@@ -1,0 +1,231 @@
+section,record_type,level,arm_or_contrast,arm_1,arm_2,metric,n_obs,value,ci95_lo,ci95_hi,ci95_excludes_0
+tail_risk,level,single_fit_12,Orig:raw,Orig:raw,,pct_lt_0,2009,25.435540069686414,25.064190310270448,38.40830844532934,True
+tail_risk,level,single_fit_12,Orig:raw,Orig:raw,,pct_lt_m02,2009,10.53177368508379,12.311162269785964,22.237812170101737,True
+tail_risk,level,single_fit_12,Orig:raw,Orig:raw,,p05,2009,-0.3516483516483516,-0.5921681292841923,-0.39554102916489886,True
+tail_risk,level,four_model_mean,Orig:raw,Orig:raw,,pct_lt_0,2009,22.050771528123445,21.253111000497757,36.786958685913376,True
+tail_risk,level,four_model_mean,Orig:raw,Orig:raw,,pct_lt_m02,2009,7.864609258337481,8.063713290194126,17.522399203583866,True
+tail_risk,level,four_model_mean,Orig:raw,Orig:raw,,p05,2009,-0.27501831501831503,-0.4751621950364339,-0.28493922992395215,True
+tail_risk,level,single_fit_12,IR:raw,IR:raw,,pct_lt_0,2009,16.567114650738343,19.146756263481002,29.384747801559648,True
+tail_risk,level,single_fit_12,IR:raw,IR:raw,,pct_lt_m02,2009,4.467396714783475,7.735917537746806,14.75039406006305,True
+tail_risk,level,single_fit_12,IR:raw,IR:raw,,p05,2009,-0.18461538461538463,-0.4402565189739241,-0.2777777777777778,True
+tail_risk,level,four_model_mean,IR:raw,IR:raw,,pct_lt_0,2009,12.643106022896964,14.633164348754711,25.983076157292185,True
+tail_risk,level,four_model_mean,IR:raw,IR:raw,,pct_lt_m02,2009,1.9412643106022895,3.5328521652563465,9.458685913389738,True
+tail_risk,level,four_model_mean,IR:raw,IR:raw,,p05,2009,-0.106996336996337,-0.2985104548956141,-0.15752118381358413,True
+tail_risk,level,single_fit_12,Orig:unified,Orig:unified,,pct_lt_0,2009,10.370001659200266,13.812220009955201,23.025739095643168,True
+tail_risk,level,single_fit_12,Orig:unified,Orig:unified,,pct_lt_m02,2009,2.9077484652397545,5.325929152148665,11.31989381118301,True
+tail_risk,level,single_fit_12,Orig:unified,Orig:unified,,p05,2009,-0.12087912087912088,-0.38891242937853104,-0.21195221870471917,True
+tail_risk,level,four_model_mean,Orig:unified,Orig:unified,,pct_lt_0,2009,7.864609258337481,10.204081632653061,19.96142359382777,True
+tail_risk,level,four_model_mean,Orig:unified,Orig:unified,,pct_lt_m02,2009,1.3937282229965158,2.687904430064709,7.516177202588352,True
+tail_risk,level,four_model_mean,Orig:unified,Orig:unified,,p05,2009,-0.04705128205128205,-0.27174429240454123,-0.11225552537708008,True
+tail_risk,level,single_fit_12,IR:unified,IR:unified,,pct_lt_0,2009,10.448813671810187,13.758503401360544,23.175605608096895,True
+tail_risk,level,single_fit_12,IR:unified,IR:unified,,pct_lt_m02,2009,2.766716442674631,5.189045130247221,11.27436950389912,True
+tail_risk,level,single_fit_12,IR:unified,IR:unified,,p05,2009,-0.11648351648351649,-0.3849908084562203,-0.20712118884878278,True
+tail_risk,level,four_model_mean,IR:unified,IR:unified,,pct_lt_0,2009,7.267297162767545,10.452961672473867,20.457939273270284,True
+tail_risk,level,four_model_mean,IR:unified,IR:unified,,pct_lt_m02,2009,1.2444001991040319,2.73768043802887,7.914385266301642,True
+tail_risk,level,four_model_mean,IR:unified,IR:unified,,p05,2009,-0.050979853479853475,-0.2816956097575103,-0.11584086902916496,True
+tail_risk,level,deterministic_1,Pooled+unified,Pooled+unified,,pct_lt_0,2009,16.376306620209057,17.47137879542061,27.97784967645593,True
+tail_risk,level,deterministic_1,Pooled+unified,Pooled+unified,,pct_lt_m02,2009,6.470881035340965,8.063713290194126,15.729414348578803,True
+tail_risk,level,deterministic_1,Pooled+unified,Pooled+unified,,p05,2009,-0.25186813186813184,-0.5241128678934075,-0.3009866749374411,True
+tail_risk,level,deterministic_1,Plate+unified,Plate+unified,,pct_lt_0,2009,16.3265306122449,17.521154803384768,28.073668491786957,True
+tail_risk,level,deterministic_1,Plate+unified,Plate+unified,,pct_lt_m02,2009,6.5206570433051265,8.16326530612245,15.830014932802381,True
+tail_risk,level,deterministic_1,Plate+unified,Plate+unified,,p05,2009,-0.25406593406593403,-0.5193758696750121,-0.3002493606138107,True
+tail_risk,level,deterministic_1,Organ+Plate+unified,Organ+Plate+unified,,pct_lt_0,2009,14.186162269785962,16.42608262817322,27.27725236436038,True
+tail_risk,level,deterministic_1,Organ+Plate+unified,Organ+Plate+unified,,pct_lt_m02,2009,5.027376804380289,7.068193130910901,14.982578397212544,True
+tail_risk,level,deterministic_1,Organ+Plate+unified,Organ+Plate+unified,,p05,2009,-0.20142857142857143,-0.4865770452928406,-0.26628966872264226,True
+tail_risk,level,deterministic_1,Organ_inferred+Plate+unified,Organ_inferred+Plate+unified,,pct_lt_0,2009,13.091090094574415,15.331010452961673,25.833748133399702,True
+tail_risk,level,deterministic_1,Organ_inferred+Plate+unified,Organ_inferred+Plate+unified,,pct_lt_m02,2009,4.529616724738676,6.321553011448482,13.937282229965156,True
+tail_risk,level,deterministic_1,Organ_inferred+Plate+unified,Organ_inferred+Plate+unified,,p05,2009,-0.18461538461538463,-0.4633888491363246,-0.24337541931104503,True
+tail_risk,level,deterministic_1,Organ_soft+Plate+unified,Organ_soft+Plate+unified,,pct_lt_0,2009,11.249377799900447,13.937282229965156,24.738675958188153,True
+tail_risk,level,deterministic_1,Organ_soft+Plate+unified,Organ_soft+Plate+unified,,pct_lt_m02,2009,3.782976605276257,5.872324539571927,12.991538078646093,True
+tail_risk,level,deterministic_1,Organ_soft+Plate+unified,Organ_soft+Plate+unified,,p05,2009,-0.15999999999999998,-0.4293496235309116,-0.23247334531296798,True
+tail_risk,level,deterministic_1,LinearRidge_Mean_DC+Plate+unified,LinearRidge_Mean_DC+Plate+unified,,pct_lt_0,2009,7.068193130910901,9.905425584868093,19.661523145843702,True
+tail_risk,level,deterministic_1,LinearRidge_Mean_DC+Plate+unified,LinearRidge_Mean_DC+Plate+unified,,pct_lt_m02,2009,1.7421602787456445,3.782976605276257,9.855649576903932,True
+tail_risk,level,deterministic_1,LinearRidge_Mean_DC+Plate+unified,LinearRidge_Mean_DC+Plate+unified,,p05,2009,-0.058076923076923075,-0.3683504345726702,-0.14402982789568156,True
+tail_risk,level,deterministic_1,LinearRidge_Mean+Plate+unified,LinearRidge_Mean+Plate+unified,,pct_lt_0,2009,7.1677451468392235,9.904181184668989,19.61199130803813,True
+tail_risk,level,deterministic_1,LinearRidge_Mean+Plate+unified,LinearRidge_Mean+Plate+unified,,pct_lt_m02,2009,1.991040318566451,3.8825286212045795,9.807117969138869,True
+tail_risk,level,deterministic_1,LinearRidge_Mean+Plate+unified,LinearRidge_Mean+Plate+unified,,p05,2009,-0.06073260073260072,-0.3713169542010902,-0.14953794642857152,True
+tail_risk,level,deterministic_1,LinearRidge_Var+Plate+unified,LinearRidge_Var+Plate+unified,,pct_lt_0,2009,6.918865107018417,9.656545545047287,19.362867098058736,True
+tail_risk,level,deterministic_1,LinearRidge_Var+Plate+unified,LinearRidge_Var+Plate+unified,,pct_lt_m02,2009,1.991040318566451,3.782976605276257,9.75609756097561,True
+tail_risk,level,deterministic_1,LinearRidge_Var+Plate+unified,LinearRidge_Var+Plate+unified,,p05,2009,-0.06754578754578754,-0.36961803828191364,-0.14381477777166338,True
+tail_risk,level,deterministic_1,LinearRidge_Cells+Plate+unified,LinearRidge_Cells+Plate+unified,,pct_lt_0,2009,6.769537083125933,9.507217521154804,19.16376306620209,True
+tail_risk,level,deterministic_1,LinearRidge_Cells+Plate+unified,LinearRidge_Cells+Plate+unified,,pct_lt_m02,2009,2.0408163265306123,3.7332005973120954,9.656545545047287,True
+tail_risk,level,deterministic_1,LinearRidge_Cells+Plate+unified,LinearRidge_Cells+Plate+unified,,p05,2009,-0.06657342657342658,-0.36856905050950955,-0.1376754669817801,True
+tail_risk,level,deterministic_1,sIB_shared,sIB_shared,,pct_lt_0,2009,18.367346938775512,20.507715281234447,29.517172722747635,True
+tail_risk,level,deterministic_1,sIB_shared,sIB_shared,,pct_lt_m02,2009,7.267297162767545,9.905425584868093,16.625186660029865,True
+tail_risk,level,deterministic_1,sIB_shared,sIB_shared,,p05,2009,-0.28703296703296705,-0.5403060209488298,-0.3547318780891743,True
+tail_risk,level,deterministic_1,sIB_xplate,sIB_xplate,,pct_lt_0,2009,17.2224987555998,19.462419113987057,29.34139289653529,True
+tail_risk,level,deterministic_1,sIB_xplate,sIB_xplate,,pct_lt_m02,2009,6.769537083125933,9.258337481333998,16.3265306122449,True
+tail_risk,level,deterministic_1,sIB_xplate,sIB_xplate,,p05,2009,-0.2713186813186813,-0.5263326861290247,-0.33763401199384774,True
+tail_risk,paired_delta,deterministic_1,Organ+Plate+unified - Plate+unified,Organ+Plate+unified,Plate+unified,pct_lt_0,2009,-2.1403683424589364,-2.837232453957192,0.8959681433549029,False
+tail_risk,paired_delta,deterministic_1,Organ+Plate+unified - Plate+unified,Organ+Plate+unified,Plate+unified,pct_lt_m02,2009,-1.4932802389248376,-2.538576406172224,0.5475360876057742,False
+tail_risk,paired_delta,deterministic_1,Organ+Plate+unified - Plate+unified,Organ+Plate+unified,Plate+unified,p05,2009,0.0526373626373626,-0.016709747837315565,0.0876343206637854,False
+tail_risk,paired_delta,deterministic_1,Organ_soft+Plate+unified - Plate+unified,Organ_soft+Plate+unified,Plate+unified,pct_lt_0,2009,-5.077152812344451,-5.923344947735192,-1.4435042309606771,True
+tail_risk,paired_delta,deterministic_1,Organ_soft+Plate+unified - Plate+unified,Organ_soft+Plate+unified,Plate+unified,pct_lt_m02,2009,-2.7376804380288697,-4.728720756595321,-0.796416127426582,True
+tail_risk,paired_delta,deterministic_1,Organ_soft+Plate+unified - Plate+unified,Organ_soft+Plate+unified,Plate+unified,p05,2009,0.09406593406593405,0.021414520643915986,0.1439665950459902,True
+tail_risk,paired_delta,deterministic_1,LinearRidge_Mean_DC+Plate+unified - Plate+unified,LinearRidge_Mean_DC+Plate+unified,Plate+unified,pct_lt_0,2009,-9.258337481333998,-11.000497760079643,-5.42558486809358,True
+tail_risk,paired_delta,deterministic_1,LinearRidge_Mean_DC+Plate+unified - Plate+unified,LinearRidge_Mean_DC+Plate+unified,Plate+unified,pct_lt_m02,2009,-4.778496764559482,-7.914385266301641,-2.9367844698855157,True
+tail_risk,paired_delta,deterministic_1,LinearRidge_Mean_DC+Plate+unified - Plate+unified,LinearRidge_Mean_DC+Plate+unified,Plate+unified,p05,2009,0.19598901098901095,0.07688765079209152,0.2386308230008467,True
+tail_risk,paired_delta,deterministic_1,LinearRidge_Cells+Plate+unified - Plate+unified,LinearRidge_Cells+Plate+unified,Plate+unified,pct_lt_0,2009,-9.556993529118966,-11.199601791936288,-5.923344947735192,True
+tail_risk,paired_delta,deterministic_1,LinearRidge_Cells+Plate+unified - Plate+unified,LinearRidge_Cells+Plate+unified,Plate+unified,pct_lt_m02,2009,-4.479840716774515,-7.81483325037332,-3.1856645097063216,True
+tail_risk,paired_delta,deterministic_1,LinearRidge_Cells+Plate+unified - Plate+unified,LinearRidge_Cells+Plate+unified,Plate+unified,p05,2009,0.18749250749250745,0.08279782016473622,0.23829762573804253,True
+tail_risk,paired_delta,single_fit_12,IR:unified - Plate+unified,IR:unified,Plate+unified,pct_lt_0,2009,-5.877716940434711,-7.259312261489964,-1.7338642774182844,True
+tail_risk,paired_delta,single_fit_12,IR:unified - Plate+unified,IR:unified,Plate+unified,pct_lt_m02,2009,-3.7539406006304956,-6.2555998008959675,-1.684088269454124,True
+tail_risk,paired_delta,single_fit_12,IR:unified - Plate+unified,IR:unified,Plate+unified,p05,2009,0.13758241758241754,0.04843285069342226,0.1851665372499316,True
+tail_risk,paired_delta,single_fit_12,IR:unified - Organ+Plate+unified,IR:unified,Organ+Plate+unified,pct_lt_0,2009,-3.7373485979757746,-6.226460096233614,-0.9243819479011152,True
+tail_risk,paired_delta,single_fit_12,IR:unified - Organ+Plate+unified,IR:unified,Organ+Plate+unified,pct_lt_m02,2009,-2.260660361705658,-5.156068524970964,-0.816948730711798,True
+tail_risk,paired_delta,single_fit_12,IR:unified - Organ+Plate+unified,IR:unified,Organ+Plate+unified,p05,2009,0.08494505494505494,0.023138737181887876,0.15065778459577786,True
+tail_risk,paired_delta,single_fit_12,IR:unified - LinearRidge_Mean_DC+Plate+unified,IR:unified,LinearRidge_Mean_DC+Plate+unified,pct_lt_0,2009,3.3806205408992867,2.285473069560153,4.995051625177058,True
+tail_risk,paired_delta,single_fit_12,IR:unified - LinearRidge_Mean_DC+Plate+unified,IR:unified,LinearRidge_Mean_DC+Plate+unified,pct_lt_m02,2009,1.0245561639289864,0.41894806703169074,2.534428405508545,True
+tail_risk,paired_delta,single_fit_12,IR:unified - LinearRidge_Mean_DC+Plate+unified,IR:unified,LinearRidge_Mean_DC+Plate+unified,p05,2009,-0.05840659340659341,-0.08375108755904756,0.0045721920942916276,False
+tail_risk,paired_delta,single_fit_12,Orig:unified - Plate+unified,Orig:unified,Plate+unified,pct_lt_0,2009,-5.956528953044632,-7.267400862784137,-1.711983573917377,True
+tail_risk,paired_delta,single_fit_12,Orig:unified - Plate+unified,Orig:unified,Plate+unified,pct_lt_m02,2009,-3.612908578065372,-6.15988468558155,-1.63835656213705,True
+tail_risk,paired_delta,single_fit_12,Orig:unified - Plate+unified,Orig:unified,Plate+unified,p05,2009,0.13318681318681314,0.045313422338078654,0.17996578110174288,True
+tail_risk,paired_delta,single_fit_12,Orig:unified - Organ+Plate+unified,Orig:unified,Organ+Plate+unified,pct_lt_0,2009,-3.816160610585696,-6.13665588186494,-0.7878090260494449,True
+tail_risk,paired_delta,single_fit_12,Orig:unified - Organ+Plate+unified,Orig:unified,Organ+Plate+unified,pct_lt_m02,2009,-2.1196283391405344,-4.994711299153809,-0.763024722083957,True
+tail_risk,paired_delta,single_fit_12,Orig:unified - Organ+Plate+unified,Orig:unified,Organ+Plate+unified,p05,2009,0.08054945054945055,0.019043294710824013,0.14554502218512552,True
+tail_risk,paired_delta,single_fit_12,Orig:unified - LinearRidge_Mean_DC+Plate+unified,Orig:unified,LinearRidge_Mean_DC+Plate+unified,pct_lt_0,2009,3.3018085282893654,2.322880371660858,5.2024224323875865,True
+tail_risk,paired_delta,single_fit_12,Orig:unified - LinearRidge_Mean_DC+Plate+unified,Orig:unified,LinearRidge_Mean_DC+Plate+unified,pct_lt_m02,2009,1.16558818649411,0.5182926829268286,2.5595238095238084,True
+tail_risk,paired_delta,single_fit_12,Orig:unified - LinearRidge_Mean_DC+Plate+unified,Orig:unified,LinearRidge_Mean_DC+Plate+unified,p05,2009,-0.06280219780219781,-0.08826056548593823,0.0022798331718830605,False
+tail_risk,paired_delta,four_model_mean,IR:unified - Plate+unified,IR:unified,Plate+unified,pct_lt_0,2009,-9.059233449477354,-10.30487804878049,-4.6279243404679,True
+tail_risk,paired_delta,four_model_mean,IR:unified - Plate+unified,IR:unified,Plate+unified,pct_lt_m02,2009,-5.276256844201095,-9.359133897461424,-4.529616724738677,True
+tail_risk,paired_delta,four_model_mean,IR:unified - Plate+unified,IR:unified,Plate+unified,p05,2009,0.20308608058608055,0.14728929080155506,0.28506508778288053,True
+tail_risk,paired_delta,four_model_mean,IR:unified - Organ+Plate+unified,IR:unified,Organ+Plate+unified,pct_lt_0,2009,-6.918865107018417,-9.309357889497264,-3.8315082130413187,True
+tail_risk,paired_delta,four_model_mean,IR:unified - Organ+Plate+unified,IR:unified,Organ+Plate+unified,pct_lt_m02,2009,-3.7829766052762572,-8.362369337979095,-3.5838725734196117,True
+tail_risk,paired_delta,four_model_mean,IR:unified - Organ+Plate+unified,IR:unified,Organ+Plate+unified,p05,2009,0.15044871794871795,0.11778350061601014,0.24987792461306843,True
+tail_risk,paired_delta,four_model_mean,IR:unified - LinearRidge_Mean_DC+Plate+unified,IR:unified,LinearRidge_Mean_DC+Plate+unified,pct_lt_0,2009,0.1991040318566446,-0.9457441513190652,2.2896963663514196,False
+tail_risk,paired_delta,four_model_mean,IR:unified - LinearRidge_Mean_DC+Plate+unified,IR:unified,LinearRidge_Mean_DC+Plate+unified,pct_lt_m02,2009,-0.4977600796416126,-2.7874564459930316,-0.3471876555500315,True
+tail_risk,paired_delta,four_model_mean,IR:unified - LinearRidge_Mean_DC+Plate+unified,IR:unified,LinearRidge_Mean_DC+Plate+unified,p05,2009,0.0070970695970696,0.009643557291036995,0.10951027526702543,True
+tail_risk,paired_delta,four_model_mean,Orig:unified - Plate+unified,Orig:unified,Plate+unified,pct_lt_0,2009,-8.461921353907417,-10.55251368840219,-4.977600796416128,True
+tail_risk,paired_delta,four_model_mean,Orig:unified - Plate+unified,Orig:unified,Plate+unified,pct_lt_m02,2009,-5.126928820308611,-9.606769537083125,-4.728720756595321,True
+tail_risk,paired_delta,four_model_mean,Orig:unified - Plate+unified,Orig:unified,Plate+unified,p05,2009,0.20701465201465197,0.1526587684708929,0.29146577474387403,True
+tail_risk,paired_delta,four_model_mean,Orig:unified - Organ+Plate+unified,Orig:unified,Organ+Plate+unified,pct_lt_0,2009,-6.321553011448481,-9.507217521154804,-4.131408661025386,True
+tail_risk,paired_delta,four_model_mean,Orig:unified - Organ+Plate+unified,Orig:unified,Organ+Plate+unified,pct_lt_m02,2009,-3.633648581383773,-8.511697361871578,-3.633648581383773,True
+tail_risk,paired_delta,four_model_mean,Orig:unified - Organ+Plate+unified,Orig:unified,Organ+Plate+unified,p05,2009,0.1543772893772894,0.12217132663735625,0.2564712427451606,True
+tail_risk,paired_delta,four_model_mean,Orig:unified - LinearRidge_Mean_DC+Plate+unified,Orig:unified,LinearRidge_Mean_DC+Plate+unified,pct_lt_0,2009,0.7964161274265802,-1.1946241911398712,2.140368342458933,False
+tail_risk,paired_delta,four_model_mean,Orig:unified - LinearRidge_Mean_DC+Plate+unified,Orig:unified,LinearRidge_Mean_DC+Plate+unified,pct_lt_m02,2009,-0.3484320557491287,-2.9865976611225586,-0.4965156794425152,True
+tail_risk,paired_delta,four_model_mean,Orig:unified - LinearRidge_Mean_DC+Plate+unified,Orig:unified,LinearRidge_Mean_DC+Plate+unified,p05,2009,0.011025641025641027,0.015085868712836842,0.1192837233823414,True
+testA,level,3fold_mean_81pairs,Pooled_baseline,Pooled_baseline,,spearman_rho,81,-0.17809561510824923,-0.43045859264599606,0.1131566626769518,False
+testA,level,3fold_mean_81pairs,Plate_baseline,Plate_baseline,,spearman_rho,81,-0.24383448230792362,-0.4751225175962513,0.027104337187449697,False
+testA,level,3fold_mean_81pairs,Pooled+const,Pooled+const,,spearman_rho,81,-0.1664562717857294,-0.4462108988577707,0.1316472920403584,False
+testA,level,3fold_mean_81pairs,Pooled+unified,Pooled+unified,,spearman_rho,81,0.1714285714285714,-0.09900276699351195,0.44014864123253705,False
+testA,level,3fold_mean_81pairs,Plate+unified,Plate+unified,,spearman_rho,81,0.11501831501831501,-0.14954523525740515,0.39572195108821834,False
+testA,level,3fold_mean_81pairs,Organ_unshrunk+Plate+unified,Organ_unshrunk+Plate+unified,,spearman_rho,81,0.14945054945054945,-0.12457879081073342,0.4117534425077418,False
+testA,level,3fold_mean_81pairs,Organ+Plate+unified,Organ+Plate+unified,,spearman_rho,81,0.09523809523809523,-0.16414225841018332,0.3759489575697166,False
+testA,level,3fold_mean_81pairs,Organ_inferred+Plate+unified,Organ_inferred+Plate+unified,,spearman_rho,81,0.08058608058608056,-0.17599242517865274,0.3669334753005992,False
+testA,level,3fold_mean_81pairs,Organ_soft+Plate+unified,Organ_soft+Plate+unified,,spearman_rho,81,0.11794871794871796,-0.13054459456087988,0.37475757158832523,False
+testA,level,3fold_mean_81pairs,LinearRidge_Mean_DC+Plate+unified,LinearRidge_Mean_DC+Plate+unified,,spearman_rho,81,0.5223443223443223,0.24997088313327517,0.7049701179354649,True
+testA,level,3fold_mean_81pairs,LinearRidge_Mean_DC_perdrug+Plate+unified,LinearRidge_Mean_DC_perdrug+Plate+unified,,spearman_rho,81,0.5267399267399268,0.26097486512327245,0.712827645408115,True
+testA,level,3fold_mean_81pairs,LinearRidge_Mean+Plate+unified,LinearRidge_Mean+Plate+unified,,spearman_rho,81,0.621978021978022,0.3972561107579765,0.7707286193623021,True
+testA,level,3fold_mean_81pairs,LinearRidge_Var+Plate+unified,LinearRidge_Var+Plate+unified,,spearman_rho,81,0.6256410256410256,0.39884614671156,0.7767871178402813,True
+testA,level,3fold_mean_81pairs,LinearRidge_Cells+Plate+unified,LinearRidge_Cells+Plate+unified,,spearman_rho,81,0.6483516483516484,0.43126985081933605,0.7918798340440381,True
+testA,level,3fold_mean_81pairs,Orig:raw,Orig:raw,,spearman_rho,81,-0.3696581196581196,-0.535058230033453,-0.1609871264259418,True
+testA,level,3fold_mean_81pairs,Orig:const,Orig:const,,spearman_rho,81,0.30024420024420023,0.08610394146303063,0.46410700349451556,True
+testA,level,3fold_mean_81pairs,Orig:unified,Orig:unified,,spearman_rho,81,0.3567765567765568,0.14452415146652245,0.5208672659903938,True
+testA,level,3fold_mean_81pairs,IR:raw,IR:raw,,spearman_rho,81,0.4027472527472527,0.20348234117387465,0.5420781837303041,True
+testA,level,3fold_mean_81pairs,IR:const,IR:const,,spearman_rho,81,0.29377289377289373,0.061079369920331764,0.4805062243975317,True
+testA,level,3fold_mean_81pairs,IR:unified,IR:unified,,spearman_rho,81,0.36501831501831505,0.141481091542532,0.5457151735840732,True
+testA,level,3fold_mean_81pairs,Orig:unified:Summary-statistics,Orig:unified:Summary-statistics,,spearman_rho,81,0.48083028083028084,0.23497006146433083,0.6561997372548788,True
+testA,level,3fold_mean_81pairs,Orig:unified:DeepSets,Orig:unified:DeepSets,,spearman_rho,81,0.40439560439560446,0.17207649998341856,0.5752929125086139,True
+testA,level,3fold_mean_81pairs,Orig:unified:Attention,Orig:unified:Attention,,spearman_rho,81,0.3111111111111111,0.08137246239691416,0.48553966318562003,True
+testA,level,3fold_mean_81pairs,Orig:unified:State (official),Orig:unified:State (official),,spearman_rho,81,0.2307692307692308,0.0028693034983185086,0.43901903871764464,True
+testA,level,3fold_mean_81pairs,IR:unified:Summary-statistics,IR:unified:Summary-statistics,,spearman_rho,81,0.4727716727716728,0.2285322876650676,0.6548157917120339,True
+testA,level,3fold_mean_81pairs,IR:unified:DeepSets,IR:unified:DeepSets,,spearman_rho,81,0.4202686202686203,0.16876970409132763,0.6018020888053423,True
+testA,level,3fold_mean_81pairs,IR:unified:Attention,IR:unified:Attention,,spearman_rho,81,0.28913308913308916,0.06924491686697519,0.48080436160952694,True
+testA,level,3fold_mean_81pairs,IR:unified:State (official),IR:unified:State (official),,spearman_rho,81,0.2778998778998779,0.05129513752302637,0.4768452967849637,True
+testA,paired_delta,3fold_mean_81pairs,Plate+unified - Pooled+unified,Plate+unified,Pooled+unified,spearman_rho,81,-0.05641025641025639,-0.1518028508874495,0.0313705272556426,False
+testA,paired_delta,3fold_mean_81pairs,Organ+Plate+unified - Plate+unified,Organ+Plate+unified,Plate+unified,spearman_rho,81,-0.01978021978021978,-0.1271389714131453,0.07576072493501901,False
+testA,paired_delta,3fold_mean_81pairs,Organ_soft+Plate+unified - Plate+unified,Organ_soft+Plate+unified,Plate+unified,spearman_rho,81,0.0029304029304029477,-0.27805384306647496,0.2916288689975678,False
+testA,paired_delta,3fold_mean_81pairs,LinearRidge_Mean_DC+Plate+unified - Plate+unified,LinearRidge_Mean_DC+Plate+unified,Plate+unified,spearman_rho,81,0.40732600732600727,0.045039419699498526,0.6879306555819794,True
+testA,paired_delta,3fold_mean_81pairs,LinearRidge_Mean_DC+Plate+unified - Organ+Plate+unified,LinearRidge_Mean_DC+Plate+unified,Organ+Plate+unified,spearman_rho,81,0.42710622710622703,0.06437084013281115,0.7152140224905925,True
+testA,paired_delta,3fold_mean_81pairs,LinearRidge_Cells+Plate+unified - Plate+unified,LinearRidge_Cells+Plate+unified,Plate+unified,spearman_rho,81,0.5333333333333333,0.18819979747137985,0.7955136807773882,True
+testA,paired_delta,3fold_mean_81pairs,IR:unified - Plate+unified,IR:unified,Plate+unified,spearman_rho,81,0.25000000000000006,-0.06881832758481833,0.506211465672834,False
+testA,paired_delta,3fold_mean_81pairs,IR:unified - Organ+Plate+unified,IR:unified,Organ+Plate+unified,spearman_rho,81,0.2697802197802198,-0.04514119034773044,0.5267724420738341,False
+testA,paired_delta,3fold_mean_81pairs,IR:unified - LinearRidge_Mean_DC+Plate+unified,IR:unified,LinearRidge_Mean_DC+Plate+unified,spearman_rho,81,-0.1573260073260072,-0.24261783492839667,-0.04406358929813154,True
+testA,paired_delta,3fold_mean_81pairs,Orig:unified - LinearRidge_Mean_DC+Plate+unified,Orig:unified,LinearRidge_Mean_DC+Plate+unified,spearman_rho,81,-0.16556776556776548,-0.25547982383528245,-0.04774717271464159,True
+sw480_hepg2,level,F1_20contrasts,Measured,Measured,,concordant_of_20,20,20.0,,,False
+sw480_hepg2,level,F1_20contrasts,Measured,Measured,,mean_gap,20,0.043325742600004366,,,False
+sw480_hepg2,level,F1_20contrasts,Measured,Measured,,pct_of_measured_mean_gap,20,100.0,,,False
+sw480_hepg2,level,F1_20contrasts,Pooled_baseline,Pooled_baseline,,concordant_of_20,20,0.0,,,False
+sw480_hepg2,level,F1_20contrasts,Pooled_baseline,Pooled_baseline,,mean_gap,20,-1.601418074231725e-05,,,False
+sw480_hepg2,level,F1_20contrasts,Pooled_baseline,Pooled_baseline,,pct_of_measured_mean_gap,20,-0.036962276423429696,,,False
+sw480_hepg2,level,F1_20contrasts,Plate_baseline,Plate_baseline,,concordant_of_20,20,0.0,,,False
+sw480_hepg2,level,F1_20contrasts,Plate_baseline,Plate_baseline,,mean_gap,20,-4.2250002926470105e-05,,,False
+sw480_hepg2,level,F1_20contrasts,Plate_baseline,Plate_baseline,,pct_of_measured_mean_gap,20,-0.09751708889685792,,,False
+sw480_hepg2,level,F1_20contrasts,Pooled+const,Pooled+const,,concordant_of_20,20,0.0,,,False
+sw480_hepg2,level,F1_20contrasts,Pooled+const,Pooled+const,,mean_gap,20,-4.506893867024242e-05,,,False
+sw480_hepg2,level,F1_20contrasts,Pooled+const,Pooled+const,,pct_of_measured_mean_gap,20,-0.10402346495553864,,,False
+sw480_hepg2,level,F1_20contrasts,Pooled+unified,Pooled+unified,,concordant_of_20,20,0.0,,,False
+sw480_hepg2,level,F1_20contrasts,Pooled+unified,Pooled+unified,,mean_gap,20,-0.005930887443732588,,,False
+sw480_hepg2,level,F1_20contrasts,Pooled+unified,Pooled+unified,,pct_of_measured_mean_gap,20,-13.68906125507931,,,False
+sw480_hepg2,level,F1_20contrasts,Plate+unified,Plate+unified,,concordant_of_20,20,0.0,,,False
+sw480_hepg2,level,F1_20contrasts,Plate+unified,Plate+unified,,mean_gap,20,-0.005935000186008921,,,False
+sw480_hepg2,level,F1_20contrasts,Plate+unified,Plate+unified,,pct_of_measured_mean_gap,20,-13.69855386162111,,,False
+sw480_hepg2,level,F1_20contrasts,Organ_unshrunk+Plate+unified,Organ_unshrunk+Plate+unified,,concordant_of_20,20,18.0,,,False
+sw480_hepg2,level,F1_20contrasts,Organ_unshrunk+Plate+unified,Organ_unshrunk+Plate+unified,,mean_gap,20,0.005090001705593507,,,False
+sw480_hepg2,level,F1_20contrasts,Organ_unshrunk+Plate+unified,Organ_unshrunk+Plate+unified,,pct_of_measured_mean_gap,20,11.748215726123512,,,False
+sw480_hepg2,level,F1_20contrasts,Organ+Plate+unified,Organ+Plate+unified,,concordant_of_20,20,0.0,,,False
+sw480_hepg2,level,F1_20contrasts,Organ+Plate+unified,Organ+Plate+unified,,mean_gap,20,-0.005270959433762117,,,False
+sw480_hepg2,level,F1_20contrasts,Organ+Plate+unified,Organ+Plate+unified,,pct_of_measured_mean_gap,20,-12.165883646646568,,,False
+sw480_hepg2,level,F1_20contrasts,Organ_inferred+Plate+unified,Organ_inferred+Plate+unified,,concordant_of_20,20,0.0,,,False
+sw480_hepg2,level,F1_20contrasts,Organ_inferred+Plate+unified,Organ_inferred+Plate+unified,,mean_gap,20,-0.005785850873642803,,,False
+sw480_hepg2,level,F1_20contrasts,Organ_inferred+Plate+unified,Organ_inferred+Plate+unified,,pct_of_measured_mean_gap,20,-13.354302838059652,,,False
+sw480_hepg2,level,F1_20contrasts,Organ_soft+Plate+unified,Organ_soft+Plate+unified,,concordant_of_20,20,4.0,,,False
+sw480_hepg2,level,F1_20contrasts,Organ_soft+Plate+unified,Organ_soft+Plate+unified,,mean_gap,20,-0.0022123237346945005,,,False
+sw480_hepg2,level,F1_20contrasts,Organ_soft+Plate+unified,Organ_soft+Plate+unified,,pct_of_measured_mean_gap,20,-5.106256931633706,,,False
+sw480_hepg2,level,F1_20contrasts,LinearRidge_Mean_DC+Plate+unified,LinearRidge_Mean_DC+Plate+unified,,concordant_of_20,20,20.0,,,False
+sw480_hepg2,level,F1_20contrasts,LinearRidge_Mean_DC+Plate+unified,LinearRidge_Mean_DC+Plate+unified,,mean_gap,20,0.007719883236811592,,,False
+sw480_hepg2,level,F1_20contrasts,LinearRidge_Mean_DC+Plate+unified,LinearRidge_Mean_DC+Plate+unified,,pct_of_measured_mean_gap,20,17.81823639604694,,,False
+sw480_hepg2,level,F1_20contrasts,LinearRidge_Mean_DC_perdrug+Plate+unified,LinearRidge_Mean_DC_perdrug+Plate+unified,,concordant_of_20,20,20.0,,,False
+sw480_hepg2,level,F1_20contrasts,LinearRidge_Mean_DC_perdrug+Plate+unified,LinearRidge_Mean_DC_perdrug+Plate+unified,,mean_gap,20,0.006596124440065659,,,False
+sw480_hepg2,level,F1_20contrasts,LinearRidge_Mean_DC_perdrug+Plate+unified,LinearRidge_Mean_DC_perdrug+Plate+unified,,pct_of_measured_mean_gap,20,15.224492516984567,,,False
+sw480_hepg2,level,F1_20contrasts,LinearRidge_Mean+Plate+unified,LinearRidge_Mean+Plate+unified,,concordant_of_20,20,20.0,,,False
+sw480_hepg2,level,F1_20contrasts,LinearRidge_Mean+Plate+unified,LinearRidge_Mean+Plate+unified,,mean_gap,20,0.00852593554166349,,,False
+sw480_hepg2,level,F1_20contrasts,LinearRidge_Mean+Plate+unified,LinearRidge_Mean+Plate+unified,,pct_of_measured_mean_gap,20,19.678682995413055,,,False
+sw480_hepg2,level,F1_20contrasts,LinearRidge_Var+Plate+unified,LinearRidge_Var+Plate+unified,,concordant_of_20,20,20.0,,,False
+sw480_hepg2,level,F1_20contrasts,LinearRidge_Var+Plate+unified,LinearRidge_Var+Plate+unified,,mean_gap,20,0.008629281810183204,,,False
+sw480_hepg2,level,F1_20contrasts,LinearRidge_Var+Plate+unified,LinearRidge_Var+Plate+unified,,pct_of_measured_mean_gap,20,19.917216168344073,,,False
+sw480_hepg2,level,F1_20contrasts,LinearRidge_Cells+Plate+unified,LinearRidge_Cells+Plate+unified,,concordant_of_20,20,20.0,,,False
+sw480_hepg2,level,F1_20contrasts,LinearRidge_Cells+Plate+unified,LinearRidge_Cells+Plate+unified,,mean_gap,20,0.008385466108204741,,,False
+sw480_hepg2,level,F1_20contrasts,LinearRidge_Cells+Plate+unified,LinearRidge_Cells+Plate+unified,,pct_of_measured_mean_gap,20,19.354465971008874,,,False
+sw480_hepg2,level,F1_20contrasts,Orig:raw,Orig:raw,,concordant_of_20,20,0.0,,,False
+sw480_hepg2,level,F1_20contrasts,Orig:raw,Orig:raw,,mean_gap,20,-0.04078135303377263,,,False
+sw480_hepg2,level,F1_20contrasts,Orig:raw,Orig:raw,,pct_of_measured_mean_gap,20,-94.12730304539205,,,False
+sw480_hepg2,level,F1_20contrasts,Orig:const,Orig:const,,concordant_of_20,20,20.0,,,False
+sw480_hepg2,level,F1_20contrasts,Orig:const,Orig:const,,mean_gap,20,0.010339815717430366,,,False
+sw480_hepg2,level,F1_20contrasts,Orig:const,Orig:const,,pct_of_measured_mean_gap,20,23.8652936959223,,,False
+sw480_hepg2,level,F1_20contrasts,Orig:unified,Orig:unified,,concordant_of_20,20,17.0,,,False
+sw480_hepg2,level,F1_20contrasts,Orig:unified,Orig:unified,,mean_gap,20,0.004500773413121108,,,False
+sw480_hepg2,level,F1_20contrasts,Orig:unified,Orig:unified,,pct_of_measured_mean_gap,20,10.388219896594812,,,False
+sw480_hepg2,level,F1_20contrasts,IR:raw,IR:raw,,concordant_of_20,20,20.0,,,False
+sw480_hepg2,level,F1_20contrasts,IR:raw,IR:raw,,mean_gap,20,0.01019764286526811,,,False
+sw480_hepg2,level,F1_20contrasts,IR:raw,IR:raw,,pct_of_measured_mean_gap,20,23.53714501656824,,,False
+sw480_hepg2,level,F1_20contrasts,IR:const,IR:const,,concordant_of_20,20,20.0,,,False
+sw480_hepg2,level,F1_20contrasts,IR:const,IR:const,,mean_gap,20,0.010999525569899254,,,False
+sw480_hepg2,level,F1_20contrasts,IR:const,IR:const,,pct_of_measured_mean_gap,20,25.387967775763283,,,False
+sw480_hepg2,level,F1_20contrasts,IR:unified,IR:unified,,concordant_of_20,20,18.0,,,False
+sw480_hepg2,level,F1_20contrasts,IR:unified,IR:unified,,mean_gap,20,0.005157019829508731,,,False
+sw480_hepg2,level,F1_20contrasts,IR:unified,IR:unified,,pct_of_measured_mean_gap,20,11.90290003132736,,,False
+sw480_hepg2,level,F1_20contrasts,Orig:unified:Summary-statistics,Orig:unified:Summary-statistics,,concordant_of_20,20,18.0,,,False
+sw480_hepg2,level,F1_20contrasts,Orig:unified:Summary-statistics,Orig:unified:Summary-statistics,,mean_gap,20,0.007563449435710629,,,False
+sw480_hepg2,level,F1_20contrasts,Orig:unified:Summary-statistics,Orig:unified:Summary-statistics,,pct_of_measured_mean_gap,20,17.457172068667248,,,False
+sw480_hepg2,level,F1_20contrasts,Orig:unified:DeepSets,Orig:unified:DeepSets,,concordant_of_20,20,15.0,,,False
+sw480_hepg2,level,F1_20contrasts,Orig:unified:DeepSets,Orig:unified:DeepSets,,mean_gap,20,0.006047416520054828,,,False
+sw480_hepg2,level,F1_20contrasts,Orig:unified:DeepSets,Orig:unified:DeepSets,,pct_of_measured_mean_gap,20,13.958021622124992,,,False
+sw480_hepg2,level,F1_20contrasts,Orig:unified:Attention,Orig:unified:Attention,,concordant_of_20,20,11.0,,,False
+sw480_hepg2,level,F1_20contrasts,Orig:unified:Attention,Orig:unified:Attention,,mean_gap,20,0.0005279847034952765,,,False
+sw480_hepg2,level,F1_20contrasts,Orig:unified:Attention,Orig:unified:Attention,,pct_of_measured_mean_gap,20,1.2186397088903522,,,False
+sw480_hepg2,level,F1_20contrasts,Orig:unified:State (official),Orig:unified:State (official),,concordant_of_20,20,17.0,,,False
+sw480_hepg2,level,F1_20contrasts,Orig:unified:State (official),Orig:unified:State (official),,mean_gap,20,0.003864242993223697,,,False
+sw480_hepg2,level,F1_20contrasts,Orig:unified:State (official),Orig:unified:State (official),,pct_of_measured_mean_gap,20,8.919046186696653,,,False
+sw480_hepg2,level,F1_20contrasts,IR:unified:Summary-statistics,IR:unified:Summary-statistics,,concordant_of_20,20,18.0,,,False
+sw480_hepg2,level,F1_20contrasts,IR:unified:Summary-statistics,IR:unified:Summary-statistics,,mean_gap,20,0.005120436694261517,,,False
+sw480_hepg2,level,F1_20contrasts,IR:unified:Summary-statistics,IR:unified:Summary-statistics,,pct_of_measured_mean_gap,20,11.818462620559911,,,False
+sw480_hepg2,level,F1_20contrasts,IR:unified:DeepSets,IR:unified:DeepSets,,concordant_of_20,20,18.0,,,False
+sw480_hepg2,level,F1_20contrasts,IR:unified:DeepSets,IR:unified:DeepSets,,mean_gap,20,0.007651520901113372,,,False
+sw480_hepg2,level,F1_20contrasts,IR:unified:DeepSets,IR:unified:DeepSets,,pct_of_measured_mean_gap,20,17.66044952017187,,,False
+sw480_hepg2,level,F1_20contrasts,IR:unified:Attention,IR:unified:Attention,,concordant_of_20,20,14.0,,,False
+sw480_hepg2,level,F1_20contrasts,IR:unified:Attention,IR:unified:Attention,,mean_gap,20,0.002650407724946535,,,False
+sw480_hepg2,level,F1_20contrasts,IR:unified:Attention,IR:unified:Attention,,pct_of_measured_mean_gap,20,6.117397108263917,,,False
+sw480_hepg2,level,F1_20contrasts,IR:unified:State (official),IR:unified:State (official),,concordant_of_20,20,18.0,,,False
+sw480_hepg2,level,F1_20contrasts,IR:unified:State (official),IR:unified:State (official),,mean_gap,20,0.0052057139977135045,,,False
+sw480_hepg2,level,F1_20contrasts,IR:unified:State (official),IR:unified:State (official),,pct_of_measured_mean_gap,20,12.01529087631375,,,False

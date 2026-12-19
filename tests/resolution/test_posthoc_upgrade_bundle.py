@@ -23,6 +23,7 @@ def test_bundled_results_manifests_and_zero_private_leaks() -> None:
     assert info["checks_json_verified"] is True
     assert info["private_leaks"] == 0
     assert info["manifests_verified"]["followup_tasks12"] >= 24
+    assert info["manifests_verified"]["step_further"] >= 46
     assert info["manifests_verified"]["jean_three_analyses"] >= 50
     assert info["manifests_verified"]["plot_source_data"] >= 7
     assert info["manifests_verified"]["ctrl_size_long"] >= 5
@@ -37,7 +38,7 @@ def test_synthetic_determinism_and_small_sample_guard() -> None:
 def test_public_reproduction_scripts_compile_and_are_clean() -> None:
     scripts_dir = POSTHOC_DIR / "scripts"
     py_files = sorted(scripts_dir.glob("*.py"))
-    assert len(py_files) == 8
+    assert len(py_files) == 12
     for p in py_files:
         src = p.read_text(encoding="utf-8")
         ast.parse(src, filename=p.name)

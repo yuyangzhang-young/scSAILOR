@@ -1,0 +1,42 @@
+{
+  "unified_offset_sha256": "48ccfb8c76a0229171cbf17ec5e66ee9239e68070f4130a19a2e8547fe5f28b1",
+  "r_p_rebuilt_max_abs_diff": 5.8897852150963104e-08,
+  "parse_fallback_counts": {
+    "G1": 1,
+    "G2": 0,
+    "G3": 0,
+    "total": 1
+  },
+  "parse_fallback_units": [
+    {
+      "group": "G1",
+      "context": "Donor1|CD4 Naive",
+      "cell_type": "CD4 Naive",
+      "p_code": 61
+    }
+  ],
+  "parse_ct_ridge_acc_36": 36,
+  "parse_ct_centroid_acc_36": 36,
+  "parse_ct_loo_acc_72": 72,
+  "ct_proj_max_resid": 5.273559366969494e-16,
+  "ct_eq_proj_max_resid": 5.551115123125783e-16,
+  "ct_inferred_max_diff": 0.0,
+  "ct_eq_inferred_max_diff": 0.0,
+  "verify_r5_scale_max_diff": 5.442897904979135e-07,
+  "sec5_ct_proj_identity_max_diff": 1.734723475976807e-18,
+  "sec5_ct_eq_proj_identity_max_diff": 1.734723475976807e-18,
+  "r03_parity_9metric_levels_max_diff": 0.0,
+  "r03_parity_9metric_levels_n_cells": 900,
+  "r03_parity_9metric_deltas_max_diff": 0.0,
+  "r03_parity_9metric_deltas_n_cells": 623,
+  "r03_parity_sec5_5models_max_diff": 0.0,
+  "r03_parity_sec5_5models_n_cells": 95,
+  "r03_parity_hallmark_rankings_max_diff": 0.0,
+  "r03_parity_hallmark_rankings_n_cells": 2700,
+  "r03_parity_magnitude_recovery_max_diff": 1.7763568394002505e-14,
+  "r03_parity_magnitude_recovery_n_cells": 270,
+  "r03_parity_levelA_parse_max_diff": 0.0,
+  "r03_parity_levelA_parse_n_cells": 27,
+  "task2_wall_sec": 61.91539169597672,
+  "task2_peak_rss_mb": 10300.71484375
+}

@@ -1,0 +1,17 @@
+{
+  "tahoe_da_proj_max_resid": 8.27463098040937e-16,
+  "tahoe_cancelfree_max_diff": 0.0,
+  "tahoe_t9m_max_parity_diff": 2.220446049250313e-16,
+  "tahoe_r1_nan_counts_all2009": {
+    "Pooled_baseline": 289,
+    "Plate_baseline": 345,
+    "Pooled+unified": 0,
+    "Plate+unified": 0,
+    "Orig:unified": 0,
+    "IR:unified": 0
+  },
+  "parse_vr5_scale_max_diff": 5.442897904979135e-07,
+  "replogle_n3_guard_exact_zero": true,
+  "part1_wall_sec": 562.5130228360067,
+  "part1_peak_rss_mb": 3994.70703125
+}

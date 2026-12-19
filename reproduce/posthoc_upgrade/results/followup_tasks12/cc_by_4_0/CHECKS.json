@@ -1,0 +1,205 @@
+{
+  "suite": "scsailor-jean-followup-tasks12-20261219",
+  "total_wall_sec": 430.06216941197636,
+  "peak_rss_mb": 10300.71484375,
+  "audit": {
+    "unified_offset_py_sha256": "48ccfb8c76a0229171cbf17ec5e66ee9239e68070f4130a19a2e8547fe5f28b1",
+    "unified_offset_py_sha256_verified": true,
+    "n_result_csvs_checked": 19,
+    "csv_row_counts": {
+      "t1_tahoe_9metric_levels.csv": 19,
+      "t1_tahoe_9metric_paired_deltas.csv": 375,
+      "t1_tahoe_magnitude_attribution.csv": 710,
+      "t1_tahoe_magnitude_levels.csv": 924,
+      "t1_tahoe_magnitude_paired_deltas.csv": 7000,
+      "t1_tahoe_master_comparison.csv": 89,
+      "t1_tahoe_rankings_levels.csv": 1100,
+      "t1_tahoe_rankings_paired_deltas.csv": 1400,
+      "t1_tahoe_tail_risk_and_testA.csv": 466,
+      "t2_parse_5models_vs_celltype.csv": 6,
+      "t2_parse_9metric_levels.csv": 31,
+      "t2_parse_9metric_paired_deltas.csv": 385,
+      "t2_parse_celltype_diagnostics.csv": 4,
+      "t2_parse_hallmark_paired_deltas.csv": 1548,
+      "t2_parse_hallmark_rankings.csv": 1044,
+      "t2_parse_levelA_magnitude.csv": 120,
+      "t2_parse_magnitude_paired_deltas.csv": 777,
+      "t2_parse_magnitude_recovery.csv": 57,
+      "t2_parse_master_comparison.csv": 35
+    },
+    "zero_unexpected_inf_across_all_csvs": true,
+    "task1_r03_overall_max_diff": 0.0,
+    "task2_r03_overall_max_diff": 1.7763568394002505e-14,
+    "licence_partition": {
+      "CC_BY_4_0_tahoe_t1_csvs": [
+        "t1_tahoe_9metric_levels.csv",
+        "t1_tahoe_9metric_paired_deltas.csv",
+        "t1_tahoe_rankings_levels.csv",
+        "t1_tahoe_rankings_paired_deltas.csv",
+        "t1_tahoe_tail_risk_and_testA.csv",
+        "t1_tahoe_magnitude_levels.csv",
+        "t1_tahoe_magnitude_paired_deltas.csv",
+        "t1_tahoe_magnitude_attribution.csv",
+        "t1_tahoe_master_comparison.csv"
+      ],
+      "CC_BY_NC_4_0_parse_t2_csvs": [
+        "t2_parse_celltype_diagnostics.csv",
+        "t2_parse_9metric_levels.csv",
+        "t2_parse_9metric_paired_deltas.csv",
+        "t2_parse_5models_vs_celltype.csv",
+        "t2_parse_hallmark_rankings.csv",
+        "t2_parse_hallmark_paired_deltas.csv",
+        "t2_parse_magnitude_recovery.csv",
+        "t2_parse_magnitude_paired_deltas.csv",
+        "t2_parse_levelA_magnitude.csv",
+        "t2_parse_master_comparison.csv"
+      ]
+    }
+  },
+  "task1_checks": {
+    "unified_offset_sha256": "48ccfb8c76a0229171cbf17ec5e66ee9239e68070f4130a19a2e8547fe5f28b1",
+    "vt_floor_p10_all2087": 0.0001227374652229209,
+    "t1_attribution_telescoping_max_err": 7.105427357601002e-15,
+    "plate_uncal_kappa1_diagnostic": {
+      "da_uncal_proj_max_resid": 8.27463098040937e-16,
+      "mse_3fold_mean": 0.004378435083957455,
+      "mse_contrast_3fold_mean": 0.002114042707700239,
+      "all_2009_entry_r1_rho": 0.2854526260200725,
+      "all_2009_std_kappa_emp": 0.11364733845825746,
+      "all_2009_std_b_emp": 0.29948326302847367,
+      "all_2009_std_q_bio": 0.137604452082333,
+      "all_2009_nat_split_gap_recovery_pct": 9.654672093319846,
+      "plate_cal_std_kappa_emp_ref": 0.11255934922762544,
+      "pooled_uni_std_kappa_emp_ref": 0.11442458239601572,
+      "ir_uni_std_kappa_emp_ref": 0.25679827972370806
+    },
+    "plate_ridge_acc_84": 84,
+    "plate_ridge_total": 84,
+    "plate_ridge_predict_max_diff": 0.0,
+    "da_proj_max_resid": 8.27463098040937e-16,
+    "t1_4part_mse_sum_max_err": 9.540979117872439e-18,
+    "tahoe_t9m_max_parity_diff": 2.220446049250313e-16,
+    "tahoe_r1_nan_counts_all2009": {
+      "Pooled_baseline": 289,
+      "Plate_baseline": 345,
+      "Pooled+unified": 0,
+      "Plate+unified": 0,
+      "Orig:unified": 0,
+      "IR:unified": 0
+    },
+    "testA_total_pairs_3fold": 81,
+    "parity_r03": {
+      "p1_tahoe_9metric_levels.csv": {
+        "n_rows_matched": 19,
+        "n_rows_ref": 21,
+        "n_values_checked": 703,
+        "max_abs_diff": 0.0,
+        "worst_col": "",
+        "pass_le_1e12": true
+      },
+      "p1_tahoe_9metric_paired_deltas.csv": {
+        "n_rows_matched": 220,
+        "n_rows_ref": 220,
+        "n_values_checked": 1400,
+        "max_abs_diff": 0.0,
+        "worst_col": "",
+        "pass_le_1e12": true
+      },
+      "p1_tahoe_r1_rankings.csv": {
+        "n_rows_matched": 1100,
+        "n_rows_ref": 1200,
+        "n_values_checked": 8800,
+        "max_abs_diff": 0.0,
+        "worst_col": "",
+        "pass_le_1e12": true
+      },
+      "p1_tahoe_r1_paired_deltas.csv": {
+        "n_rows_matched": 600,
+        "n_rows_ref": 600,
+        "n_values_checked": 1800,
+        "max_abs_diff": 0.0,
+        "worst_col": "",
+        "pass_le_1e12": true
+      },
+      "p1_tahoe_tail_risk.csv": {
+        "n_values_checked": 92,
+        "max_abs_diff": 0.0,
+        "pass_le_1e12": true
+      },
+      "p1_tahoe_testA.csv": {
+        "n_rows_matched": 231,
+        "n_rows_ref": 303,
+        "n_values_checked": 231,
+        "max_abs_diff": 0.0,
+        "worst_col": "",
+        "pass_le_1e12": true
+      },
+      "p1_tahoe_sw480_all_models.csv": {
+        "n_values_checked": 52,
+        "max_abs_diff": 0.0,
+        "pass_le_1e12": true
+      },
+      "p3_tahoe_levelB_strata_magnitude.csv": {
+        "n_rows_matched": 580,
+        "n_rows_ref": 860,
+        "n_values_checked": 14500,
+        "max_abs_diff": 0.0,
+        "worst_col": "",
+        "pass_le_1e12": true
+      },
+      "p3_tahoe_levelB_paired_deltas.csv": {
+        "n_rows_matched": 784,
+        "n_rows_ref": 784,
+        "n_values_checked": 2352,
+        "max_abs_diff": 0.0,
+        "worst_col": "",
+        "pass_le_1e12": true
+      }
+    },
+    "parity_r03_overall_max_diff": 0.0,
+    "task1_wall_sec": 368.0442064430099,
+    "task1_peak_rss_mb": 10300.71484375
+  },
+  "task2_checks": {
+    "unified_offset_sha256": "48ccfb8c76a0229171cbf17ec5e66ee9239e68070f4130a19a2e8547fe5f28b1",
+    "r_p_rebuilt_max_abs_diff": 5.8897852150963104e-08,
+    "parse_fallback_counts": {
+      "G1": 1,
+      "G2": 0,
+      "G3": 0,
+      "total": 1
+    },
+    "parse_fallback_units": [
+      {
+        "group": "G1",
+        "context": "Donor1|CD4 Naive",
+        "cell_type": "CD4 Naive",
+        "p_code": 61
+      }
+    ],
+    "parse_ct_ridge_acc_36": 36,
+    "parse_ct_centroid_acc_36": 36,
+    "parse_ct_loo_acc_72": 72,
+    "ct_proj_max_resid": 5.273559366969494e-16,
+    "ct_eq_proj_max_resid": 5.551115123125783e-16,
+    "ct_inferred_max_diff": 0.0,
+    "ct_eq_inferred_max_diff": 0.0,
+    "verify_r5_scale_max_diff": 5.442897904979135e-07,
+    "sec5_ct_proj_identity_max_diff": 1.734723475976807e-18,
+    "sec5_ct_eq_proj_identity_max_diff": 1.734723475976807e-18,
+    "r03_parity_9metric_levels_max_diff": 0.0,
+    "r03_parity_9metric_levels_n_cells": 900,
+    "r03_parity_9metric_deltas_max_diff": 0.0,
+    "r03_parity_9metric_deltas_n_cells": 623,
+    "r03_parity_sec5_5models_max_diff": 0.0,
+    "r03_parity_sec5_5models_n_cells": 95,
+    "r03_parity_hallmark_rankings_max_diff": 0.0,
+    "r03_parity_hallmark_rankings_n_cells": 2700,
+    "r03_parity_magnitude_recovery_max_diff": 1.7763568394002505e-14,
+    "r03_parity_magnitude_recovery_n_cells": 270,
+    "r03_parity_levelA_parse_max_diff": 0.0,
+    "r03_parity_levelA_parse_n_cells": 27,
+    "task2_wall_sec": 61.91539169597672,
+    "task2_peak_rss_mb": 10300.71484375
+  }
+}

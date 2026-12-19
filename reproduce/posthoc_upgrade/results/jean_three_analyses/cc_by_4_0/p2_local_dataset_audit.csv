@@ -1,0 +1,6 @@
+dataset,status,n_contexts,n_biological_groups,reason
+"GSE306429 (DeMeo et al., Science 2025)",INCLUDED_PRIMARY_PART_2A,140,10,Complete 3-fold zero-cell holdout + 54/54 Mean & 26/27 Cells trained fits; zero unified-estimator development contact
+"MIX-seq 24h drug screen (McFarland et al., Nat Commun 2020)",INCLUDED_SECONDARY_PART_2B,200,160,"Complete SHA-256-verified raw count matrix on local disk across 4 matched 24h experimental pools, 13 oncology drugs, 160 solid-tumor cell lines (0 CML lines); tests frozen model-free unified estimator in small-control-pool regime"
+AissaBenevolenskaya2021.h5ad (scPerturb v1.3),EXCLUDED_SINGLE_CONTEXT,1,1,Contains only 1 biological background (PC9_xenograft 72h); cross-context zero-cell holdout undefined
+GSE206741 (sci-Plex drug-combination matrix),EXCLUDED_SINGLE_CONTEXT,1,1,Contains only 1 cell line (A549 / sciPlex_theis); cross-cell-line holdout undefined
+"OP3 / GSE279945, sciPlex3, Feng iPSC, Zhu/Dann CD4 (dataset-readiness-20261006)",EXCLUDED_NO_LOCAL_TREATED_COUNTS,0,0,Only observation metadata or 1-donor control pilot downloaded locally during Oct 6 readiness audit; treated count matrices not present on disk

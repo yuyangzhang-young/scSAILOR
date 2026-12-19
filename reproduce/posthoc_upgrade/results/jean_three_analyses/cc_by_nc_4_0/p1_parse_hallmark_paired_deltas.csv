@@ -1,0 +1,217 @@
+scope,filter,bin,n_entries,contrast,delta_rho,ci95_lo,ci95_hi,ci95_excludes_0
+pooled_across_celltypes,all_evaluable,all,10701,replay:unified - Pooled+unified,0.18403111362881452,0.13139327666042597,0.2514799298898076,True
+pooled_across_celltypes,all_evaluable,all,10701,ir:unified - Pooled+unified,0.18870070838111222,0.13443892223224937,0.25752861124572474,True
+pooled_across_celltypes,all_evaluable,all,10701,ir:raw - Pooled+unified,0.21906790968327253,0.14324984352832298,0.32033145998877427,True
+pooled_across_celltypes,all_evaluable,all,10701,ir:raw - ir:unified,0.030367201302160307,-0.014335899809122392,0.07335182730252274,False
+pooled_across_celltypes,all_evaluable,all,10701,Pooled+unified - sIB,-0.21257357880570624,-0.3289609632983936,-0.13947502094394268,True
+pooled_across_celltypes,all_evaluable,all,10701,ir:unified - sIB,-0.023872870424594017,-0.08556571083212772,0.04567515425176429,False
+pooled_across_celltypes,all_evaluable,"mod_neg (-0.4, -0.2]",1859,replay:unified - Pooled+unified,0.1235082934518115,0.06831841592451054,0.1903716287993942,True
+pooled_across_celltypes,all_evaluable,"mod_neg (-0.4, -0.2]",1859,ir:unified - Pooled+unified,0.1282546796936254,0.07235250739766128,0.19594375039317888,True
+pooled_across_celltypes,all_evaluable,"mod_neg (-0.4, -0.2]",1859,ir:raw - Pooled+unified,0.16629684642056888,0.0852938352964346,0.26999220323995127,True
+pooled_across_celltypes,all_evaluable,"mod_neg (-0.4, -0.2]",1859,ir:raw - ir:unified,0.038042166726943494,-0.005068836535794209,0.08654675241119275,False
+pooled_across_celltypes,all_evaluable,"mod_neg (-0.4, -0.2]",1859,Pooled+unified - sIB,-0.1812517229945957,-0.31198933379238647,-0.07023714289497542,True
+pooled_across_celltypes,all_evaluable,"mod_neg (-0.4, -0.2]",1859,ir:unified - sIB,-0.0529970433009703,-0.13636143982576465,0.05149500760318724,False
+pooled_across_celltypes,all_evaluable,"near_zero (-0.2, +0.2)",4896,replay:unified - Pooled+unified,0.13698413797984876,0.07437651895260076,0.21457506361116388,True
+pooled_across_celltypes,all_evaluable,"near_zero (-0.2, +0.2)",4896,ir:unified - Pooled+unified,0.14111525162382987,0.07664258274092692,0.22024322738002033,True
+pooled_across_celltypes,all_evaluable,"near_zero (-0.2, +0.2)",4896,ir:raw - Pooled+unified,0.17704444475277797,0.08538233813041335,0.2946359809374358,True
+pooled_across_celltypes,all_evaluable,"near_zero (-0.2, +0.2)",4896,ir:raw - ir:unified,0.03592919312894809,-0.014099251708969682,0.08807804448230422,False
+pooled_across_celltypes,all_evaluable,"near_zero (-0.2, +0.2)",4896,Pooled+unified - sIB,-0.13489589114589107,-0.26601702934688615,-0.051546611588649816,True
+pooled_across_celltypes,all_evaluable,"near_zero (-0.2, +0.2)",4896,ir:unified - sIB,0.006219360477938807,-0.0619597241408409,0.07961324348593717,False
+pooled_across_celltypes,all_evaluable,strong_neg (<= -0.4),1408,replay:unified - Pooled+unified,0.12060924988836913,0.0779421435394992,0.17919320957960705,True
+pooled_across_celltypes,all_evaluable,strong_neg (<= -0.4),1408,ir:unified - Pooled+unified,0.124117493932835,0.0831960557067706,0.18160315695409812,True
+pooled_across_celltypes,all_evaluable,strong_neg (<= -0.4),1408,ir:raw - Pooled+unified,0.15533059703869345,0.0985866574166318,0.23166265551893114,True
+pooled_across_celltypes,all_evaluable,strong_neg (<= -0.4),1408,ir:raw - ir:unified,0.031213103105858453,0.00029757506195160076,0.06298135010803761,True
+pooled_across_celltypes,all_evaluable,strong_neg (<= -0.4),1408,Pooled+unified - sIB,-0.18344061241788506,-0.26843085335079364,-0.10531968075956734,True
+pooled_across_celltypes,all_evaluable,strong_neg (<= -0.4),1408,ir:unified - sIB,-0.059323118485050064,-0.11847535002406784,0.027181551434260084,False
+pooled_across_celltypes,all_evaluable,strong_pos (>= +0.4),976,replay:unified - Pooled+unified,0.48737499408605967,0.43031299387985156,0.5668962903378485,True
+pooled_across_celltypes,all_evaluable,strong_pos (>= +0.4),976,ir:unified - Pooled+unified,0.494230493436436,0.4364266172437365,0.5755762144131231,True
+pooled_across_celltypes,all_evaluable,strong_pos (>= +0.4),976,ir:raw - Pooled+unified,0.4923673179052278,0.42177217463463673,0.5817665124244503,True
+pooled_across_celltypes,all_evaluable,strong_pos (>= +0.4),976,ir:raw - ir:unified,-0.0018631755312082388,-0.06842138243643706,0.03852809145290328,False
+pooled_across_celltypes,all_evaluable,strong_pos (>= +0.4),976,Pooled+unified - sIB,-0.529620106669287,-0.6672335936786763,-0.4507991274748747,True
+pooled_across_celltypes,all_evaluable,strong_pos (>= +0.4),976,ir:unified - sIB,-0.035389613232851,-0.11267175060645732,0.010816791153846829,False
+pooled_across_celltypes,all_evaluable,"weak_pos [+0.2, +0.4]",1562,replay:unified - Pooled+unified,0.27115548770478337,0.21925030562281037,0.34792903838784534,True
+pooled_across_celltypes,all_evaluable,"weak_pos [+0.2, +0.4]",1562,ir:unified - Pooled+unified,0.27710253894632897,0.2251078210532196,0.35741556239751443,True
+pooled_across_celltypes,all_evaluable,"weak_pos [+0.2, +0.4]",1562,ir:raw - Pooled+unified,0.3002780279188729,0.22673402930276243,0.40324710820699056,True
+pooled_across_celltypes,all_evaluable,"weak_pos [+0.2, +0.4]",1562,ir:raw - ir:unified,0.023175488972543956,-0.030215756928334846,0.06231302780338311,False
+pooled_across_celltypes,all_evaluable,"weak_pos [+0.2, +0.4]",1562,Pooled+unified - sIB,-0.3214846506459824,-0.45898391594751514,-0.24046132152275584,True
+pooled_across_celltypes,all_evaluable,"weak_pos [+0.2, +0.4]",1562,ir:unified - sIB,-0.04438211169965345,-0.12652235794107483,0.026684842452560132,False
+pooled_across_celltypes,train_cross_ct_r>=0.4,all,5036,replay:unified - Pooled+unified,0.150363324236438,0.09948920453391517,0.22669498905607494,True
+pooled_across_celltypes,train_cross_ct_r>=0.4,all,5036,ir:unified - Pooled+unified,0.15495165466869198,0.10381037492862642,0.23272452877582023,True
+pooled_across_celltypes,train_cross_ct_r>=0.4,all,5036,ir:raw - Pooled+unified,0.18916478070072199,0.11772491286973229,0.30183864047957604,True
+pooled_across_celltypes,train_cross_ct_r>=0.4,all,5036,ir:raw - ir:unified,0.034213126032029986,-0.00890242600145829,0.08147066179938912,False
+pooled_across_celltypes,train_cross_ct_r>=0.4,all,5036,Pooled+unified - sIB,-0.17948189618165794,-0.3111539563132688,-0.09770443123884368,True
+pooled_across_celltypes,train_cross_ct_r>=0.4,all,5036,ir:unified - sIB,-0.024530241512965942,-0.09321977899928831,0.06680487351414775,False
+pooled_across_celltypes,train_cross_ct_r>=0.4,"mod_neg (-0.4, -0.2]",931,replay:unified - Pooled+unified,0.11372809968406099,0.05528234495721726,0.1905663685328391,True
+pooled_across_celltypes,train_cross_ct_r>=0.4,"mod_neg (-0.4, -0.2]",931,ir:unified - Pooled+unified,0.11625010924151634,0.056999474791088335,0.19191952545559096,True
+pooled_across_celltypes,train_cross_ct_r>=0.4,"mod_neg (-0.4, -0.2]",931,ir:raw - Pooled+unified,0.15963792741451166,0.08015506453650914,0.26672249769153555,True
+pooled_across_celltypes,train_cross_ct_r>=0.4,"mod_neg (-0.4, -0.2]",931,ir:raw - ir:unified,0.04338781817299532,0.000659966846277655,0.09647230924526365,True
+pooled_across_celltypes,train_cross_ct_r>=0.4,"mod_neg (-0.4, -0.2]",931,Pooled+unified - sIB,-0.16811879491793563,-0.30134342393935626,-0.062096893967775776,True
+pooled_across_celltypes,train_cross_ct_r>=0.4,"mod_neg (-0.4, -0.2]",931,ir:unified - sIB,-0.05186868567641929,-0.13224297064425614,0.05371329223674884,False
+pooled_across_celltypes,train_cross_ct_r>=0.4,"near_zero (-0.2, +0.2)",2465,replay:unified - Pooled+unified,0.11076278465730788,0.052599185492039145,0.19535923975822195,True
+pooled_across_celltypes,train_cross_ct_r>=0.4,"near_zero (-0.2, +0.2)",2465,ir:unified - Pooled+unified,0.11571021721123137,0.056811417605991316,0.2033622644718084,True
+pooled_across_celltypes,train_cross_ct_r>=0.4,"near_zero (-0.2, +0.2)",2465,ir:raw - Pooled+unified,0.1594975556334583,0.07471726249240687,0.2898683761784553,True
+pooled_across_celltypes,train_cross_ct_r>=0.4,"near_zero (-0.2, +0.2)",2465,ir:raw - ir:unified,0.04378733842222692,-0.006799245652752723,0.10159077673821666,False
+pooled_across_celltypes,train_cross_ct_r>=0.4,"near_zero (-0.2, +0.2)",2465,Pooled+unified - sIB,-0.12178780651397281,-0.26693793268797145,-0.030358108497444962,True
+pooled_across_celltypes,train_cross_ct_r>=0.4,"near_zero (-0.2, +0.2)",2465,ir:unified - sIB,-0.006077589302741437,-0.08132498140253656,0.09438945323090699,False
+pooled_across_celltypes,train_cross_ct_r>=0.4,strong_neg (<= -0.4),628,replay:unified - Pooled+unified,0.14457775504750017,0.0922937245683664,0.21855733270109634,True
+pooled_across_celltypes,train_cross_ct_r>=0.4,strong_neg (<= -0.4),628,ir:unified - Pooled+unified,0.14817730482539418,0.09749070664815976,0.22112168957396572,True
+pooled_across_celltypes,train_cross_ct_r>=0.4,strong_neg (<= -0.4),628,ir:raw - Pooled+unified,0.17570516443924086,0.11717837550061046,0.26562836892562985,True
+pooled_across_celltypes,train_cross_ct_r>=0.4,strong_neg (<= -0.4),628,ir:raw - ir:unified,0.027527859613846684,-0.0027219956284253444,0.06834746912078782,False
+pooled_across_celltypes,train_cross_ct_r>=0.4,strong_neg (<= -0.4),628,Pooled+unified - sIB,-0.16927679539144516,-0.2672249875512702,-0.08395522583625745,True
+pooled_across_celltypes,train_cross_ct_r>=0.4,strong_neg (<= -0.4),628,ir:unified - sIB,-0.021099490566050982,-0.09429991353435721,0.08113588783480713,False
+pooled_across_celltypes,train_cross_ct_r>=0.4,strong_pos (>= +0.4),352,replay:unified - Pooled+unified,0.43628018919212097,0.3664973932314844,0.5520131351307462,True
+pooled_across_celltypes,train_cross_ct_r>=0.4,strong_pos (>= +0.4),352,ir:unified - Pooled+unified,0.4383640507220053,0.36792143678594225,0.5562043558805848,True
+pooled_across_celltypes,train_cross_ct_r>=0.4,strong_pos (>= +0.4),352,ir:raw - Pooled+unified,0.431113354763923,0.35697115571756705,0.5422019559674259,True
+pooled_across_celltypes,train_cross_ct_r>=0.4,strong_pos (>= +0.4),352,ir:raw - ir:unified,-0.007250695958082309,-0.08211246588500465,0.03607578292979512,False
+pooled_across_celltypes,train_cross_ct_r>=0.4,strong_pos (>= +0.4),352,Pooled+unified - sIB,-0.4978796771410408,-0.6637435150475861,-0.3972801176587564,True
+pooled_across_celltypes,train_cross_ct_r>=0.4,strong_pos (>= +0.4),352,ir:unified - sIB,-0.05951562641903552,-0.14834262892843456,-0.0009094017187550306,True
+pooled_across_celltypes,train_cross_ct_r>=0.4,"weak_pos [+0.2, +0.4]",660,replay:unified - Pooled+unified,0.20295927136836228,0.15394054413152522,0.2972755809136801,True
+pooled_across_celltypes,train_cross_ct_r>=0.4,"weak_pos [+0.2, +0.4]",660,ir:unified - Pooled+unified,0.211397731056822,0.16336815056881088,0.3103114197171075,True
+pooled_across_celltypes,train_cross_ct_r>=0.4,"weak_pos [+0.2, +0.4]",660,ir:raw - Pooled+unified,0.22538591879500963,0.16668310571651568,0.3391641177429211,True
+pooled_across_celltypes,train_cross_ct_r>=0.4,"weak_pos [+0.2, +0.4]",660,ir:raw - ir:unified,0.013988187738187649,-0.04055839650347765,0.053813572095758606,False
+pooled_across_celltypes,train_cross_ct_r>=0.4,"weak_pos [+0.2, +0.4]",660,Pooled+unified - sIB,-0.25088759725123355,-0.4153925350424936,-0.15738702531653934,True
+pooled_across_celltypes,train_cross_ct_r>=0.4,"weak_pos [+0.2, +0.4]",660,ir:unified - sIB,-0.03948986619441154,-0.13191276287718787,0.07460446082358753,False
+pooled_across_celltypes,train_split_ctrl_r>=0.6,all,8374,replay:unified - Pooled+unified,0.2067554214885239,0.1528084593217206,0.2718166474106373,True
+pooled_across_celltypes,train_split_ctrl_r>=0.6,all,8374,ir:unified - Pooled+unified,0.21066374348258768,0.15687431513131128,0.27672927342982195,True
+pooled_across_celltypes,train_split_ctrl_r>=0.6,all,8374,ir:raw - Pooled+unified,0.24017828859302454,0.1641084445957701,0.3371502098005461,True
+pooled_across_celltypes,train_split_ctrl_r>=0.6,all,8374,ir:raw - ir:unified,0.029514545110436857,-0.013467870410629385,0.07114728634697544,False
+pooled_across_celltypes,train_split_ctrl_r>=0.6,all,8374,Pooled+unified - sIB,-0.2117105587669236,-0.3331077452633798,-0.13325587499506583,True
+pooled_across_celltypes,train_split_ctrl_r>=0.6,all,8374,ir:unified - sIB,-0.0010468152843359224,-0.06859633077973834,0.07895748493565977,False
+pooled_across_celltypes,train_split_ctrl_r>=0.6,"mod_neg (-0.4, -0.2]",1539,replay:unified - Pooled+unified,0.13510486336997057,0.07835137414176996,0.19922464295815667,True
+pooled_across_celltypes,train_split_ctrl_r>=0.6,"mod_neg (-0.4, -0.2]",1539,ir:unified - Pooled+unified,0.1387393578914047,0.08213125446458615,0.202413352625793,True
+pooled_across_celltypes,train_split_ctrl_r>=0.6,"mod_neg (-0.4, -0.2]",1539,ir:raw - Pooled+unified,0.17793442208646892,0.09807398857955088,0.27769541344297216,True
+pooled_across_celltypes,train_split_ctrl_r>=0.6,"mod_neg (-0.4, -0.2]",1539,ir:raw - ir:unified,0.039195064195064216,-0.0031219258143644606,0.0897414510968043,False
+pooled_across_celltypes,train_split_ctrl_r>=0.6,"mod_neg (-0.4, -0.2]",1539,Pooled+unified - sIB,-0.17696512930431063,-0.3077501578341111,-0.06395142310142432,True
+pooled_across_celltypes,train_split_ctrl_r>=0.6,"mod_neg (-0.4, -0.2]",1539,ir:unified - sIB,-0.03822577141290592,-0.1263255252548438,0.07283066503642935,False
+pooled_across_celltypes,train_split_ctrl_r>=0.6,"near_zero (-0.2, +0.2)",3696,replay:unified - Pooled+unified,0.1608962248369718,0.09463981532418113,0.2363287336016271,True
+pooled_across_celltypes,train_split_ctrl_r>=0.6,"near_zero (-0.2, +0.2)",3696,ir:unified - Pooled+unified,0.16406867317987456,0.09788373689674935,0.24040679351650868,True
+pooled_across_celltypes,train_split_ctrl_r>=0.6,"near_zero (-0.2, +0.2)",3696,ir:raw - Pooled+unified,0.20030883693627194,0.10720116994234291,0.3132477612068379,True
+pooled_across_celltypes,train_split_ctrl_r>=0.6,"near_zero (-0.2, +0.2)",3696,ir:raw - ir:unified,0.03624016375639738,-0.014247872578516733,0.08519604553583476,False
+pooled_across_celltypes,train_split_ctrl_r>=0.6,"near_zero (-0.2, +0.2)",3696,Pooled+unified - sIB,-0.13413792196259744,-0.2703695125113934,-0.04250643722546386,True
+pooled_across_celltypes,train_split_ctrl_r>=0.6,"near_zero (-0.2, +0.2)",3696,ir:unified - sIB,0.02993075121727711,-0.04580950415250708,0.11453048257942995,False
+pooled_across_celltypes,train_split_ctrl_r>=0.6,strong_neg (<= -0.4),1320,replay:unified - Pooled+unified,0.12471938625347709,0.08135156962178731,0.18393767361888677,True
+pooled_across_celltypes,train_split_ctrl_r>=0.6,strong_neg (<= -0.4),1320,ir:unified - Pooled+unified,0.12847428665610486,0.08647064639099797,0.18700841449004357,True
+pooled_across_celltypes,train_split_ctrl_r>=0.6,strong_neg (<= -0.4),1320,ir:raw - Pooled+unified,0.15903705091205075,0.10362091363367465,0.23584201363441615,True
+pooled_across_celltypes,train_split_ctrl_r>=0.6,strong_neg (<= -0.4),1320,ir:raw - ir:unified,0.030562764255945896,0.0018734778245544862,0.06283100206272571,True
+pooled_across_celltypes,train_split_ctrl_r>=0.6,strong_neg (<= -0.4),1320,Pooled+unified - sIB,-0.17996344564526354,-0.26173693213862037,-0.10244968519717165,True
+pooled_across_celltypes,train_split_ctrl_r>=0.6,strong_neg (<= -0.4),1320,ir:unified - sIB,-0.05148915898915868,-0.10838081506026005,0.03424254514282338,False
+pooled_across_celltypes,train_split_ctrl_r>=0.6,strong_pos (>= +0.4),735,replay:unified - Pooled+unified,0.5666183476387557,0.5159796030014295,0.6480703199822904,True
+pooled_across_celltypes,train_split_ctrl_r>=0.6,strong_pos (>= +0.4),735,ir:unified - Pooled+unified,0.5727651260304323,0.5209614837955959,0.6562673028606304,True
+pooled_across_celltypes,train_split_ctrl_r>=0.6,strong_pos (>= +0.4),735,ir:raw - Pooled+unified,0.5700667246585616,0.49374568349714,0.6700410569649593,True
+pooled_across_celltypes,train_split_ctrl_r>=0.6,strong_pos (>= +0.4),735,ir:raw - ir:unified,-0.002698401371870718,-0.06611616452034841,0.038840637474611306,False
+pooled_across_celltypes,train_split_ctrl_r>=0.6,strong_pos (>= +0.4),735,Pooled+unified - sIB,-0.5690233349417023,-0.7056377395435207,-0.4964938029834726,True
+pooled_across_celltypes,train_split_ctrl_r>=0.6,strong_pos (>= +0.4),735,ir:unified - sIB,0.0037417910887299066,-0.0707808304860627,0.04149518476021266,False
+pooled_across_celltypes,train_split_ctrl_r>=0.6,"weak_pos [+0.2, +0.4]",1084,replay:unified - Pooled+unified,0.32073523288929195,0.2653816665754413,0.40461596246210935,True
+pooled_across_celltypes,train_split_ctrl_r>=0.6,"weak_pos [+0.2, +0.4]",1084,ir:unified - Pooled+unified,0.32621040040320487,0.2674892510483556,0.4140936968668193,True
+pooled_across_celltypes,train_split_ctrl_r>=0.6,"weak_pos [+0.2, +0.4]",1084,ir:raw - Pooled+unified,0.3396148541904999,0.2603662886260714,0.4471080825098445,True
+pooled_across_celltypes,train_split_ctrl_r>=0.6,"weak_pos [+0.2, +0.4]",1084,ir:raw - ir:unified,0.013404453787295045,-0.040686635790715034,0.049133867603824724,False
+pooled_across_celltypes,train_split_ctrl_r>=0.6,"weak_pos [+0.2, +0.4]",1084,Pooled+unified - sIB,-0.32191626024651854,-0.4839356001492063,-0.2252485270865361,True
+pooled_across_celltypes,train_split_ctrl_r>=0.6,"weak_pos [+0.2, +0.4]",1084,ir:unified - sIB,0.004294140156686305,-0.09067315871639148,0.08865763143587059,False
+within_celltype_4donor,all_evaluable,all,19066,replay:unified - Pooled+unified,-0.02689954194202525,-0.14719317108989724,0.0979589418433429,False
+within_celltype_4donor,all_evaluable,all,19066,ir:unified - Pooled+unified,-0.0278034196999888,-0.14918509194183083,0.09671783395689824,False
+within_celltype_4donor,all_evaluable,all,19066,ir:raw - Pooled+unified,0.04171124864505793,-0.08573182434506213,0.1673570074322732,False
+within_celltype_4donor,all_evaluable,all,19066,ir:raw - ir:unified,0.06951466834504673,-0.021986516881948623,0.13382320088892116,False
+within_celltype_4donor,all_evaluable,all,19066,Pooled+unified - sIB,0.05912094828490423,-0.03768239103319954,0.13060625662901956,False
+within_celltype_4donor,all_evaluable,all,19066,ir:unified - sIB,0.03131752858491543,-0.025221550093049147,0.0739847644245528,False
+within_celltype_4donor,all_evaluable,"mod_neg (-0.4, -0.2]",3398,replay:unified - Pooled+unified,-0.014312340592505551,-0.14847868026943958,0.12122926340112877,False
+within_celltype_4donor,all_evaluable,"mod_neg (-0.4, -0.2]",3398,ir:unified - Pooled+unified,-0.012772218952324985,-0.15135564493274925,0.11900246332265169,False
+within_celltype_4donor,all_evaluable,"mod_neg (-0.4, -0.2]",3398,ir:raw - Pooled+unified,0.05695507161075104,-0.08508654328254088,0.1949223944368145,False
+within_celltype_4donor,all_evaluable,"mod_neg (-0.4, -0.2]",3398,ir:raw - ir:unified,0.06972729056307603,-0.025901501963401068,0.15089226264192387,False
+within_celltype_4donor,all_evaluable,"mod_neg (-0.4, -0.2]",3398,Pooled+unified - sIB,-0.014302530900529728,-0.06834575894316919,0.046694133804198554,False
+within_celltype_4donor,all_evaluable,"mod_neg (-0.4, -0.2]",3398,ir:unified - sIB,-0.027074749852854713,-0.12859416214330865,0.12780339197349153,False
+within_celltype_4donor,all_evaluable,"near_zero (-0.2, +0.2)",5752,replay:unified - Pooled+unified,-0.03388386648122411,-0.17003489929428753,0.11393782516870085,False
+within_celltype_4donor,all_evaluable,"near_zero (-0.2, +0.2)",5752,ir:unified - Pooled+unified,-0.039707927677329745,-0.1731191727193118,0.11267578426827358,False
+within_celltype_4donor,all_evaluable,"near_zero (-0.2, +0.2)",5752,ir:raw - Pooled+unified,0.038815484469170033,-0.11654786740843748,0.19536972647195186,False
+within_celltype_4donor,all_evaluable,"near_zero (-0.2, +0.2)",5752,ir:raw - ir:unified,0.07852341214649977,-0.026799295502205108,0.15323536298711044,False
+within_celltype_4donor,all_evaluable,"near_zero (-0.2, +0.2)",5752,Pooled+unified - sIB,0.0925243393602227,-0.07449389584299138,0.200975506104157,False
+within_celltype_4donor,all_evaluable,"near_zero (-0.2, +0.2)",5752,ir:unified - sIB,0.052816411682892944,-0.002489955184670059,0.10100441714315163,False
+within_celltype_4donor,all_evaluable,strong_neg (<= -0.4),5415,replay:unified - Pooled+unified,-0.00891966759002781,-0.11941520467836206,0.10736739509592702,False
+within_celltype_4donor,all_evaluable,strong_neg (<= -0.4),5415,ir:unified - Pooled+unified,-0.008618036318867511,-0.11998221675045259,0.10218668992168568,False
+within_celltype_4donor,all_evaluable,strong_neg (<= -0.4),5415,ir:raw - Pooled+unified,0.05706371191135759,-0.05023921890496131,0.15015269655620558,False
+within_celltype_4donor,all_evaluable,strong_neg (<= -0.4),5415,ir:raw - ir:unified,0.0656817482302251,-0.010388837591053815,0.1314404432132971,False
+within_celltype_4donor,all_evaluable,strong_neg (<= -0.4),5415,Pooled+unified - sIB,-0.0015881809787629542,-0.05208679593721164,0.04596286036729387,False
+within_celltype_4donor,all_evaluable,strong_neg (<= -0.4),5415,ir:unified - sIB,-0.010206217297630465,-0.11126377346875928,0.1004801477377653,False
+within_celltype_4donor,all_evaluable,strong_pos (>= +0.4),2344,replay:unified - Pooled+unified,-0.05146473265073979,-0.1477088863607635,0.06251086303880657,False
+within_celltype_4donor,all_evaluable,strong_pos (>= +0.4),2344,ir:unified - Pooled+unified,-0.0513794084186578,-0.15223079078175186,0.06597498735937296,False
+within_celltype_4donor,all_evaluable,strong_pos (>= +0.4),2344,ir:raw - Pooled+unified,-0.0037400455062573945,-0.13561615156111742,0.12753962764734922,False
+within_celltype_4donor,all_evaluable,strong_pos (>= +0.4),2344,ir:raw - ir:unified,0.0476393629124004,-0.056444001304282905,0.10295948679054474,False
+within_celltype_4donor,all_evaluable,strong_pos (>= +0.4),2344,Pooled+unified - sIB,0.15930034129692924,-0.0388888888888888,0.2704778156996587,False
+within_celltype_4donor,all_evaluable,strong_pos (>= +0.4),2344,ir:unified - sIB,0.10792093287827145,0.013811465048666446,0.19708317532549613,True
+within_celltype_4donor,all_evaluable,"weak_pos [+0.2, +0.4]",2157,replay:unified - Pooled+unified,-0.04654612888270753,-0.16967023815656168,0.09414825117189513,False
+within_celltype_4donor,all_evaluable,"weak_pos [+0.2, +0.4]",2157,ir:unified - Pooled+unified,-0.04228094575799727,-0.16180051168461002,0.09181918570494163,False
+within_celltype_4donor,all_evaluable,"weak_pos [+0.2, +0.4]",2157,ir:raw - Pooled+unified,0.03626951012208305,-0.11403011727536524,0.1873890348391969,False
+within_celltype_4donor,all_evaluable,"weak_pos [+0.2, +0.4]",2157,ir:raw - ir:unified,0.07855045588008032,-0.016639192287198425,0.1402895825821182,False
+within_celltype_4donor,all_evaluable,"weak_pos [+0.2, +0.4]",2157,Pooled+unified - sIB,0.12925359295317604,-0.13200175140369855,0.2870344614433623,False
+within_celltype_4donor,all_evaluable,"weak_pos [+0.2, +0.4]",2157,ir:unified - sIB,0.08697264719517876,-0.056105091867962344,0.19630734884390746,False
+within_celltype_4donor,train_cross_ct_r>=0.4,all,8860,replay:unified - Pooled+unified,-0.034977426636568124,-0.1543683396090144,0.10156508653122638,False
+within_celltype_4donor,train_cross_ct_r>=0.4,all,8860,ir:unified - Pooled+unified,-0.03658389766741857,-0.15614915140874647,0.09954915976924981,False
+within_celltype_4donor,train_cross_ct_r>=0.4,all,8860,ir:raw - Pooled+unified,0.041459744168548446,-0.10168213360086875,0.18215301814229581,False
+within_celltype_4donor,train_cross_ct_r>=0.4,all,8860,ir:raw - ir:unified,0.07804364183596701,-0.015063602541593456,0.1442981356073908,False
+within_celltype_4donor,train_cross_ct_r>=0.4,all,8860,Pooled+unified - sIB,0.06972911963882564,-0.03458239277652362,0.1448212942061712,False
+within_celltype_4donor,train_cross_ct_r>=0.4,all,8860,ir:unified - sIB,0.03314522197140707,-0.031180607808711732,0.08312902349301907,False
+within_celltype_4donor,train_cross_ct_r>=0.4,"mod_neg (-0.4, -0.2]",1590,replay:unified - Pooled+unified,-0.03651991614255755,-0.1698346144887024,0.11698346144887022,False
+within_celltype_4donor,train_cross_ct_r>=0.4,"mod_neg (-0.4, -0.2]",1590,ir:unified - Pooled+unified,-0.03582809224318635,-0.1747961798276264,0.11467563475425113,False
+within_celltype_4donor,train_cross_ct_r>=0.4,"mod_neg (-0.4, -0.2]",1590,ir:raw - Pooled+unified,0.04174004192872145,-0.12485499650593958,0.18601677148846962,False
+within_celltype_4donor,train_cross_ct_r>=0.4,"mod_neg (-0.4, -0.2]",1590,ir:raw - ir:unified,0.0775681341719078,-0.019125902632192073,0.15441416259026344,False
+within_celltype_4donor,train_cross_ct_r>=0.4,"mod_neg (-0.4, -0.2]",1590,Pooled+unified - sIB,-0.012704402515723537,-0.06135569531795948,0.03872117400419303,False
+within_celltype_4donor,train_cross_ct_r>=0.4,"mod_neg (-0.4, -0.2]",1590,ir:unified - sIB,-0.04853249475890989,-0.1873560930904336,0.13063941299790333,False
+within_celltype_4donor,train_cross_ct_r>=0.4,"near_zero (-0.2, +0.2)",2635,replay:unified - Pooled+unified,-0.0506514864010124,-0.20157389837655448,0.11712839974699556,False
+within_celltype_4donor,train_cross_ct_r>=0.4,"near_zero (-0.2, +0.2)",2635,ir:unified - Pooled+unified,-0.05735610373181569,-0.20555374653025812,0.11924942019818668,False
+within_celltype_4donor,train_cross_ct_r>=0.4,"near_zero (-0.2, +0.2)",2635,ir:raw - Pooled+unified,0.03224541429474982,-0.14713859020310632,0.21948882563778177,False
+within_celltype_4donor,train_cross_ct_r>=0.4,"near_zero (-0.2, +0.2)",2635,ir:raw - ir:unified,0.08960151802656552,-0.018317871951648097,0.17256588656968128,False
+within_celltype_4donor,train_cross_ct_r>=0.4,"near_zero (-0.2, +0.2)",2635,Pooled+unified - sIB,0.12151802656546525,-0.07902876101598912,0.23597090449082858,False
+within_celltype_4donor,train_cross_ct_r>=0.4,"near_zero (-0.2, +0.2)",2635,ir:unified - sIB,0.06416192283364955,-0.007030360531309337,0.11321948134092343,False
+within_celltype_4donor,train_cross_ct_r>=0.4,strong_neg (<= -0.4),2661,replay:unified - Pooled+unified,0.014418138544406683,-0.0939318969476804,0.11906133867802332,False
+within_celltype_4donor,train_cross_ct_r>=0.4,strong_neg (<= -0.4),2661,ir:unified - Pooled+unified,0.013077790304396653,-0.09077137840432112,0.11289441451974283,False
+within_celltype_4donor,train_cross_ct_r>=0.4,strong_neg (<= -0.4),2661,ir:raw - Pooled+unified,0.07469622948766094,-0.03655058666332627,0.16726923183988154,False
+within_celltype_4donor,train_cross_ct_r>=0.4,strong_neg (<= -0.4),2661,ir:raw - ir:unified,0.06161843918326429,-0.011509394218667389,0.12509916906760202,False
+within_celltype_4donor,train_cross_ct_r>=0.4,strong_neg (<= -0.4),2661,Pooled+unified - sIB,-0.008718526869597842,-0.04870349492671927,0.03156708004509584,False
+within_celltype_4donor,train_cross_ct_r>=0.4,strong_neg (<= -0.4),2661,ir:unified - sIB,0.00435926343479881,-0.09352464264339486,0.11162832129386033,False
+within_celltype_4donor,train_cross_ct_r>=0.4,strong_pos (>= +0.4),998,replay:unified - Pooled+unified,-0.0786239144956578,-0.20296333407555853,0.0649990902506278,False
+within_celltype_4donor,train_cross_ct_r>=0.4,strong_pos (>= +0.4),998,ir:unified - Pooled+unified,-0.07682030728122899,-0.21030730589167076,0.07151339716469983,False
+within_celltype_4donor,train_cross_ct_r>=0.4,strong_pos (>= +0.4),998,ir:raw - Pooled+unified,-0.010921843687374602,-0.14254527573665854,0.14807392562903593,False
+within_celltype_4donor,train_cross_ct_r>=0.4,strong_pos (>= +0.4),998,ir:raw - ir:unified,0.06589846359385439,-0.050623469160543416,0.13074296741631405,False
+within_celltype_4donor,train_cross_ct_r>=0.4,strong_pos (>= +0.4),998,Pooled+unified - sIB,0.18416833667334634,-0.014033066132264526,0.3046092184368737,False
+within_celltype_4donor,train_cross_ct_r>=0.4,strong_pos (>= +0.4),998,ir:unified - sIB,0.10734802939211735,0.017876493728197163,0.19128627625621614,True
+within_celltype_4donor,train_cross_ct_r>=0.4,"weak_pos [+0.2, +0.4]",976,replay:unified - Pooled+unified,-0.08019125683060101,-0.20628984517304166,0.09255464480874316,False
+within_celltype_4donor,train_cross_ct_r>=0.4,"weak_pos [+0.2, +0.4]",976,ir:unified - Pooled+unified,-0.07599043715846987,-0.20624620522161508,0.09471520188220996,False
+within_celltype_4donor,train_cross_ct_r>=0.4,"weak_pos [+0.2, +0.4]",976,ir:raw - Pooled+unified,0.028825136612021907,-0.14686171827565267,0.2169645567698844,False
+within_celltype_4donor,train_cross_ct_r>=0.4,"weak_pos [+0.2, +0.4]",976,ir:raw - ir:unified,0.10481557377049178,-0.0037583485124468635,0.1650956284153006,False
+within_celltype_4donor,train_cross_ct_r>=0.4,"weak_pos [+0.2, +0.4]",976,Pooled+unified - sIB,0.16106557377049158,-0.1409836065573771,0.39072176684881554,False
+within_celltype_4donor,train_cross_ct_r>=0.4,"weak_pos [+0.2, +0.4]",976,ir:unified - sIB,0.08507513661202169,-0.07351320090049597,0.23347184274438348,False
+within_celltype_4donor,train_split_ctrl_r>=0.6,all,15012,replay:unified - Pooled+unified,-0.018212096989074764,-0.1412800376982366,0.10590465898885768,False
+within_celltype_4donor,train_split_ctrl_r>=0.6,all,15012,ir:unified - Pooled+unified,-0.01986188826716316,-0.1436011684479581,0.1036732958656676,False
+within_celltype_4donor,train_split_ctrl_r>=0.6,all,15012,ir:raw - Pooled+unified,0.046842525979217134,-0.07230664317023734,0.17539260244733162,False
+within_celltype_4donor,train_split_ctrl_r>=0.6,all,15012,ir:raw - ir:unified,0.0667044142463803,-0.010125233146815883,0.12847857516456024,False
+within_celltype_4donor,train_split_ctrl_r>=0.6,all,15012,Pooled+unified - sIB,0.04999999999999914,-0.04032329691802128,0.12067457145394832,False
+within_celltype_4donor,train_split_ctrl_r>=0.6,all,15012,ir:unified - sIB,0.03013811173283598,-0.026944247071478647,0.07546555348313957,False
+within_celltype_4donor,train_split_ctrl_r>=0.6,"mod_neg (-0.4, -0.2]",2752,replay:unified - Pooled+unified,-0.011361434108527288,-0.1505652454780363,0.1284459786821706,False
+within_celltype_4donor,train_split_ctrl_r>=0.6,"mod_neg (-0.4, -0.2]",2752,ir:unified - Pooled+unified,-0.012839147286821798,-0.1562518505060294,0.12259770671834591,False
+within_celltype_4donor,train_split_ctrl_r>=0.6,"mod_neg (-0.4, -0.2]",2752,ir:raw - Pooled+unified,0.05876937984496103,-0.08147609819121447,0.2057762704565027,False
+within_celltype_4donor,train_split_ctrl_r>=0.6,"mod_neg (-0.4, -0.2]",2752,ir:raw - ir:unified,0.07160852713178283,-0.014914405684754254,0.14372342000430666,False
+within_celltype_4donor,train_split_ctrl_r>=0.6,"mod_neg (-0.4, -0.2]",2752,Pooled+unified - sIB,-0.01686046511627902,-0.07089793281653678,0.05509086752435066,False
+within_celltype_4donor,train_split_ctrl_r>=0.6,"mod_neg (-0.4, -0.2]",2752,ir:unified - sIB,-0.029699612403100817,-0.13467501749569302,0.12961987241602055,False
+within_celltype_4donor,train_split_ctrl_r>=0.6,"near_zero (-0.2, +0.2)",4365,replay:unified - Pooled+unified,-0.020840015273005087,-0.16895222943447472,0.12908234695176318,False
+within_celltype_4donor,train_split_ctrl_r>=0.6,"near_zero (-0.2, +0.2)",4365,ir:unified - Pooled+unified,-0.028690339824360513,-0.1747092823151232,0.12615862712655385,False
+within_celltype_4donor,train_split_ctrl_r>=0.6,"near_zero (-0.2, +0.2)",4365,ir:raw - Pooled+unified,0.04015273004963717,-0.11399219379746271,0.20597344194136863,False
+within_celltype_4donor,train_split_ctrl_r>=0.6,"near_zero (-0.2, +0.2)",4365,ir:raw - ir:unified,0.06884306987399769,-0.016293326545331003,0.1392321072504347,False
+within_celltype_4donor,train_split_ctrl_r>=0.6,"near_zero (-0.2, +0.2)",4365,Pooled+unified - sIB,0.08219931271477676,-0.09154257350133688,0.19468499427262276,False
+within_celltype_4donor,train_split_ctrl_r>=0.6,"near_zero (-0.2, +0.2)",4365,ir:unified - sIB,0.053508972890416256,-0.003699461202324967,0.10574858936829157,False
+within_celltype_4donor,train_split_ctrl_r>=0.6,strong_neg (<= -0.4),4618,replay:unified - Pooled+unified,-0.004222607189259431,-0.10906597372599922,0.09990371462720656,False
+within_celltype_4donor,train_split_ctrl_r>=0.6,strong_neg (<= -0.4),4618,ir:unified - Pooled+unified,-0.0028295077234013755,-0.10783147265932023,0.09452063583722281,False
+within_celltype_4donor,train_split_ctrl_r>=0.6,strong_neg (<= -0.4),4618,ir:raw - Pooled+unified,0.06331745344304934,-0.038095696389329414,0.15899138636254298,False
+within_celltype_4donor,train_split_ctrl_r>=0.6,strong_neg (<= -0.4),4618,ir:raw - ir:unified,0.06614696116645072,-0.0030486562141779114,0.12966175201397281,False
+within_celltype_4donor,train_split_ctrl_r>=0.6,strong_neg (<= -0.4),4618,Pooled+unified - sIB,-0.007925508878302595,-0.055010990363700364,0.039170396034839516,False
+within_celltype_4donor,train_split_ctrl_r>=0.6,strong_neg (<= -0.4),4618,ir:unified - sIB,-0.01075501660170397,-0.12060048842692851,0.09820027910110174,False
+within_celltype_4donor,train_split_ctrl_r>=0.6,strong_pos (>= +0.4),1734,replay:unified - Pooled+unified,-0.04826989619377156,-0.14834873308963223,0.07935623050963293,False
+within_celltype_4donor,train_split_ctrl_r>=0.6,strong_pos (>= +0.4),1734,ir:unified - Pooled+unified,-0.04865436370626673,-0.1540491904822931,0.07253620402409335,False
+within_celltype_4donor,train_split_ctrl_r>=0.6,strong_pos (>= +0.4),1734,ir:raw - Pooled+unified,-0.0006728181468665037,-0.1267247639796658,0.14038297236105757,False
+within_celltype_4donor,train_split_ctrl_r>=0.6,strong_pos (>= +0.4),1734,ir:raw - ir:unified,0.04798154555940023,-0.03368362595582902,0.11549083685761885,False
+within_celltype_4donor,train_split_ctrl_r>=0.6,strong_pos (>= +0.4),1734,Pooled+unified - sIB,0.16366782006920427,-0.01973920287069066,0.2615660643342304,False
+within_celltype_4donor,train_split_ctrl_r>=0.6,strong_pos (>= +0.4),1734,ir:unified - sIB,0.11501345636293753,0.01762142765602963,0.18802810884702464,True
+within_celltype_4donor,train_split_ctrl_r>=0.6,"weak_pos [+0.2, +0.4]",1543,replay:unified - Pooled+unified,-0.031086627781378173,-0.15002640359088837,0.10479825256234851,False
+within_celltype_4donor,train_split_ctrl_r>=0.6,"weak_pos [+0.2, +0.4]",1543,ir:unified - Pooled+unified,-0.026031540289479252,-0.1427548611476026,0.10825803030570003,False
+within_celltype_4donor,train_split_ctrl_r>=0.6,"weak_pos [+0.2, +0.4]",1543,ir:raw - Pooled+unified,0.04858500756102842,-0.09208897760851992,0.21975546674347704,False
+within_celltype_4donor,train_split_ctrl_r>=0.6,"weak_pos [+0.2, +0.4]",1543,ir:raw - ir:unified,0.07461654785050767,-0.0014912028035811936,0.13368060056167635,False
+within_celltype_4donor,train_split_ctrl_r>=0.6,"weak_pos [+0.2, +0.4]",1543,Pooled+unified - sIB,0.12378483473752415,-0.15311256475152182,0.2794844098797435,False
+within_celltype_4donor,train_split_ctrl_r>=0.6,"weak_pos [+0.2, +0.4]",1543,ir:unified - sIB,0.0977532944480449,-0.059096037061040295,0.21624540937567505,False

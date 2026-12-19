@@ -25,9 +25,13 @@ Use the **processed supporting data** directory containing `Source_Data/`, `Supp
 
 **Assay conventions.** The primary comparison retains all three original seeds (31002, 31003, 31004), including low-amplitude fits. Retries belong to the sensitivity analysis. Parse PBMC includes G1–G3 for Summary and DeepSets and G1 alone for Attention, State and CPA. The two genetic screens each contribute two selected folds. An unavailable combination has no score.
 
-## Post-hoc upgrade diagnostics
+## Post-hoc upgrade diagnostics & follow-up verification
 
-[`posthoc_upgrade/README.md`](posthoc_upgrade/README.md) documents `python -m reproduce.posthoc_upgrade.positive_pull` (the positive-only pull-subtraction diagnostic on the 21 dual-criterion Hallmark programs) and points to the unified five-scalar offset suite in `scsailor.resolution.unified_offset`. Full multi-screen post-hoc driver scripts will be wired into the manifest once the control-size sweep and corresponding Zenodo archives are finalised.
+[`posthoc_upgrade/README.md`](posthoc_upgrade/README.md) documents:
+
+- `python -m reproduce.posthoc_upgrade.verify_frozen_estimator` — automated verification of the frozen five-scalar estimator (`scsailor.resolution.unified_offset`, release `v0.2.0`), bundled SHA-256 manifests, `CHECKS.json` invariants, and optional live re-execution against Zenodo Record 2 (`GSE306429` and `MIX-seq` 24h);
+- `python -m reproduce.posthoc_upgrade.positive_pull` — the positive-only pull-subtraction diagnostic on the 21 dual-criterion Hallmark programs;
+- licence-partitioned result tables, point-level plotting source CSVs, and path-scrubbed public analysis scripts in `reproduce/posthoc_upgrade/results/` and `reproduce/posthoc_upgrade/scripts/`.
 
 ## November archive
 

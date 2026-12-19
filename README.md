@@ -56,7 +56,7 @@ The December 2026 manuscript *Tracing how single-cell perturbation models use an
 | Goal | Start here |
 |---|---|
 | Recalculate selected panel summaries from processed data | [December figure checks](reproduce/README.md#december-figure-checks) for Figs. 1–6 and Supplementary Fig. 3b |
-| Run the post-hoc upgrade diagnostics | [Post-hoc upgrade guide](reproduce/posthoc_upgrade/README.md) for positive-only pull gating and the unified offset estimator |
+| Verify the frozen five-scalar estimator & follow-up tables | [Frozen estimator specification](docs/unified_offset.md) (`v0.2.0`) and [post-hoc upgrade bundle](reproduce/posthoc_upgrade/README.md) (`verify_frozen_estimator.py`, `positive_pull.py`, licence-partitioned result & plot source tables, and cleaned public scripts) |
 | Rebuild the earlier analysis tables from saved scores and predictions | [November archive](reproduce/README.md#november-archive) with the original commands, record identifiers and checksums |
 | Find source datasets and attribution | [Data sources and licences](docs/data_sources.md) |
 

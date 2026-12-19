@@ -1,0 +1,18 @@
+{
+  "gse306429_upstream_80_sha256_verified": true,
+  "gse306429_10_identities_partition_verified": [
+    "A375",
+    "A549",
+    "CD34+",
+    "CD8+",
+    "HA1E",
+    "HBEC",
+    "HEK293T",
+    "HepG2",
+    "PAD",
+    "PC3"
+  ],
+  "mixseq_sha256_verified": "94a7240047b9ce6822dc2aa1e7a66c1fd8b00be842e5a95fc72cbeb6f2834d2c",
+  "part2_wall_sec": 141.64496884099208,
+  "part2_peak_rss_mb": 13739.4921875
+}

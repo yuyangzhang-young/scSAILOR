@@ -1,0 +1,105 @@
+{
+  "run_id": "ctrl-size-long-20261218-r01",
+  "checked_utc": "2026-12-18T02:50:19Z",
+  "all_passed": true,
+  "phases": {
+    "built": {
+      "python": "scsailor-archive/semi-f1-ia-v2-20260926/local5090-venv/bin/python",
+      "torch": "2.8.0+cu128",
+      "parity_20step_vs_nc_train": {
+        "natural_m256": {
+          "n_tensors": 32,
+          "loss_abs_diff": 0.0,
+          "max_weight_abs_diff": 0.0
+        },
+        "input-relative_m256": {
+          "n_tensors": 32,
+          "loss_abs_diff": 0.0,
+          "max_weight_abs_diff": 0.0
+        }
+      },
+      "cli_local_4cond": {
+        "natural_m256": {
+          "wall_s": 58.94358940600068,
+          "anchor_diff_10_vs_20": 0.0,
+          "max_pred_shift_10_to_20": 0.0006248354911804199
+        },
+        "input-relative_m256": {
+          "wall_s": 52.76305969399982,
+          "anchor_diff_10_vs_20": 0.0,
+          "max_pred_shift_10_to_20": 0.0006565451622009277
+        },
+        "natural_full": {
+          "wall_s": 57.342497898993315,
+          "anchor_diff_10_vs_20": 0.0,
+          "max_pred_shift_10_to_20": 0.0006570816040039062
+        },
+        "input-relative_m32": {
+          "wall_s": 58.473378272989066,
+          "anchor_diff_10_vs_20": 0.0,
+          "max_pred_shift_10_to_20": 0.0006549358367919922
+        }
+      },
+      "passed": true
+    },
+    "state": {
+      "python": "workstation/code-research/state-study/repo/.venv/bin/python",
+      "torch": "2.13.0+cu130",
+      "parity_20step_vs_base_state": {
+        "ref_wall_s": 84.75820015699719,
+        "new_wall_s": 80.15848557802383,
+        "loss_abs_diff": 0.0,
+        "max_weight_abs_diff": 0.0,
+        "pred_abs_diff": 0.0,
+        "prediction_input_ids_sha256": "f0c8fc269bafd596c3900774e687a11272c300a2d6adbc59e4ce8bd14a79836e"
+      },
+      "cli_local_4cond": {
+        "natural_m256": {
+          "wall_s": 80.15848557802383,
+          "max_pred_shift_10_to_20": 0.0001900267889141105
+        },
+        "input-relative_m256": {
+          "wall_s": 77.69537065498298,
+          "max_pred_shift_10_to_20": 0.00019456867084954865
+        },
+        "natural_full": {
+          "wall_s": 79.37423046299955,
+          "max_pred_shift_10_to_20": 0.00019624351625679992,
+          "full_l2_clip_stats": {
+            "n_clipped": 5656,
+            "n_total": 112000,
+            "clipped_fraction": 0.0505,
+            "max_ratio_unclipped": 13.125490196079433,
+            "max_var_shortfall": 0.011038655587432743,
+            "total_var_loss_fraction": 0.00032319550358120324
+          }
+        },
+        "input-relative_m32": {
+          "wall_s": 77.83822240200243,
+          "max_pred_shift_10_to_20": 0.0001893712833407335
+        }
+      },
+      "passed": true
+    },
+    "score": {
+      "python": "python",
+      "wall_s": 109.21003524301341,
+      "verify_baseline_1x": {
+        "reference_csv": "scsailor-20261218/tahoe-ctrl-size/results/CTRL_SIZE_FIT_READINGS.csv",
+        "rows_compared": 24,
+        "columns_compared": 16,
+        "max_abs_diff": 1.4210854715202004e-14,
+        "tolerance_abs": 1e-12,
+        "worst_entry": {
+          "column": "original: total",
+          "model": "State (official)",
+          "condition": "input-relative_m256",
+          "seed": "31002",
+          "abs_diff": 1.4210854715202004e-14
+        },
+        "passed": true
+      },
+      "passed": true
+    }
+  }
+}

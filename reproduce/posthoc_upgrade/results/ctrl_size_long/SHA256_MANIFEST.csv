@@ -1,0 +1,6 @@
+file,bytes,sha256,licence
+cc_by_4_0/CPU_CHECK_CTRL_SIZE_LONG.json,3382,4c589fb36fd58501d03a18cd43d82cd640d77809f1ba9abd0b9058bff17a35b7,CC-BY-4.0
+cc_by_4_0/CTRL_SIZE_LONG_TRAJECTORY.csv,45289,205f92f7755fa2a8674fa95fc716aa3ed3bb54e47cee3e3bef6e725dbd48ffb5,CC-BY-4.0
+cc_by_4_0/Supplementary_Table_18b_per_seed_full.csv,37913,ef40a10bac70a1348b371894d6659078eb40975845bbb94cfbd83468c808e447,CC-BY-4.0
+cc_by_4_0/Supplementary_Table_18b_seed_means.csv,11289,dd6c7efe7cb85eb66e061740f2967078c11ab68b8b22fe94d7a0fdd7be90c660,CC-BY-4.0
+cc_by_4_0/VERIFY_BASELINE_1X.json,419,8ccf868684738d6436efdb1635b3006efa727c3e6931f66abebb02e72e9632c4,CC-BY-4.0

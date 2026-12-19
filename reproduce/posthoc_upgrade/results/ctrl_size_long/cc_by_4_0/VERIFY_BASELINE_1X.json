@@ -1,0 +1,15 @@
+{
+  "reference_csv": "scsailor-20261218/tahoe-ctrl-size/results/CTRL_SIZE_FIT_READINGS.csv",
+  "rows_compared": 24,
+  "columns_compared": 16,
+  "max_abs_diff": 1.4210854715202004e-14,
+  "tolerance_abs": 1e-12,
+  "worst_entry": {
+    "column": "original: total",
+    "model": "State (official)",
+    "condition": "input-relative_m256",
+    "seed": "31002",
+    "abs_diff": 1.4210854715202004e-14
+  },
+  "passed": true
+}

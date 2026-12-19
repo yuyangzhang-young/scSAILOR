@@ -1,0 +1,56 @@
+{
+  "suite": "scsailor-jean-three-analyses-20261219",
+  "total_wall_sec": 1002.1826864559844,
+  "peak_rss_mb": 13739.4921875,
+  "audit": {
+    "unified_offset_py_sha256": "48ccfb8c76a0229171cbf17ec5e66ee9239e68070f4130a19a2e8547fe5f28b1",
+    "unified_offset_py_sha256_verified": true,
+    "n_result_csvs_checked": 46,
+    "zero_unexpected_inf_across_all_csvs": true,
+    "parity_max_diff_vs_expB_tahoe_9metric": 3.3306690738754696e-16,
+    "parity_max_diff_vs_expB_sw480_state": 3.469446951953614e-18,
+    "parity_max_diff_vs_expC_parse_9metric": 5.551115123125783e-17
+  },
+  "part1_checks": {
+    "tahoe_da_proj_max_resid": 8.27463098040937e-16,
+    "tahoe_cancelfree_max_diff": 0.0,
+    "tahoe_t9m_max_parity_diff": 2.220446049250313e-16,
+    "tahoe_r1_nan_counts_all2009": {
+      "Pooled_baseline": 289,
+      "Plate_baseline": 345,
+      "Pooled+unified": 0,
+      "Plate+unified": 0,
+      "Orig:unified": 0,
+      "IR:unified": 0
+    },
+    "parse_vr5_scale_max_diff": 5.442897904979135e-07,
+    "replogle_n3_guard_exact_zero": true,
+    "part1_wall_sec": 562.5130228360067,
+    "part1_peak_rss_mb": 3994.70703125
+  },
+  "part2_checks": {
+    "gse306429_upstream_80_sha256_verified": true,
+    "gse306429_10_identities_partition_verified": [
+      "A375",
+      "A549",
+      "CD34+",
+      "CD8+",
+      "HA1E",
+      "HBEC",
+      "HEK293T",
+      "HepG2",
+      "PAD",
+      "PC3"
+    ],
+    "mixseq_sha256_verified": "94a7240047b9ce6822dc2aa1e7a66c1fd8b00be842e5a95fc72cbeb6f2834d2c",
+    "part2_wall_sec": 141.64496884099208,
+    "part2_peak_rss_mb": 13739.4921875
+  },
+  "part3_checks": {
+    "synthetic_oracle_1p0_kappa": 1.0147070976049226,
+    "synthetic_oracle_1p0_qbio": 1.0091482898909558,
+    "synthetic_oracle_1p0_split_gap": 1.009663380012501,
+    "part3_wall_sec": 297.9253951610008,
+    "part3_peak_rss_mb": 13739.4921875
+  }
+}

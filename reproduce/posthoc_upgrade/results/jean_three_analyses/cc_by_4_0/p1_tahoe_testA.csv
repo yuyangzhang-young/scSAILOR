@@ -1,0 +1,304 @@
+fold,design,model,seed,arm,rho
+F1,non_neural,None,det,Pooled_baseline,-0.4435776522811298
+F1,non_neural,None,det,Plate_baseline,-0.4283630412122208
+F1,non_neural,None,det,Pooled+unified,-0.2681318681318682
+F1,non_neural,None,det,Plate+unified,-0.2923076923076923
+F1,non_neural,None,det,Pooled+const,-0.3645183714295172
+F1,input-relative,Attention,31002,raw,0.38461538461538464
+F1,input-relative,Attention,31002,zero,0.34065934065934067
+F1,input-relative,Attention,31002,const,0.3648351648351648
+F1,input-relative,Attention,31002,unified,0.16483516483516483
+F1,input-relative,Attention,31003,raw,0.5054945054945055
+F1,input-relative,Attention,31003,zero,0.454945054945055
+F1,input-relative,Attention,31003,const,0.46813186813186813
+F1,input-relative,Attention,31003,unified,0.2263736263736264
+F1,input-relative,Attention,31004,raw,0.4461538461538461
+F1,input-relative,Attention,31004,zero,0.35604395604395606
+F1,input-relative,Attention,31004,const,0.3340659340659341
+F1,input-relative,Attention,31004,unified,0.23956043956043954
+F1,input-relative,DeepSets,31002,raw,0.6439560439560439
+F1,input-relative,DeepSets,31002,zero,0.5252747252747253
+F1,input-relative,DeepSets,31002,const,0.5252747252747253
+F1,input-relative,DeepSets,31002,unified,0.34945054945054943
+F1,input-relative,DeepSets,31003,raw,0.6043956043956045
+F1,input-relative,DeepSets,31003,zero,0.6175824175824176
+F1,input-relative,DeepSets,31003,const,0.6329670329670329
+F1,input-relative,DeepSets,31003,unified,0.4703296703296703
+F1,input-relative,DeepSets,31004,raw,0.4043956043956044
+F1,input-relative,DeepSets,31004,zero,0.5032967032967033
+F1,input-relative,DeepSets,31004,const,0.5142857142857142
+F1,input-relative,DeepSets,31004,unified,0.5010989010989011
+F1,input-relative,State (official),31002,raw,0.676923076923077
+F1,input-relative,State (official),31002,zero,0.5340659340659341
+F1,input-relative,State (official),31002,const,0.5340659340659341
+F1,input-relative,State (official),31002,unified,0.3230769230769231
+F1,input-relative,State (official),31003,raw,0.189010989010989
+F1,input-relative,State (official),31003,zero,0.4197802197802198
+F1,input-relative,State (official),31003,const,0.4351648351648352
+F1,input-relative,State (official),31003,unified,0.14285714285714285
+F1,input-relative,State (official),31004,raw,0.07472527472527472
+F1,input-relative,State (official),31004,zero,0.08791208791208793
+F1,input-relative,State (official),31004,const,0.10109890109890113
+F1,input-relative,State (official),31004,unified,0.00439560439560438
+F1,input-relative,Summary-statistics,31002,raw,0.47692307692307695
+F1,input-relative,Summary-statistics,31002,zero,0.578021978021978
+F1,input-relative,Summary-statistics,31002,const,0.6263736263736264
+F1,input-relative,Summary-statistics,31002,unified,0.3626373626373627
+F1,input-relative,Summary-statistics,31003,raw,0.6351648351648351
+F1,input-relative,Summary-statistics,31003,zero,0.6
+F1,input-relative,Summary-statistics,31003,const,0.6131868131868132
+F1,input-relative,Summary-statistics,31003,unified,0.5230769230769231
+F1,input-relative,Summary-statistics,31004,raw,0.3516483516483516
+F1,input-relative,Summary-statistics,31004,zero,0.6087912087912088
+F1,input-relative,Summary-statistics,31004,const,0.6087912087912088
+F1,input-relative,Summary-statistics,31004,unified,0.432967032967033
+F1,natural,Attention,31002,raw,-0.47912087912087914
+F1,natural,Attention,31002,zero,0.3758241758241758
+F1,natural,Attention,31002,const,0.389010989010989
+F1,natural,Attention,31002,unified,0.08571428571428572
+F1,natural,Attention,31003,raw,-0.5296703296703297
+F1,natural,Attention,31003,zero,0.2835164835164835
+F1,natural,Attention,31003,const,0.27252747252747256
+F1,natural,Attention,31003,unified,0.09010989010989011
+F1,natural,Attention,31004,raw,-0.5714285714285714
+F1,natural,Attention,31004,zero,0.23956043956043954
+F1,natural,Attention,31004,const,0.24395604395604395
+F1,natural,Attention,31004,unified,0.03296703296703296
+F1,natural,DeepSets,31002,raw,-0.26593406593406593
+F1,natural,DeepSets,31002,zero,0.512087912087912
+F1,natural,DeepSets,31002,const,0.5384615384615384
+F1,natural,DeepSets,31002,unified,0.3230769230769231
+F1,natural,DeepSets,31003,raw,0.013186813186813182
+F1,natural,DeepSets,31003,zero,0.6043956043956045
+F1,natural,DeepSets,31003,const,0.6043956043956045
+F1,natural,DeepSets,31003,unified,0.3604395604395604
+F1,natural,DeepSets,31004,raw,-0.34285714285714286
+F1,natural,DeepSets,31004,zero,0.531868131868132
+F1,natural,DeepSets,31004,const,0.531868131868132
+F1,natural,DeepSets,31004,unified,0.4065934065934066
+F1,natural,State (official),31002,raw,-0.22417582417582416
+F1,natural,State (official),31002,zero,0.5164835164835165
+F1,natural,State (official),31002,const,0.5164835164835165
+F1,natural,State (official),31002,unified,0.2835164835164835
+F1,natural,State (official),31003,raw,-0.41098901098901097
+F1,natural,State (official),31003,zero,0.4307692307692308
+F1,natural,State (official),31003,const,0.4285714285714286
+F1,natural,State (official),31003,unified,0.14505494505494504
+F1,natural,State (official),31004,raw,-0.3626373626373626
+F1,natural,State (official),31004,zero,0.30549450549450546
+F1,natural,State (official),31004,const,0.30549450549450546
+F1,natural,State (official),31004,unified,0.13406593406593406
+F1,natural,Summary-statistics,31002,raw,-0.512087912087912
+F1,natural,Summary-statistics,31002,zero,0.5758241758241758
+F1,natural,Summary-statistics,31002,const,0.5758241758241758
+F1,natural,Summary-statistics,31002,unified,0.41098901098901097
+F1,natural,Summary-statistics,31003,raw,-0.3538461538461538
+F1,natural,Summary-statistics,31003,zero,0.6351648351648351
+F1,natural,Summary-statistics,31003,const,0.6263736263736264
+F1,natural,Summary-statistics,31003,unified,0.5054945054945055
+F1,natural,Summary-statistics,31004,raw,-0.4043956043956044
+F1,natural,Summary-statistics,31004,zero,0.5758241758241758
+F1,natural,Summary-statistics,31004,const,0.5758241758241758
+F1,natural,Summary-statistics,31004,unified,0.4219780219780219
+F2,non_neural,None,det,Pooled_baseline,-0.11221128902354223
+F2,non_neural,None,det,Plate_baseline,-0.1804181509790287
+F2,non_neural,None,det,Pooled+unified,0.6747252747252748
+F2,non_neural,None,det,Plate+unified,0.5956043956043956
+F2,non_neural,None,det,Pooled+const,-0.13201328120416733
+F2,input-relative,Attention,31002,raw,0.2857142857142857
+F2,input-relative,Attention,31002,zero,0.04835164835164832
+F2,input-relative,Attention,31002,const,0.03516483516483515
+F2,input-relative,Attention,31002,unified,0.3494505494505495
+F2,input-relative,Attention,31003,raw,0.38681318681318677
+F2,input-relative,Attention,31003,zero,0.3120879120879121
+F2,input-relative,Attention,31003,const,0.3208791208791209
+F2,input-relative,Attention,31003,unified,0.4769230769230769
+F2,input-relative,Attention,31004,raw,0.41318681318681316
+F2,input-relative,Attention,31004,zero,0.2725274725274725
+F2,input-relative,Attention,31004,const,0.27472527472527475
+F2,input-relative,Attention,31004,unified,0.47912087912087914
+F2,input-relative,DeepSets,31002,raw,0.3934065934065934
+F2,input-relative,DeepSets,31002,zero,0.2725274725274725
+F2,input-relative,DeepSets,31002,const,0.2549450549450549
+F2,input-relative,DeepSets,31002,unified,0.4285714285714286
+F2,input-relative,DeepSets,31003,raw,0.3384615384615385
+F2,input-relative,DeepSets,31003,zero,0.3076923076923077
+F2,input-relative,DeepSets,31003,const,0.3076923076923077
+F2,input-relative,DeepSets,31003,unified,0.5428571428571428
+F2,input-relative,DeepSets,31004,raw,0.3802197802197802
+F2,input-relative,DeepSets,31004,zero,0.2703296703296703
+F2,input-relative,DeepSets,31004,const,0.26593406593406593
+F2,input-relative,DeepSets,31004,unified,0.44175824175824174
+F2,input-relative,State (official),31002,raw,0.34505494505494505
+F2,input-relative,State (official),31002,zero,0.24175824175824176
+F2,input-relative,State (official),31002,const,0.23076923076923078
+F2,input-relative,State (official),31002,unified,0.43076923076923074
+F2,input-relative,State (official),31003,raw,0.43736263736263736
+F2,input-relative,State (official),31003,zero,0.3516483516483517
+F2,input-relative,State (official),31003,const,0.34945054945054943
+F2,input-relative,State (official),31003,unified,0.4879120879120879
+F2,input-relative,State (official),31004,raw,0.24395604395604398
+F2,input-relative,State (official),31004,zero,0.06373626373626376
+F2,input-relative,State (official),31004,const,0.054945054945054944
+F2,input-relative,State (official),31004,unified,0.3868131868131868
+F2,input-relative,Summary-statistics,31002,raw,0.39999999999999997
+F2,input-relative,Summary-statistics,31002,zero,0.23956043956043954
+F2,input-relative,Summary-statistics,31002,const,0.24175824175824173
+F2,input-relative,Summary-statistics,31002,unified,0.5406593406593406
+F2,input-relative,Summary-statistics,31003,raw,0.5582417582417583
+F2,input-relative,Summary-statistics,31003,zero,0.31648351648351647
+F2,input-relative,Summary-statistics,31003,const,0.31648351648351647
+F2,input-relative,Summary-statistics,31003,unified,0.5318681318681319
+F2,input-relative,Summary-statistics,31004,raw,0.42637362637362636
+F2,input-relative,Summary-statistics,31004,zero,0.29230769230769227
+F2,input-relative,Summary-statistics,31004,const,0.29230769230769227
+F2,input-relative,Summary-statistics,31004,unified,0.49230769230769234
+F2,natural,Attention,31002,raw,-0.15164835164835164
+F2,natural,Attention,31002,zero,0.1978021978021978
+F2,natural,Attention,31002,const,0.23076923076923078
+F2,natural,Attention,31002,unified,0.43736263736263736
+F2,natural,Attention,31003,raw,-0.1054945054945055
+F2,natural,Attention,31003,zero,0.043956043956043966
+F2,natural,Attention,31003,const,0.043956043956043966
+F2,natural,Attention,31003,unified,0.4527472527472528
+F2,natural,Attention,31004,raw,-0.2549450549450549
+F2,natural,Attention,31004,zero,0.11868131868131868
+F2,natural,Attention,31004,const,0.16923076923076924
+F2,natural,Attention,31004,unified,0.4593406593406593
+F2,natural,DeepSets,31002,raw,0.12307692307692308
+F2,natural,DeepSets,31002,zero,0.26373626373626374
+F2,natural,DeepSets,31002,const,0.26373626373626374
+F2,natural,DeepSets,31002,unified,0.48791208791208796
+F2,natural,DeepSets,31003,raw,-0.04835164835164835
+F2,natural,DeepSets,31003,zero,0.4065934065934066
+F2,natural,DeepSets,31003,const,0.3868131868131868
+F2,natural,DeepSets,31003,unified,0.5362637362637362
+F2,natural,DeepSets,31004,raw,-0.221978021978022
+F2,natural,DeepSets,31004,zero,0.2967032967032967
+F2,natural,DeepSets,31004,const,0.2967032967032967
+F2,natural,DeepSets,31004,unified,0.49230769230769234
+F2,natural,State (official),31002,raw,0.032967032967032975
+F2,natural,State (official),31002,zero,0.13846153846153844
+F2,natural,State (official),31002,const,0.1340659340659341
+F2,natural,State (official),31002,unified,0.4285714285714286
+F2,natural,State (official),31003,raw,0.18241758241758244
+F2,natural,State (official),31003,zero,0.32967032967032966
+F2,natural,State (official),31003,const,0.35384615384615387
+F2,natural,State (official),31003,unified,0.5450549450549451
+F2,natural,State (official),31004,raw,-0.1142857142857143
+F2,natural,State (official),31004,zero,0.2131868131868132
+F2,natural,State (official),31004,const,0.18901098901098903
+F2,natural,State (official),31004,unified,0.44175824175824174
+F2,natural,Summary-statistics,31002,raw,0.21978021978021978
+F2,natural,Summary-statistics,31002,zero,0.24395604395604398
+F2,natural,Summary-statistics,31002,const,0.24835164835164836
+F2,natural,Summary-statistics,31002,unified,0.5032967032967033
+F2,natural,Summary-statistics,31003,raw,0.20879120879120877
+F2,natural,Summary-statistics,31003,zero,0.2681318681318682
+F2,natural,Summary-statistics,31003,const,0.2681318681318682
+F2,natural,Summary-statistics,31003,unified,0.5054945054945055
+F2,natural,Summary-statistics,31004,raw,0.13846153846153847
+F2,natural,Summary-statistics,31004,zero,0.3252747252747253
+F2,natural,Summary-statistics,31004,const,0.3142857142857143
+F2,natural,Summary-statistics,31004,unified,0.5296703296703297
+F3,non_neural,None,det,Pooled_baseline,0.02150209597992439
+F3,non_neural,None,det,Plate_baseline,-0.12272225473252135
+F3,non_neural,None,det,Pooled+unified,0.1076923076923077
+F3,non_neural,None,det,Plate+unified,0.04175824175824176
+F3,non_neural,None,det,Pooled+const,-0.002837162723503664
+F3,input-relative,Attention,31002,raw,0.5692307692307692
+F3,input-relative,Attention,31002,zero,0.18681318681318682
+F3,input-relative,Attention,31002,const,0.17142857142857143
+F3,input-relative,Attention,31002,unified,0.31868131868131866
+F3,input-relative,Attention,31003,raw,0.2087912087912088
+F3,input-relative,Attention,31003,zero,0.09010989010989012
+F3,input-relative,Attention,31003,const,0.09010989010989012
+F3,input-relative,Attention,31003,unified,0.1912087912087912
+F3,input-relative,Attention,31004,raw,0.1758241758241758
+F3,input-relative,Attention,31004,zero,0.04395604395604396
+F3,input-relative,Attention,31004,const,0.05714285714285714
+F3,input-relative,Attention,31004,unified,0.15604395604395604
+F3,input-relative,DeepSets,31002,raw,0.25054945054945055
+F3,input-relative,DeepSets,31002,zero,0.026373626373626377
+F3,input-relative,DeepSets,31002,const,0.024175824175824173
+F3,input-relative,DeepSets,31002,unified,0.27912087912087913
+F3,input-relative,DeepSets,31003,raw,0.34505494505494505
+F3,input-relative,DeepSets,31003,zero,0.10329670329670329
+F3,input-relative,DeepSets,31003,const,0.09890109890109891
+F3,input-relative,DeepSets,31003,unified,0.4021978021978022
+F3,input-relative,DeepSets,31004,raw,0.42417582417582417
+F3,input-relative,DeepSets,31004,zero,0.23956043956043957
+F3,input-relative,DeepSets,31004,const,0.23076923076923078
+F3,input-relative,DeepSets,31004,unified,0.36703296703296706
+F3,input-relative,State (official),31002,raw,0.10989010989010989
+F3,input-relative,State (official),31002,zero,0.06373626373626373
+F3,input-relative,State (official),31002,const,0.07472527472527472
+F3,input-relative,State (official),31002,unified,0.16923076923076924
+F3,input-relative,State (official),31003,raw,0.4241758241758242
+F3,input-relative,State (official),31003,zero,0.14725274725274726
+F3,input-relative,State (official),31003,const,0.14725274725274726
+F3,input-relative,State (official),31003,unified,0.34505494505494505
+F3,input-relative,State (official),31004,raw,0.27912087912087913
+F3,input-relative,State (official),31004,zero,0.08351648351648353
+F3,input-relative,State (official),31004,const,0.08131868131868131
+F3,input-relative,State (official),31004,unified,0.210989010989011
+F3,input-relative,Summary-statistics,31002,raw,0.621978021978022
+F3,input-relative,Summary-statistics,31002,zero,0.2901098901098901
+F3,input-relative,Summary-statistics,31002,const,0.2901098901098901
+F3,input-relative,Summary-statistics,31002,unified,0.48131868131868133
+F3,input-relative,Summary-statistics,31003,raw,0.5824175824175823
+F3,input-relative,Summary-statistics,31003,zero,0.3516483516483516
+F3,input-relative,Summary-statistics,31003,const,0.33626373626373623
+F3,input-relative,Summary-statistics,31003,unified,0.4923076923076923
+F3,input-relative,Summary-statistics,31004,raw,0.5054945054945055
+F3,input-relative,Summary-statistics,31004,zero,0.2945054945054945
+F3,input-relative,Summary-statistics,31004,const,0.2703296703296703
+F3,input-relative,Summary-statistics,31004,unified,0.3978021978021978
+F3,natural,Attention,31002,raw,-0.7604395604395604
+F3,natural,Attention,31002,zero,0.3934065934065934
+F3,natural,Attention,31002,const,0.3912087912087912
+F3,natural,Attention,31002,unified,0.4307692307692308
+F3,natural,Attention,31003,raw,-0.8219780219780219
+F3,natural,Attention,31003,zero,0.2901098901098901
+F3,natural,Attention,31003,const,0.27472527472527475
+F3,natural,Attention,31003,unified,0.45274725274725275
+F3,natural,Attention,31004,raw,-0.8131868131868132
+F3,natural,Attention,31004,zero,0.33406593406593404
+F3,natural,Attention,31004,const,0.3340659340659341
+F3,natural,Attention,31004,unified,0.35824175824175825
+F3,natural,DeepSets,31002,raw,-0.5692307692307692
+F3,natural,DeepSets,31002,zero,0.18681318681318682
+F3,natural,DeepSets,31002,const,0.18241758241758244
+F3,natural,DeepSets,31002,unified,0.35824175824175825
+F3,natural,DeepSets,31003,raw,-0.6351648351648351
+F3,natural,DeepSets,31003,zero,0.34065934065934067
+F3,natural,DeepSets,31003,const,0.34285714285714286
+F3,natural,DeepSets,31003,unified,0.5648351648351648
+F3,natural,DeepSets,31004,raw,-0.6725274725274726
+F3,natural,DeepSets,31004,zero,-0.008791208791208802
+F3,natural,DeepSets,31004,const,-0.015384615384615385
+F3,natural,DeepSets,31004,unified,0.10989010989010989
+F3,natural,State (official),31002,raw,-0.7824175824175824
+F3,natural,State (official),31002,zero,-0.2131868131868132
+F3,natural,State (official),31002,const,-0.24175824175824176
+F3,natural,State (official),31002,unified,-0.10989010989010989
+F3,natural,State (official),31003,raw,-0.7384615384615385
+F3,natural,State (official),31003,zero,0.004395604395604394
+F3,natural,State (official),31003,const,-0.021978021978021983
+F3,natural,State (official),31003,unified,0.05714285714285715
+F3,natural,State (official),31004,raw,-0.6857142857142857
+F3,natural,State (official),31004,zero,0.008791208791208791
+F3,natural,State (official),31004,const,0.008791208791208791
+F3,natural,State (official),31004,unified,0.15164835164835164
+F3,natural,Summary-statistics,31002,raw,-0.8395604395604395
+F3,natural,Summary-statistics,31002,zero,0.34945054945054943
+F3,natural,Summary-statistics,31002,const,0.32307692307692304
+F3,natural,Summary-statistics,31002,unified,0.5010989010989011
+F3,natural,Summary-statistics,31003,raw,-0.7362637362637363
+F3,natural,Summary-statistics,31003,zero,0.3626373626373627
+F3,natural,Summary-statistics,31003,const,0.36483516483516487
+F3,natural,Summary-statistics,31003,unified,0.4791208791208791
+F3,natural,Summary-statistics,31004,raw,-0.8175824175824176
+F3,natural,Summary-statistics,31004,zero,0.3802197802197802
+F3,natural,Summary-statistics,31004,const,0.35824175824175825
+F3,natural,Summary-statistics,31004,unified,0.4703296703296703

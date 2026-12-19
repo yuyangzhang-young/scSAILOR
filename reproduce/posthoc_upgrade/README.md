@@ -1,6 +1,6 @@
 # Post-hoc Upgrade Reproduction & Follow-Up Verification Bundle
 
-This directory accompanies the frozen five-scalar shared-offset estimator in `scsailor.resolution.unified_offset` (see [`docs/unified_offset.md`](../../docs/unified_offset.md) for the locked module path, commit SHA, release tag `v0.2.0`, `SHA-256`, complete default parameters, and external validation instructions).
+This directory accompanies the frozen five-scalar shared-offset estimator in `scsailor.resolution.unified_offset` (see [`docs/unified_offset.md`](../../docs/unified_offset.md) for the locked module path, commit SHA, release tag `v0.2.1`, `SHA-256`, complete default parameters, and external validation instructions).
 
 ## Included Tools & Bundles
 

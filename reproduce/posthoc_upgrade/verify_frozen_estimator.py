@@ -35,7 +35,7 @@ PRE_RELEASE_TRACED_SNAPSHOT_SHA256 = (
     "48ccfb8c76a0229171cbf17ec5e66ee9239e68070f4130a19a2e8547fe5f28b1"
 )
 EXPECTED_INTRO_COMMIT = "b4962ef36efd9b995311eac4a19083f9ecc7c6d2"
-EXPECTED_RELEASE_TAG = "v0.2.0"
+EXPECTED_RELEASE_TAG = "v0.2.1"
 
 FORBIDDEN_RE = re.compile(
     r"(/(?:home|Users)/|/mnt/[a-z]/|/g/data/|C:\\Users|DESKTOP-[A-Za-z0-9_-]+|Authorization:|zenodo_token)",
